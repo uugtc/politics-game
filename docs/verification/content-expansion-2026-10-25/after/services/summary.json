@@ -1,0 +1,3912 @@
+{
+  "counts": {
+    "policies": 1250,
+    "strategies": 392,
+    "actions": 900,
+    "secrets": 168,
+    "changes": 484,
+    "ablation": 21,
+    "sensitivity": 165,
+    "integrity": 1,
+    "timing": 122,
+    "policies_best": 625,
+    "funding": 36,
+    "strong_secrets": 40,
+    "policy_tradeoff": 4,
+    "saturation": 300,
+    "news": 50,
+    "tactics": 28
+  },
+  "policyRanks": {
+    "services:idle": [
+      {
+        "name": "phased/demand/care",
+        "n": 24,
+        "wins": 24,
+        "draws": 0,
+        "losses": 0,
+        "meanMargin": 621.542,
+        "worstMargin": 11,
+        "bestMargin": 1491,
+        "score": 1
+      },
+      {
+        "name": "phased/maintain/care",
+        "n": 24,
+        "wins": 23,
+        "draws": 0,
+        "losses": 1,
+        "meanMargin": 612.625,
+        "worstMargin": -11,
+        "bestMargin": 1489,
+        "score": 0.958
+      },
+      {
+        "name": "phased/demand/maintain",
+        "n": 24,
+        "wins": 22,
+        "draws": 0,
+        "losses": 2,
+        "meanMargin": 479.208,
+        "worstMargin": -142,
+        "bestMargin": 1375,
+        "score": 0.917
+      },
+      {
+        "name": "phased/maintain/maintain",
+        "n": 24,
+        "wins": 21,
+        "draws": 0,
+        "losses": 3,
+        "meanMargin": 476.542,
+        "worstMargin": -142,
+        "bestMargin": 1374,
+        "score": 0.875
+      },
+      {
+        "name": "phased/expand/maintain",
+        "n": 24,
+        "wins": 20,
+        "draws": 0,
+        "losses": 4,
+        "meanMargin": 451.292,
+        "worstMargin": -169,
+        "bestMargin": 1355,
+        "score": 0.833
+      },
+      {
+        "name": "preserve/demand/care",
+        "n": 24,
+        "wins": 19,
+        "draws": 0,
+        "losses": 5,
+        "meanMargin": 422.083,
+        "worstMargin": -191,
+        "bestMargin": 1297,
+        "score": 0.792
+      },
+      {
+        "name": "preserve/maintain/care",
+        "n": 24,
+        "wins": 18,
+        "draws": 0,
+        "losses": 6,
+        "meanMargin": 405.833,
+        "worstMargin": -210,
+        "bestMargin": 1288,
+        "score": 0.75
+      },
+      {
+        "name": "preserve/demand/maintain",
+        "n": 24,
+        "wins": 17,
+        "draws": 0,
+        "losses": 7,
+        "meanMargin": 275.208,
+        "worstMargin": -339,
+        "bestMargin": 1178,
+        "score": 0.708
+      },
+      {
+        "name": "preserve/maintain/maintain",
+        "n": 24,
+        "wins": 16,
+        "draws": 0,
+        "losses": 8,
+        "meanMargin": 265.167,
+        "worstMargin": -347,
+        "bestMargin": 1170,
+        "score": 0.667
+      },
+      {
+        "name": "preserve/expand/maintain",
+        "n": 24,
+        "wins": 15,
+        "draws": 0,
+        "losses": 9,
+        "meanMargin": 239.625,
+        "worstMargin": -374,
+        "bestMargin": 1149,
+        "score": 0.625
+      },
+      {
+        "name": "phased/maintain/childcare",
+        "n": 24,
+        "wins": 13,
+        "draws": 0,
+        "losses": 11,
+        "meanMargin": 169.958,
+        "worstMargin": -429,
+        "bestMargin": 1090,
+        "score": 0.542
+      },
+      {
+        "name": "phased/demand/childcare",
+        "n": 24,
+        "wins": 14,
+        "draws": 0,
+        "losses": 10,
+        "meanMargin": 169.667,
+        "worstMargin": -432,
+        "bestMargin": 1088,
+        "score": 0.583
+      },
+      {
+        "name": "large/maintain/maintain",
+        "n": 24,
+        "wins": 12,
+        "draws": 0,
+        "losses": 12,
+        "meanMargin": 19.708,
+        "worstMargin": -580,
+        "bestMargin": 943,
+        "score": 0.5
+      },
+      {
+        "name": "large/demand/maintain",
+        "n": 24,
+        "wins": 11,
+        "draws": 0,
+        "losses": 13,
+        "meanMargin": 15.792,
+        "worstMargin": -587,
+        "bestMargin": 938,
+        "score": 0.458
+      },
+      {
+        "name": "preserve/demand/childcare",
+        "n": 24,
+        "wins": 10,
+        "draws": 0,
+        "losses": 14,
+        "meanMargin": -30.042,
+        "worstMargin": -624,
+        "bestMargin": 896,
+        "score": 0.417
+      },
+      {
+        "name": "preserve/maintain/childcare",
+        "n": 24,
+        "wins": 9,
+        "draws": 0,
+        "losses": 15,
+        "meanMargin": -37.083,
+        "worstMargin": -629,
+        "bestMargin": 890,
+        "score": 0.375
+      },
+      {
+        "name": "phased/consolidate/care",
+        "n": 24,
+        "wins": 8,
+        "draws": 0,
+        "losses": 16,
+        "meanMargin": -115,
+        "worstMargin": -715,
+        "bestMargin": 809,
+        "score": 0.333
+      },
+      {
+        "name": "phased/consolidate/maintain",
+        "n": 24,
+        "wins": 7,
+        "draws": 0,
+        "losses": 17,
+        "meanMargin": -244.208,
+        "worstMargin": -831,
+        "bestMargin": 693,
+        "score": 0.292
+      },
+      {
+        "name": "preserve/consolidate/care",
+        "n": 24,
+        "wins": 6,
+        "draws": 0,
+        "losses": 18,
+        "meanMargin": -314,
+        "worstMargin": -907,
+        "bestMargin": 616,
+        "score": 0.25
+      },
+      {
+        "name": "preserve/consolidate/maintain",
+        "n": 24,
+        "wins": 5,
+        "draws": 0,
+        "losses": 19,
+        "meanMargin": -448.875,
+        "worstMargin": -1029,
+        "bestMargin": 496,
+        "score": 0.208
+      },
+      {
+        "name": "phased/consolidate/childcare",
+        "n": 24,
+        "wins": 4,
+        "draws": 0,
+        "losses": 20,
+        "meanMargin": -528.917,
+        "worstMargin": -1089,
+        "bestMargin": 416,
+        "score": 0.167
+      },
+      {
+        "name": "large/consolidate/care",
+        "n": 24,
+        "wins": 3,
+        "draws": 0,
+        "losses": 21,
+        "meanMargin": -545.458,
+        "worstMargin": -1127,
+        "bestMargin": 396,
+        "score": 0.125
+      },
+      {
+        "name": "large/consolidate/maintain",
+        "n": 24,
+        "wins": 2,
+        "draws": 0,
+        "losses": 22,
+        "meanMargin": -674.583,
+        "worstMargin": -1239,
+        "bestMargin": 277,
+        "score": 0.083
+      },
+      {
+        "name": "preserve/consolidate/childcare",
+        "n": 24,
+        "wins": 1,
+        "draws": 0,
+        "losses": 23,
+        "meanMargin": -730.375,
+        "worstMargin": -1283,
+        "bestMargin": 223,
+        "score": 0.042
+      },
+      {
+        "name": "large/consolidate/childcare",
+        "n": 24,
+        "wins": 0,
+        "draws": 0,
+        "losses": 24,
+        "meanMargin": -955.708,
+        "worstMargin": -1491,
+        "bestMargin": -223,
+        "score": 0
+      }
+    ],
+    "services:rotate_best": [
+      {
+        "name": "phased/demand/care",
+        "n": 24,
+        "wins": 24,
+        "draws": 0,
+        "losses": 0,
+        "meanMargin": 807.333,
+        "worstMargin": 11,
+        "bestMargin": 2050,
+        "score": 1
+      },
+      {
+        "name": "phased/maintain/care",
+        "n": 24,
+        "wins": 23,
+        "draws": 0,
+        "losses": 1,
+        "meanMargin": 805.958,
+        "worstMargin": -11,
+        "bestMargin": 2059,
+        "score": 0.958
+      },
+      {
+        "name": "phased/demand/maintain",
+        "n": 24,
+        "wins": 22,
+        "draws": 0,
+        "losses": 2,
+        "meanMargin": 759.458,
+        "worstMargin": -77,
+        "bestMargin": 2140,
+        "score": 0.917
+      },
+      {
+        "name": "preserve/demand/care",
+        "n": 24,
+        "wins": 21,
+        "draws": 0,
+        "losses": 3,
+        "meanMargin": 717.208,
+        "worstMargin": -82,
+        "bestMargin": 1946,
+        "score": 0.875
+      },
+      {
+        "name": "phased/maintain/maintain",
+        "n": 24,
+        "wins": 20,
+        "draws": 0,
+        "losses": 4,
+        "meanMargin": 626.792,
+        "worstMargin": -193,
+        "bestMargin": 2013,
+        "score": 0.833
+      },
+      {
+        "name": "phased/expand/maintain",
+        "n": 24,
+        "wins": 18,
+        "draws": 0,
+        "losses": 6,
+        "meanMargin": 600.292,
+        "worstMargin": -224,
+        "bestMargin": 2024,
+        "score": 0.75
+      },
+      {
+        "name": "preserve/maintain/care",
+        "n": 24,
+        "wins": 19,
+        "draws": 0,
+        "losses": 5,
+        "meanMargin": 575.125,
+        "worstMargin": -232,
+        "bestMargin": 1831,
+        "score": 0.792
+      },
+      {
+        "name": "preserve/maintain/maintain",
+        "n": 24,
+        "wins": 17,
+        "draws": 0,
+        "losses": 7,
+        "meanMargin": 390.542,
+        "worstMargin": -425,
+        "bestMargin": 1786,
+        "score": 0.708
+      },
+      {
+        "name": "preserve/demand/maintain",
+        "n": 24,
+        "wins": 16,
+        "draws": 0,
+        "losses": 8,
+        "meanMargin": 348.75,
+        "worstMargin": -478,
+        "bestMargin": 1747,
+        "score": 0.667
+      },
+      {
+        "name": "preserve/expand/maintain",
+        "n": 24,
+        "wins": 15,
+        "draws": 0,
+        "losses": 9,
+        "meanMargin": 184.042,
+        "worstMargin": -632,
+        "bestMargin": 1620,
+        "score": 0.625
+      },
+      {
+        "name": "large/maintain/maintain",
+        "n": 24,
+        "wins": 14,
+        "draws": 0,
+        "losses": 10,
+        "meanMargin": 119.292,
+        "worstMargin": -670,
+        "bestMargin": 1550,
+        "score": 0.583
+      },
+      {
+        "name": "phased/demand/childcare",
+        "n": 24,
+        "wins": 13,
+        "draws": 0,
+        "losses": 11,
+        "meanMargin": 106.792,
+        "worstMargin": -666,
+        "bestMargin": 1590,
+        "score": 0.542
+      },
+      {
+        "name": "large/demand/maintain",
+        "n": 24,
+        "wins": 12,
+        "draws": 0,
+        "losses": 12,
+        "meanMargin": 65.667,
+        "worstMargin": -745,
+        "bestMargin": 1500,
+        "score": 0.5
+      },
+      {
+        "name": "phased/maintain/childcare",
+        "n": 24,
+        "wins": 11,
+        "draws": 0,
+        "losses": 13,
+        "meanMargin": 58.208,
+        "worstMargin": -699,
+        "bestMargin": 1546,
+        "score": 0.458
+      },
+      {
+        "name": "phased/consolidate/care",
+        "n": 24,
+        "wins": 10,
+        "draws": 0,
+        "losses": 14,
+        "meanMargin": 5.625,
+        "worstMargin": -811,
+        "bestMargin": 1374,
+        "score": 0.417
+      },
+      {
+        "name": "phased/consolidate/maintain",
+        "n": 24,
+        "wins": 9,
+        "draws": 0,
+        "losses": 15,
+        "meanMargin": -173.042,
+        "worstMargin": -947,
+        "bestMargin": 1302,
+        "score": 0.375
+      },
+      {
+        "name": "preserve/maintain/childcare",
+        "n": 24,
+        "wins": 8,
+        "draws": 0,
+        "losses": 16,
+        "meanMargin": -187.708,
+        "worstMargin": -941,
+        "bestMargin": 1310,
+        "score": 0.333
+      },
+      {
+        "name": "preserve/consolidate/care",
+        "n": 24,
+        "wins": 7,
+        "draws": 0,
+        "losses": 17,
+        "meanMargin": -229.833,
+        "worstMargin": -1038,
+        "bestMargin": 1134,
+        "score": 0.292
+      },
+      {
+        "name": "preserve/demand/childcare",
+        "n": 24,
+        "wins": 6,
+        "draws": 0,
+        "losses": 18,
+        "meanMargin": -325.292,
+        "worstMargin": -1094,
+        "bestMargin": 1179,
+        "score": 0.25
+      },
+      {
+        "name": "large/consolidate/care",
+        "n": 24,
+        "wins": 5,
+        "draws": 0,
+        "losses": 19,
+        "meanMargin": -482.417,
+        "worstMargin": -1287,
+        "bestMargin": 914,
+        "score": 0.208
+      },
+      {
+        "name": "preserve/consolidate/maintain",
+        "n": 24,
+        "wins": 4,
+        "draws": 0,
+        "losses": 20,
+        "meanMargin": -580.375,
+        "worstMargin": -1347,
+        "bestMargin": 914,
+        "score": 0.167
+      },
+      {
+        "name": "phased/consolidate/childcare",
+        "n": 24,
+        "wins": 3,
+        "draws": 0,
+        "losses": 21,
+        "meanMargin": -717.667,
+        "worstMargin": -1429,
+        "bestMargin": 782,
+        "score": 0.125
+      },
+      {
+        "name": "large/consolidate/maintain",
+        "n": 24,
+        "wins": 2,
+        "draws": 0,
+        "losses": 22,
+        "meanMargin": -832.625,
+        "worstMargin": -1577,
+        "bestMargin": 673,
+        "score": 0.083
+      },
+      {
+        "name": "preserve/consolidate/childcare",
+        "n": 24,
+        "wins": 1,
+        "draws": 0,
+        "losses": 23,
+        "meanMargin": -1170.625,
+        "worstMargin": -1854,
+        "bestMargin": 332,
+        "score": 0.042
+      },
+      {
+        "name": "large/consolidate/childcare",
+        "n": 24,
+        "wins": 0,
+        "draws": 0,
+        "losses": 24,
+        "meanMargin": -1471.5,
+        "worstMargin": -2140,
+        "bestMargin": -332,
+        "score": 0
+      }
+    ],
+    "services:rotate_mixed": [
+      {
+        "name": "phased/maintain/care",
+        "n": 24,
+        "wins": 23,
+        "draws": 0,
+        "losses": 1,
+        "meanMargin": 1302.708,
+        "worstMargin": -24,
+        "bestMargin": 3040,
+        "score": 0.958
+      },
+      {
+        "name": "phased/demand/care",
+        "n": 24,
+        "wins": 24,
+        "draws": 0,
+        "losses": 0,
+        "meanMargin": 1302.083,
+        "worstMargin": 24,
+        "bestMargin": 2988,
+        "score": 1
+      },
+      {
+        "name": "phased/demand/maintain",
+        "n": 24,
+        "wins": 22,
+        "draws": 0,
+        "losses": 2,
+        "meanMargin": 1056.208,
+        "worstMargin": -282,
+        "bestMargin": 2914,
+        "score": 0.917
+      },
+      {
+        "name": "phased/maintain/maintain",
+        "n": 24,
+        "wins": 21,
+        "draws": 0,
+        "losses": 3,
+        "meanMargin": 1050.208,
+        "worstMargin": -272,
+        "bestMargin": 2926,
+        "score": 0.875
+      },
+      {
+        "name": "phased/expand/maintain",
+        "n": 24,
+        "wins": 20,
+        "draws": 0,
+        "losses": 4,
+        "meanMargin": 997.875,
+        "worstMargin": -348,
+        "bestMargin": 2926,
+        "score": 0.833
+      },
+      {
+        "name": "preserve/demand/care",
+        "n": 24,
+        "wins": 19,
+        "draws": 0,
+        "losses": 5,
+        "meanMargin": 863.375,
+        "worstMargin": -421,
+        "bestMargin": 2548,
+        "score": 0.792
+      },
+      {
+        "name": "preserve/maintain/care",
+        "n": 24,
+        "wins": 18,
+        "draws": 0,
+        "losses": 6,
+        "meanMargin": 840.708,
+        "worstMargin": -472,
+        "bestMargin": 2570,
+        "score": 0.75
+      },
+      {
+        "name": "preserve/demand/maintain",
+        "n": 24,
+        "wins": 17,
+        "draws": 0,
+        "losses": 7,
+        "meanMargin": 610,
+        "worstMargin": -722,
+        "bestMargin": 2471,
+        "score": 0.708
+      },
+      {
+        "name": "preserve/maintain/maintain",
+        "n": 24,
+        "wins": 16,
+        "draws": 0,
+        "losses": 8,
+        "meanMargin": 582.583,
+        "worstMargin": -736,
+        "bestMargin": 2459,
+        "score": 0.667
+      },
+      {
+        "name": "preserve/expand/maintain",
+        "n": 24,
+        "wins": 15,
+        "draws": 0,
+        "losses": 9,
+        "meanMargin": 528.208,
+        "worstMargin": -811,
+        "bestMargin": 2443,
+        "score": 0.625
+      },
+      {
+        "name": "phased/maintain/childcare",
+        "n": 24,
+        "wins": 14,
+        "draws": 0,
+        "losses": 10,
+        "meanMargin": 410.292,
+        "worstMargin": -825,
+        "bestMargin": 2410,
+        "score": 0.583
+      },
+      {
+        "name": "phased/demand/childcare",
+        "n": 24,
+        "wins": 13,
+        "draws": 0,
+        "losses": 11,
+        "meanMargin": 398.333,
+        "worstMargin": -856,
+        "bestMargin": 2377,
+        "score": 0.542
+      },
+      {
+        "name": "large/maintain/maintain",
+        "n": 24,
+        "wins": 12,
+        "draws": 0,
+        "losses": 12,
+        "meanMargin": 23.875,
+        "worstMargin": -1257,
+        "bestMargin": 2008,
+        "score": 0.5
+      },
+      {
+        "name": "large/demand/maintain",
+        "n": 24,
+        "wins": 11,
+        "draws": 0,
+        "losses": 13,
+        "meanMargin": 8.042,
+        "worstMargin": -1291,
+        "bestMargin": 1986,
+        "score": 0.458
+      },
+      {
+        "name": "preserve/demand/childcare",
+        "n": 24,
+        "wins": 10,
+        "draws": 0,
+        "losses": 14,
+        "meanMargin": -31.625,
+        "worstMargin": -1267,
+        "bestMargin": 1952,
+        "score": 0.417
+      },
+      {
+        "name": "preserve/maintain/childcare",
+        "n": 24,
+        "wins": 9,
+        "draws": 0,
+        "losses": 15,
+        "meanMargin": -40.917,
+        "worstMargin": -1265,
+        "bestMargin": 1960,
+        "score": 0.375
+      },
+      {
+        "name": "phased/consolidate/care",
+        "n": 24,
+        "wins": 8,
+        "draws": 0,
+        "losses": 16,
+        "meanMargin": -298,
+        "worstMargin": -1613,
+        "bestMargin": 1660,
+        "score": 0.333
+      },
+      {
+        "name": "phased/consolidate/maintain",
+        "n": 24,
+        "wins": 7,
+        "draws": 0,
+        "losses": 17,
+        "meanMargin": -545.333,
+        "worstMargin": -1793,
+        "bestMargin": 1492,
+        "score": 0.292
+      },
+      {
+        "name": "preserve/consolidate/care",
+        "n": 24,
+        "wins": 6,
+        "draws": 0,
+        "losses": 18,
+        "meanMargin": -729.125,
+        "worstMargin": -2035,
+        "bestMargin": 1237,
+        "score": 0.25
+      },
+      {
+        "name": "preserve/consolidate/maintain",
+        "n": 24,
+        "wins": 5,
+        "draws": 0,
+        "losses": 19,
+        "meanMargin": -992.208,
+        "worstMargin": -2227,
+        "bestMargin": 1061,
+        "score": 0.208
+      },
+      {
+        "name": "phased/consolidate/childcare",
+        "n": 24,
+        "wins": 4,
+        "draws": 0,
+        "losses": 20,
+        "meanMargin": -1093.292,
+        "worstMargin": -2199,
+        "bestMargin": 938,
+        "score": 0.167
+      },
+      {
+        "name": "large/consolidate/care",
+        "n": 24,
+        "wins": 3,
+        "draws": 0,
+        "losses": 21,
+        "meanMargin": -1224.625,
+        "worstMargin": -2491,
+        "bestMargin": 769,
+        "score": 0.125
+      },
+      {
+        "name": "large/consolidate/maintain",
+        "n": 24,
+        "wins": 2,
+        "draws": 0,
+        "losses": 22,
+        "meanMargin": -1479.083,
+        "worstMargin": -2666,
+        "bestMargin": 568,
+        "score": 0.083
+      },
+      {
+        "name": "preserve/consolidate/childcare",
+        "n": 24,
+        "wins": 1,
+        "draws": 0,
+        "losses": 23,
+        "meanMargin": -1531.042,
+        "worstMargin": -2615,
+        "bestMargin": 519,
+        "score": 0.042
+      },
+      {
+        "name": "large/consolidate/childcare",
+        "n": 24,
+        "wins": 0,
+        "draws": 0,
+        "losses": 24,
+        "meanMargin": -2009.25,
+        "worstMargin": -3040,
+        "bestMargin": -519,
+        "score": 0
+      }
+    ]
+  },
+  "strategyRanks": [
+    {
+      "name": "rotate_spaced",
+      "n": 26,
+      "wins": 26,
+      "draws": 0,
+      "losses": 0,
+      "meanMargin": 1118.231,
+      "worstMargin": 3,
+      "bestMargin": 3379,
+      "score": 1
+    },
+    {
+      "name": "rotate_mixed",
+      "n": 26,
+      "wins": 24,
+      "draws": 0,
+      "losses": 2,
+      "meanMargin": 1105.385,
+      "worstMargin": -21,
+      "bestMargin": 3362,
+      "score": 0.923
+    },
+    {
+      "name": "rotate_focused",
+      "n": 26,
+      "wins": 21,
+      "draws": 0,
+      "losses": 5,
+      "meanMargin": 573.346,
+      "worstMargin": -529,
+      "bestMargin": 2913,
+      "score": 0.808
+    },
+    {
+      "name": "rotate_best",
+      "n": 26,
+      "wins": 21,
+      "draws": 0,
+      "losses": 5,
+      "meanMargin": 549.308,
+      "worstMargin": -582,
+      "bestMargin": 2843,
+      "score": 0.808
+    },
+    {
+      "name": "rotate_300",
+      "n": 26,
+      "wins": 18,
+      "draws": 0,
+      "losses": 8,
+      "meanMargin": 525.077,
+      "worstMargin": -596,
+      "bestMargin": 2831,
+      "score": 0.692
+    },
+    {
+      "name": "rotate_unmanaged",
+      "n": 26,
+      "wins": 15,
+      "draws": 0,
+      "losses": 11,
+      "meanMargin": 486.462,
+      "worstMargin": -623,
+      "bestMargin": 2807,
+      "score": 0.577
+    },
+    {
+      "name": "rotate_90",
+      "n": 26,
+      "wins": 15,
+      "draws": 0,
+      "losses": 11,
+      "meanMargin": 483,
+      "worstMargin": -641,
+      "bestMargin": 2790,
+      "score": 0.577
+    },
+    {
+      "name": "lean_rotate",
+      "n": 26,
+      "wins": 12,
+      "draws": 0,
+      "losses": 14,
+      "meanMargin": 385.692,
+      "worstMargin": -725,
+      "bestMargin": 2717,
+      "score": 0.462
+    },
+    {
+      "name": "fixed_spread",
+      "n": 26,
+      "wins": 10,
+      "draws": 0,
+      "losses": 16,
+      "meanMargin": 93.692,
+      "worstMargin": -1033,
+      "bestMargin": 2558,
+      "score": 0.385
+    },
+    {
+      "name": "rotate_development",
+      "n": 26,
+      "wins": 7,
+      "draws": 0,
+      "losses": 19,
+      "meanMargin": -182.769,
+      "worstMargin": -1289,
+      "bestMargin": 2194,
+      "score": 0.269
+    },
+    {
+      "name": "staff_rotate",
+      "n": 26,
+      "wins": 7,
+      "draws": 0,
+      "losses": 19,
+      "meanMargin": -199.615,
+      "worstMargin": -1262,
+      "bestMargin": 2212,
+      "score": 0.269
+    },
+    {
+      "name": "candidate_rotate",
+      "n": 26,
+      "wins": 4,
+      "draws": 0,
+      "losses": 22,
+      "meanMargin": -549.692,
+      "worstMargin": -1572,
+      "bestMargin": 1945,
+      "score": 0.154
+    },
+    {
+      "name": "concentrated",
+      "n": 26,
+      "wins": 2,
+      "draws": 0,
+      "losses": 24,
+      "meanMargin": -1887.308,
+      "worstMargin": -2820,
+      "bestMargin": 576,
+      "score": 0.077
+    },
+    {
+      "name": "idle",
+      "n": 26,
+      "wins": 0,
+      "draws": 0,
+      "losses": 26,
+      "meanMargin": -2500.808,
+      "worstMargin": -3379,
+      "bestMargin": -569,
+      "score": 0
+    }
+  ],
+  "strategyByScenario": {
+    "services:phased/maintain/care": [
+      {
+        "name": "rotate_spaced",
+        "n": 13,
+        "wins": 13,
+        "draws": 0,
+        "losses": 0,
+        "meanMargin": 1145.615,
+        "worstMargin": 21,
+        "bestMargin": 3379,
+        "score": 1
+      },
+      {
+        "name": "rotate_mixed",
+        "n": 13,
+        "wins": 12,
+        "draws": 0,
+        "losses": 1,
+        "meanMargin": 1123.692,
+        "worstMargin": -21,
+        "bestMargin": 3362,
+        "score": 0.923
+      },
+      {
+        "name": "rotate_focused",
+        "n": 13,
+        "wins": 11,
+        "draws": 0,
+        "losses": 2,
+        "meanMargin": 589.231,
+        "worstMargin": -529,
+        "bestMargin": 2913,
+        "score": 0.846
+      },
+      {
+        "name": "rotate_best",
+        "n": 13,
+        "wins": 10,
+        "draws": 0,
+        "losses": 3,
+        "meanMargin": 526.692,
+        "worstMargin": -582,
+        "bestMargin": 2843,
+        "score": 0.769
+      },
+      {
+        "name": "rotate_300",
+        "n": 13,
+        "wins": 9,
+        "draws": 0,
+        "losses": 4,
+        "meanMargin": 511.231,
+        "worstMargin": -596,
+        "bestMargin": 2831,
+        "score": 0.692
+      },
+      {
+        "name": "rotate_unmanaged",
+        "n": 13,
+        "wins": 8,
+        "draws": 0,
+        "losses": 5,
+        "meanMargin": 483.846,
+        "worstMargin": -623,
+        "bestMargin": 2807,
+        "score": 0.615
+      },
+      {
+        "name": "rotate_90",
+        "n": 13,
+        "wins": 7,
+        "draws": 0,
+        "losses": 6,
+        "meanMargin": 463.538,
+        "worstMargin": -641,
+        "bestMargin": 2790,
+        "score": 0.538
+      },
+      {
+        "name": "lean_rotate",
+        "n": 13,
+        "wins": 6,
+        "draws": 0,
+        "losses": 7,
+        "meanMargin": 375.692,
+        "worstMargin": -725,
+        "bestMargin": 2717,
+        "score": 0.462
+      },
+      {
+        "name": "fixed_spread",
+        "n": 13,
+        "wins": 5,
+        "draws": 0,
+        "losses": 8,
+        "meanMargin": 198.769,
+        "worstMargin": -885,
+        "bestMargin": 2558,
+        "score": 0.385
+      },
+      {
+        "name": "staff_rotate",
+        "n": 13,
+        "wins": 4,
+        "draws": 0,
+        "losses": 9,
+        "meanMargin": -201.615,
+        "worstMargin": -1262,
+        "bestMargin": 2212,
+        "score": 0.308
+      },
+      {
+        "name": "rotate_development",
+        "n": 13,
+        "wins": 3,
+        "draws": 0,
+        "losses": 10,
+        "meanMargin": -230.308,
+        "worstMargin": -1289,
+        "bestMargin": 2194,
+        "score": 0.231
+      },
+      {
+        "name": "candidate_rotate",
+        "n": 13,
+        "wins": 2,
+        "draws": 0,
+        "losses": 11,
+        "meanMargin": -503.308,
+        "worstMargin": -1541,
+        "bestMargin": 1945,
+        "score": 0.154
+      },
+      {
+        "name": "concentrated",
+        "n": 13,
+        "wins": 1,
+        "draws": 0,
+        "losses": 12,
+        "meanMargin": -1935.385,
+        "worstMargin": -2820,
+        "bestMargin": 569,
+        "score": 0.077
+      },
+      {
+        "name": "idle",
+        "n": 13,
+        "wins": 0,
+        "draws": 0,
+        "losses": 13,
+        "meanMargin": -2547.692,
+        "worstMargin": -3379,
+        "bestMargin": -569,
+        "score": 0
+      }
+    ],
+    "services:phased/maintain/maintain": [
+      {
+        "name": "rotate_spaced",
+        "n": 13,
+        "wins": 13,
+        "draws": 0,
+        "losses": 0,
+        "meanMargin": 1090.846,
+        "worstMargin": 3,
+        "bestMargin": 3242,
+        "score": 1
+      },
+      {
+        "name": "rotate_mixed",
+        "n": 13,
+        "wins": 12,
+        "draws": 0,
+        "losses": 1,
+        "meanMargin": 1087.077,
+        "worstMargin": -3,
+        "bestMargin": 3238,
+        "score": 0.923
+      },
+      {
+        "name": "rotate_best",
+        "n": 13,
+        "wins": 11,
+        "draws": 0,
+        "losses": 2,
+        "meanMargin": 571.923,
+        "worstMargin": -489,
+        "bestMargin": 2799,
+        "score": 0.846
+      },
+      {
+        "name": "rotate_focused",
+        "n": 13,
+        "wins": 10,
+        "draws": 0,
+        "losses": 3,
+        "meanMargin": 557.462,
+        "worstMargin": -504,
+        "bestMargin": 2791,
+        "score": 0.769
+      },
+      {
+        "name": "rotate_300",
+        "n": 13,
+        "wins": 9,
+        "draws": 0,
+        "losses": 4,
+        "meanMargin": 538.923,
+        "worstMargin": -521,
+        "bestMargin": 2771,
+        "score": 0.692
+      },
+      {
+        "name": "rotate_90",
+        "n": 13,
+        "wins": 8,
+        "draws": 0,
+        "losses": 5,
+        "meanMargin": 502.462,
+        "worstMargin": -555,
+        "bestMargin": 2739,
+        "score": 0.615
+      },
+      {
+        "name": "rotate_unmanaged",
+        "n": 13,
+        "wins": 7,
+        "draws": 0,
+        "losses": 6,
+        "meanMargin": 489.077,
+        "worstMargin": -568,
+        "bestMargin": 2729,
+        "score": 0.538
+      },
+      {
+        "name": "lean_rotate",
+        "n": 13,
+        "wins": 6,
+        "draws": 0,
+        "losses": 7,
+        "meanMargin": 395.692,
+        "worstMargin": -655,
+        "bestMargin": 2647,
+        "score": 0.462
+      },
+      {
+        "name": "fixed_spread",
+        "n": 13,
+        "wins": 5,
+        "draws": 0,
+        "losses": 8,
+        "meanMargin": -11.385,
+        "worstMargin": -1033,
+        "bestMargin": 2295,
+        "score": 0.385
+      },
+      {
+        "name": "rotate_development",
+        "n": 13,
+        "wins": 4,
+        "draws": 0,
+        "losses": 9,
+        "meanMargin": -135.231,
+        "worstMargin": -1149,
+        "bestMargin": 2185,
+        "score": 0.308
+      },
+      {
+        "name": "staff_rotate",
+        "n": 13,
+        "wins": 3,
+        "draws": 0,
+        "losses": 10,
+        "meanMargin": -197.615,
+        "worstMargin": -1206,
+        "bestMargin": 2125,
+        "score": 0.231
+      },
+      {
+        "name": "candidate_rotate",
+        "n": 13,
+        "wins": 2,
+        "draws": 0,
+        "losses": 11,
+        "meanMargin": -596.077,
+        "worstMargin": -1572,
+        "bestMargin": 1764,
+        "score": 0.154
+      },
+      {
+        "name": "concentrated",
+        "n": 13,
+        "wins": 1,
+        "draws": 0,
+        "losses": 12,
+        "meanMargin": -1839.231,
+        "worstMargin": -2684,
+        "bestMargin": 576,
+        "score": 0.077
+      },
+      {
+        "name": "idle",
+        "n": 13,
+        "wins": 0,
+        "draws": 0,
+        "losses": 13,
+        "meanMargin": -2453.923,
+        "worstMargin": -3242,
+        "bestMargin": -576,
+        "score": 0
+      }
+    ]
+  },
+  "secrets": [
+    {
+      "scenario": "services",
+      "policy": "large/maintain/maintain",
+      "ad": false,
+      "noAid": 0,
+      "aid": 0,
+      "falseInvestigation": 23,
+      "evidenceOnly": 23,
+      "noRecovery": {
+        "bestForInvestigator": {
+          "at": 222,
+          "margin": -814,
+          "credit": 40
+        },
+        "samples": [
+          {
+            "at": 222,
+            "margin": -814,
+            "credit": 40
+          },
+          {
+            "at": 239,
+            "margin": -814,
+            "credit": 40
+          },
+          {
+            "at": 240,
+            "margin": -814,
+            "credit": 40
+          },
+          {
+            "at": 241,
+            "margin": -814,
+            "credit": 40
+          },
+          {
+            "at": 300,
+            "margin": -814,
+            "credit": 40
+          },
+          {
+            "at": 359,
+            "margin": -814,
+            "credit": 40
+          },
+          {
+            "at": 360,
+            "margin": -814,
+            "credit": 40
+          },
+          {
+            "at": 361,
+            "margin": -814,
+            "credit": 40
+          },
+          {
+            "at": 480,
+            "margin": -814,
+            "credit": 40
+          },
+          {
+            "at": 600,
+            "margin": -814,
+            "credit": 40
+          },
+          {
+            "at": 720,
+            "margin": -814,
+            "credit": 40
+          },
+          {
+            "at": 840,
+            "margin": -810,
+            "credit": 40
+          },
+          {
+            "at": 900,
+            "margin": -798,
+            "credit": 40
+          },
+          {
+            "at": 960,
+            "margin": -756,
+            "credit": 40
+          },
+          {
+            "at": 990,
+            "margin": -701,
+            "credit": 40
+          },
+          {
+            "at": 1020,
+            "margin": -593,
+            "credit": 40
+          },
+          {
+            "at": 1050,
+            "margin": -384,
+            "credit": 40
+          },
+          {
+            "at": 1070,
+            "margin": -144,
+            "credit": 40
+          },
+          {
+            "at": 1079,
+            "margin": 5,
+            "credit": 40
+          }
+        ]
+      },
+      "recover": {
+        "bestForInvestigator": {
+          "at": 990,
+          "margin": -701,
+          "credit": 40
+        },
+        "samples": [
+          {
+            "at": 222,
+            "margin": -157,
+            "credit": 60
+          },
+          {
+            "at": 239,
+            "margin": -156,
+            "credit": 60
+          },
+          {
+            "at": 240,
+            "margin": -156,
+            "credit": 60
+          },
+          {
+            "at": 241,
+            "margin": -156,
+            "credit": 60
+          },
+          {
+            "at": 300,
+            "margin": -158,
+            "credit": 60
+          },
+          {
+            "at": 359,
+            "margin": -172,
+            "credit": 60
+          },
+          {
+            "at": 360,
+            "margin": -172,
+            "credit": 60
+          },
+          {
+            "at": 361,
+            "margin": -172,
+            "credit": 60
+          },
+          {
+            "at": 480,
+            "margin": -145,
+            "credit": 60
+          },
+          {
+            "at": 600,
+            "margin": -147,
+            "credit": 60
+          },
+          {
+            "at": 720,
+            "margin": -312,
+            "credit": 55
+          },
+          {
+            "at": 840,
+            "margin": -508,
+            "credit": 50
+          },
+          {
+            "at": 900,
+            "margin": -643,
+            "credit": 45
+          },
+          {
+            "at": 960,
+            "margin": -677,
+            "credit": 45
+          },
+          {
+            "at": 990,
+            "margin": -701,
+            "credit": 40
+          },
+          {
+            "at": 1020,
+            "margin": -593,
+            "credit": 40
+          },
+          {
+            "at": 1050,
+            "margin": -384,
+            "credit": 40
+          },
+          {
+            "at": 1070,
+            "margin": -144,
+            "credit": 40
+          },
+          {
+            "at": 1079,
+            "margin": 5,
+            "credit": 40
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "services",
+      "policy": "large/maintain/maintain",
+      "ad": true,
+      "noAid": 0,
+      "aid": 22,
+      "falseInvestigation": 28,
+      "evidenceOnly": 50,
+      "noRecovery": {
+        "bestForInvestigator": {
+          "at": 222,
+          "margin": -804,
+          "credit": 40
+        },
+        "samples": [
+          {
+            "at": 222,
+            "margin": -804,
+            "credit": 40
+          },
+          {
+            "at": 239,
+            "margin": -804,
+            "credit": 40
+          },
+          {
+            "at": 240,
+            "margin": -798,
+            "credit": 40
+          },
+          {
+            "at": 241,
+            "margin": -798,
+            "credit": 40
+          },
+          {
+            "at": 300,
+            "margin": -798,
+            "credit": 40
+          },
+          {
+            "at": 359,
+            "margin": -798,
+            "credit": 40
+          },
+          {
+            "at": 360,
+            "margin": -792,
+            "credit": 40
+          },
+          {
+            "at": 361,
+            "margin": -792,
+            "credit": 40
+          },
+          {
+            "at": 480,
+            "margin": -792,
+            "credit": 40
+          },
+          {
+            "at": 600,
+            "margin": -792,
+            "credit": 40
+          },
+          {
+            "at": 720,
+            "margin": -792,
+            "credit": 40
+          },
+          {
+            "at": 840,
+            "margin": -788,
+            "credit": 40
+          },
+          {
+            "at": 900,
+            "margin": -777,
+            "credit": 40
+          },
+          {
+            "at": 960,
+            "margin": -734,
+            "credit": 40
+          },
+          {
+            "at": 990,
+            "margin": -678,
+            "credit": 40
+          },
+          {
+            "at": 1020,
+            "margin": -570,
+            "credit": 40
+          },
+          {
+            "at": 1050,
+            "margin": -360,
+            "credit": 40
+          },
+          {
+            "at": 1070,
+            "margin": -118,
+            "credit": 40
+          },
+          {
+            "at": 1079,
+            "margin": 32,
+            "credit": 40
+          }
+        ]
+      },
+      "recover": {
+        "bestForInvestigator": {
+          "at": 990,
+          "margin": -678,
+          "credit": 40
+        },
+        "samples": [
+          {
+            "at": 222,
+            "margin": -96,
+            "credit": 60
+          },
+          {
+            "at": 239,
+            "margin": -90,
+            "credit": 60
+          },
+          {
+            "at": 240,
+            "margin": -81,
+            "credit": 60
+          },
+          {
+            "at": 241,
+            "margin": -81,
+            "credit": 60
+          },
+          {
+            "at": 300,
+            "margin": -73,
+            "credit": 60
+          },
+          {
+            "at": 359,
+            "margin": -69,
+            "credit": 60
+          },
+          {
+            "at": 360,
+            "margin": -64,
+            "credit": 60
+          },
+          {
+            "at": 361,
+            "margin": -64,
+            "credit": 60
+          },
+          {
+            "at": 480,
+            "margin": -29,
+            "credit": 60
+          },
+          {
+            "at": 600,
+            "margin": -34,
+            "credit": 60
+          },
+          {
+            "at": 720,
+            "margin": -238,
+            "credit": 55
+          },
+          {
+            "at": 840,
+            "margin": -461,
+            "credit": 50
+          },
+          {
+            "at": 900,
+            "margin": -610,
+            "credit": 45
+          },
+          {
+            "at": 960,
+            "margin": -647,
+            "credit": 45
+          },
+          {
+            "at": 990,
+            "margin": -678,
+            "credit": 40
+          },
+          {
+            "at": 1020,
+            "margin": -570,
+            "credit": 40
+          },
+          {
+            "at": 1050,
+            "margin": -360,
+            "credit": 40
+          },
+          {
+            "at": 1070,
+            "margin": -118,
+            "credit": 40
+          },
+          {
+            "at": 1079,
+            "margin": 32,
+            "credit": 40
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/care",
+      "ad": false,
+      "noAid": 0,
+      "aid": 0,
+      "falseInvestigation": 25,
+      "evidenceOnly": 25,
+      "noRecovery": {
+        "bestForInvestigator": {
+          "at": 222,
+          "margin": -832,
+          "credit": 40
+        },
+        "samples": [
+          {
+            "at": 222,
+            "margin": -832,
+            "credit": 40
+          },
+          {
+            "at": 239,
+            "margin": -832,
+            "credit": 40
+          },
+          {
+            "at": 240,
+            "margin": -832,
+            "credit": 40
+          },
+          {
+            "at": 241,
+            "margin": -832,
+            "credit": 40
+          },
+          {
+            "at": 300,
+            "margin": -832,
+            "credit": 40
+          },
+          {
+            "at": 359,
+            "margin": -832,
+            "credit": 40
+          },
+          {
+            "at": 360,
+            "margin": -832,
+            "credit": 40
+          },
+          {
+            "at": 361,
+            "margin": -832,
+            "credit": 40
+          },
+          {
+            "at": 480,
+            "margin": -832,
+            "credit": 40
+          },
+          {
+            "at": 600,
+            "margin": -832,
+            "credit": 40
+          },
+          {
+            "at": 720,
+            "margin": -831,
+            "credit": 40
+          },
+          {
+            "at": 840,
+            "margin": -827,
+            "credit": 40
+          },
+          {
+            "at": 900,
+            "margin": -816,
+            "credit": 40
+          },
+          {
+            "at": 960,
+            "margin": -772,
+            "credit": 40
+          },
+          {
+            "at": 990,
+            "margin": -716,
+            "credit": 40
+          },
+          {
+            "at": 1020,
+            "margin": -606,
+            "credit": 40
+          },
+          {
+            "at": 1050,
+            "margin": -392,
+            "credit": 40
+          },
+          {
+            "at": 1070,
+            "margin": -147,
+            "credit": 40
+          },
+          {
+            "at": 1079,
+            "margin": 6,
+            "credit": 40
+          }
+        ]
+      },
+      "recover": {
+        "bestForInvestigator": {
+          "at": 990,
+          "margin": -716,
+          "credit": 40
+        },
+        "samples": [
+          {
+            "at": 222,
+            "margin": -131,
+            "credit": 60
+          },
+          {
+            "at": 239,
+            "margin": -130,
+            "credit": 60
+          },
+          {
+            "at": 240,
+            "margin": -130,
+            "credit": 60
+          },
+          {
+            "at": 241,
+            "margin": -130,
+            "credit": 60
+          },
+          {
+            "at": 300,
+            "margin": -141,
+            "credit": 60
+          },
+          {
+            "at": 359,
+            "margin": -171,
+            "credit": 60
+          },
+          {
+            "at": 360,
+            "margin": -171,
+            "credit": 60
+          },
+          {
+            "at": 361,
+            "margin": -171,
+            "credit": 60
+          },
+          {
+            "at": 480,
+            "margin": -158,
+            "credit": 60
+          },
+          {
+            "at": 600,
+            "margin": -173,
+            "credit": 60
+          },
+          {
+            "at": 720,
+            "margin": -315,
+            "credit": 55
+          },
+          {
+            "at": 840,
+            "margin": -518,
+            "credit": 50
+          },
+          {
+            "at": 900,
+            "margin": -657,
+            "credit": 45
+          },
+          {
+            "at": 960,
+            "margin": -693,
+            "credit": 45
+          },
+          {
+            "at": 990,
+            "margin": -716,
+            "credit": 40
+          },
+          {
+            "at": 1020,
+            "margin": -606,
+            "credit": 40
+          },
+          {
+            "at": 1050,
+            "margin": -392,
+            "credit": 40
+          },
+          {
+            "at": 1070,
+            "margin": -147,
+            "credit": 40
+          },
+          {
+            "at": 1079,
+            "margin": 6,
+            "credit": 40
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/care",
+      "ad": true,
+      "noAid": 0,
+      "aid": 22,
+      "falseInvestigation": 26,
+      "evidenceOnly": 49,
+      "noRecovery": {
+        "bestForInvestigator": {
+          "at": 222,
+          "margin": -825,
+          "credit": 40
+        },
+        "samples": [
+          {
+            "at": 222,
+            "margin": -825,
+            "credit": 40
+          },
+          {
+            "at": 239,
+            "margin": -825,
+            "credit": 40
+          },
+          {
+            "at": 240,
+            "margin": -818,
+            "credit": 40
+          },
+          {
+            "at": 241,
+            "margin": -818,
+            "credit": 40
+          },
+          {
+            "at": 300,
+            "margin": -818,
+            "credit": 40
+          },
+          {
+            "at": 359,
+            "margin": -818,
+            "credit": 40
+          },
+          {
+            "at": 360,
+            "margin": -812,
+            "credit": 40
+          },
+          {
+            "at": 361,
+            "margin": -812,
+            "credit": 40
+          },
+          {
+            "at": 480,
+            "margin": -812,
+            "credit": 40
+          },
+          {
+            "at": 600,
+            "margin": -812,
+            "credit": 40
+          },
+          {
+            "at": 720,
+            "margin": -812,
+            "credit": 40
+          },
+          {
+            "at": 840,
+            "margin": -808,
+            "credit": 40
+          },
+          {
+            "at": 900,
+            "margin": -797,
+            "credit": 40
+          },
+          {
+            "at": 960,
+            "margin": -753,
+            "credit": 40
+          },
+          {
+            "at": 990,
+            "margin": -696,
+            "credit": 40
+          },
+          {
+            "at": 1020,
+            "margin": -586,
+            "credit": 40
+          },
+          {
+            "at": 1050,
+            "margin": -371,
+            "credit": 40
+          },
+          {
+            "at": 1070,
+            "margin": -123,
+            "credit": 40
+          },
+          {
+            "at": 1079,
+            "margin": 29,
+            "credit": 40
+          }
+        ]
+      },
+      "recover": {
+        "bestForInvestigator": {
+          "at": 990,
+          "margin": -696,
+          "credit": 40
+        },
+        "samples": [
+          {
+            "at": 222,
+            "margin": -72,
+            "credit": 60
+          },
+          {
+            "at": 239,
+            "margin": -66,
+            "credit": 60
+          },
+          {
+            "at": 240,
+            "margin": -56,
+            "credit": 60
+          },
+          {
+            "at": 241,
+            "margin": -56,
+            "credit": 60
+          },
+          {
+            "at": 300,
+            "margin": -49,
+            "credit": 60
+          },
+          {
+            "at": 359,
+            "margin": -50,
+            "credit": 60
+          },
+          {
+            "at": 360,
+            "margin": -43,
+            "credit": 60
+          },
+          {
+            "at": 361,
+            "margin": -43,
+            "credit": 60
+          },
+          {
+            "at": 480,
+            "margin": -30,
+            "credit": 60
+          },
+          {
+            "at": 600,
+            "margin": -42,
+            "credit": 60
+          },
+          {
+            "at": 720,
+            "margin": -246,
+            "credit": 55
+          },
+          {
+            "at": 840,
+            "margin": -473,
+            "credit": 50
+          },
+          {
+            "at": 900,
+            "margin": -626,
+            "credit": 45
+          },
+          {
+            "at": 960,
+            "margin": -664,
+            "credit": 45
+          },
+          {
+            "at": 990,
+            "margin": -696,
+            "credit": 40
+          },
+          {
+            "at": 1020,
+            "margin": -586,
+            "credit": 40
+          },
+          {
+            "at": 1050,
+            "margin": -371,
+            "credit": 40
+          },
+          {
+            "at": 1070,
+            "margin": -123,
+            "credit": 40
+          },
+          {
+            "at": 1079,
+            "margin": 29,
+            "credit": 40
+          }
+        ]
+      }
+    }
+  ],
+  "ablation": [
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/maintain",
+      "mode": "base",
+      "margin": 0,
+      "aFunds": 9.666666666666666,
+      "stops": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/maintain",
+      "mode": "no_ad",
+      "margin": -166,
+      "aFunds": 72.06666666666666,
+      "stops": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/maintain",
+      "mode": "no_candidate",
+      "margin": -255,
+      "aFunds": 8.666666666666666,
+      "stops": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/maintain",
+      "mode": "no_staff1",
+      "margin": -169,
+      "aFunds": 21.633333333333333,
+      "stops": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/maintain",
+      "mode": "no_staff2",
+      "margin": -187,
+      "aFunds": 21.633333333333333,
+      "stops": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/maintain",
+      "mode": "no_money",
+      "margin": -78,
+      "aFunds": 7.333333333333333,
+      "stops": 1
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/maintain",
+      "mode": "no_news",
+      "margin": 0,
+      "aFunds": 11.166666666666666,
+      "stops": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "large/maintain/maintain",
+      "mode": "base",
+      "margin": 0,
+      "aFunds": 9.666666666666666,
+      "stops": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "large/maintain/maintain",
+      "mode": "no_ad",
+      "margin": -164,
+      "aFunds": 72.06666666666666,
+      "stops": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "large/maintain/maintain",
+      "mode": "no_candidate",
+      "margin": -251,
+      "aFunds": 8.666666666666666,
+      "stops": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "large/maintain/maintain",
+      "mode": "no_staff1",
+      "margin": -166,
+      "aFunds": 21.633333333333333,
+      "stops": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "large/maintain/maintain",
+      "mode": "no_staff2",
+      "margin": -183,
+      "aFunds": 21.633333333333333,
+      "stops": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "large/maintain/maintain",
+      "mode": "no_money",
+      "margin": -77,
+      "aFunds": 7.333333333333333,
+      "stops": 1
+    },
+    {
+      "scenario": "services",
+      "policy": "large/maintain/maintain",
+      "mode": "no_news",
+      "margin": 0,
+      "aFunds": 11.166666666666666,
+      "stops": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/care",
+      "mode": "base",
+      "margin": 0,
+      "aFunds": 11.166666666666666,
+      "stops": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/care",
+      "mode": "no_ad",
+      "margin": -143,
+      "aFunds": 72.06666666666666,
+      "stops": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/care",
+      "mode": "no_candidate",
+      "margin": -230,
+      "aFunds": 7.166666666666667,
+      "stops": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/care",
+      "mode": "no_staff1",
+      "margin": -128,
+      "aFunds": 20.133333333333333,
+      "stops": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/care",
+      "mode": "no_staff2",
+      "margin": -128,
+      "aFunds": 20.133333333333333,
+      "stops": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/care",
+      "mode": "no_money",
+      "margin": -41,
+      "aFunds": 8.333333333333334,
+      "stops": 1
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/care",
+      "mode": "no_news",
+      "margin": 0,
+      "aFunds": 11.166666666666666,
+      "stops": 0
+    }
+  ],
+  "changes": [
+    {
+      "scenario": "services",
+      "mode": "survey_only",
+      "meanDelta": -101.56,
+      "minDelta": -152,
+      "maxDelta": -52,
+      "improves": 0,
+      "n": 25,
+      "chosenPolicies": {
+        "large/maintain/maintain": 1,
+        "large/consolidate/childcare": 1,
+        "large/consolidate/care": 1,
+        "large/consolidate/maintain": 1,
+        "large/demand/maintain": 1,
+        "phased/expand/maintain": 1,
+        "phased/maintain/childcare": 1,
+        "phased/maintain/care": 1,
+        "phased/maintain/maintain": 1,
+        "phased/consolidate/childcare": 1,
+        "phased/consolidate/care": 1,
+        "phased/consolidate/maintain": 1,
+        "phased/demand/childcare": 1,
+        "phased/demand/care": 1,
+        "phased/demand/maintain": 1,
+        "preserve/expand/maintain": 1,
+        "preserve/maintain/childcare": 1,
+        "preserve/maintain/care": 1,
+        "preserve/maintain/maintain": 1,
+        "preserve/consolidate/childcare": 1,
+        "preserve/consolidate/care": 1,
+        "preserve/consolidate/maintain": 1,
+        "preserve/demand/childcare": 1,
+        "preserve/demand/care": 1,
+        "preserve/demand/maintain": 1
+      }
+    },
+    {
+      "scenario": "services",
+      "mode": "survey_adapt",
+      "meanDelta": 776.16,
+      "minDelta": -415,
+      "maxDelta": 2500,
+      "improves": 18,
+      "n": 25,
+      "chosenPolicies": {
+        "phased/maintain/care": 25
+      }
+    },
+    {
+      "scenario": "services",
+      "mode": "change",
+      "at": 1,
+      "recover": false,
+      "meanDelta": 999.958,
+      "minDelta": -264,
+      "maxDelta": 2704,
+      "improves": 21,
+      "n": 24
+    },
+    {
+      "scenario": "services",
+      "mode": "change",
+      "at": 120,
+      "recover": false,
+      "meanDelta": 950.333,
+      "minDelta": -264,
+      "maxDelta": 2625,
+      "improves": 21,
+      "n": 24
+    },
+    {
+      "scenario": "services",
+      "mode": "change",
+      "at": 300,
+      "recover": false,
+      "meanDelta": 874.167,
+      "minDelta": -361,
+      "maxDelta": 2522,
+      "improves": 19,
+      "n": 24
+    },
+    {
+      "scenario": "services",
+      "mode": "change",
+      "at": 480,
+      "recover": false,
+      "meanDelta": 659.917,
+      "minDelta": -411,
+      "maxDelta": 2237,
+      "improves": 17,
+      "n": 24
+    },
+    {
+      "scenario": "services",
+      "mode": "change",
+      "at": 600,
+      "recover": false,
+      "meanDelta": 574.208,
+      "minDelta": -439,
+      "maxDelta": 2106,
+      "improves": 15,
+      "n": 24
+    },
+    {
+      "scenario": "services",
+      "mode": "change",
+      "at": 900,
+      "recover": false,
+      "meanDelta": 292.167,
+      "minDelta": -649,
+      "maxDelta": 1623,
+      "improves": 12,
+      "n": 24
+    },
+    {
+      "scenario": "services",
+      "mode": "change",
+      "at": 1019,
+      "recover": false,
+      "meanDelta": 2.542,
+      "minDelta": -21,
+      "maxDelta": 36,
+      "improves": 10,
+      "n": 24
+    },
+    {
+      "scenario": "services",
+      "mode": "change",
+      "at": 1020,
+      "recover": false,
+      "meanDelta": 0,
+      "minDelta": 0,
+      "maxDelta": 0,
+      "improves": 0,
+      "n": 24
+    },
+    {
+      "scenario": "services",
+      "mode": "change",
+      "at": 1,
+      "recover": true,
+      "meanDelta": 1094.417,
+      "minDelta": -156,
+      "maxDelta": 2793,
+      "improves": 23,
+      "n": 24
+    },
+    {
+      "scenario": "services",
+      "mode": "change",
+      "at": 120,
+      "recover": true,
+      "meanDelta": 1044.458,
+      "minDelta": -159,
+      "maxDelta": 2714,
+      "improves": 23,
+      "n": 24
+    },
+    {
+      "scenario": "services",
+      "mode": "change",
+      "at": 300,
+      "recover": true,
+      "meanDelta": 975.375,
+      "minDelta": -253,
+      "maxDelta": 2618,
+      "improves": 22,
+      "n": 24
+    },
+    {
+      "scenario": "services",
+      "mode": "change",
+      "at": 480,
+      "recover": true,
+      "meanDelta": 712.708,
+      "minDelta": -372,
+      "maxDelta": 2268,
+      "improves": 19,
+      "n": 24
+    },
+    {
+      "scenario": "services",
+      "mode": "change",
+      "at": 600,
+      "recover": true,
+      "meanDelta": 637.417,
+      "minDelta": -378,
+      "maxDelta": 2146,
+      "improves": 16,
+      "n": 24
+    },
+    {
+      "scenario": "services",
+      "mode": "change",
+      "at": 900,
+      "recover": true,
+      "meanDelta": 287.708,
+      "minDelta": -668,
+      "maxDelta": 1603,
+      "improves": 12,
+      "n": 24
+    },
+    {
+      "scenario": "services",
+      "mode": "change",
+      "at": 1019,
+      "recover": true,
+      "meanDelta": 2.542,
+      "minDelta": -21,
+      "maxDelta": 36,
+      "improves": 10,
+      "n": 24
+    },
+    {
+      "scenario": "services",
+      "mode": "change",
+      "at": 1020,
+      "recover": true,
+      "meanDelta": 0,
+      "minDelta": 0,
+      "maxDelta": 0,
+      "improves": 0,
+      "n": 24
+    }
+  ],
+  "negativeActions": [],
+  "sensitivity": [
+    {
+      "parameter": "adContact",
+      "value": 0.45,
+      "match": "best_vs_default",
+      "meanMargin": 188,
+      "minMargin": 188,
+      "maxMargin": 188
+    },
+    {
+      "parameter": "adContact",
+      "value": 0.45,
+      "match": "exposed_no_recovery",
+      "meanMargin": -769,
+      "minMargin": -769,
+      "maxMargin": -769
+    },
+    {
+      "parameter": "adContact",
+      "value": 0.45,
+      "match": "exposed_recovery",
+      "meanMargin": -603,
+      "minMargin": -603,
+      "maxMargin": -603
+    },
+    {
+      "parameter": "adContact",
+      "value": 0.45,
+      "match": "full_vs_lean",
+      "meanMargin": 117,
+      "minMargin": 117,
+      "maxMargin": 117
+    },
+    {
+      "parameter": "adContact",
+      "value": 0.45,
+      "match": "policy_change",
+      "meanMargin": -677,
+      "minMargin": -677,
+      "maxMargin": -677
+    },
+    {
+      "parameter": "adContact",
+      "value": 0.75,
+      "match": "best_vs_default",
+      "meanMargin": 179,
+      "minMargin": 179,
+      "maxMargin": 179
+    },
+    {
+      "parameter": "adContact",
+      "value": 0.75,
+      "match": "exposed_no_recovery",
+      "meanMargin": -783,
+      "minMargin": -783,
+      "maxMargin": -783
+    },
+    {
+      "parameter": "adContact",
+      "value": 0.75,
+      "match": "exposed_recovery",
+      "meanMargin": -614,
+      "minMargin": -614,
+      "maxMargin": -614
+    },
+    {
+      "parameter": "adContact",
+      "value": 0.75,
+      "match": "full_vs_lean",
+      "meanMargin": 163,
+      "minMargin": 163,
+      "maxMargin": 163
+    },
+    {
+      "parameter": "adContact",
+      "value": 0.75,
+      "match": "policy_change",
+      "meanMargin": -678,
+      "minMargin": -678,
+      "maxMargin": -678
+    },
+    {
+      "parameter": "adPerMinute",
+      "value": 4,
+      "match": "best_vs_default",
+      "meanMargin": 182,
+      "minMargin": 182,
+      "maxMargin": 182
+    },
+    {
+      "parameter": "adPerMinute",
+      "value": 4,
+      "match": "exposed_no_recovery",
+      "meanMargin": -803,
+      "minMargin": -803,
+      "maxMargin": -803
+    },
+    {
+      "parameter": "adPerMinute",
+      "value": 4,
+      "match": "exposed_recovery",
+      "meanMargin": -637,
+      "minMargin": -637,
+      "maxMargin": -637
+    },
+    {
+      "parameter": "adPerMinute",
+      "value": 4,
+      "match": "full_vs_lean",
+      "meanMargin": 160,
+      "minMargin": 160,
+      "maxMargin": 160
+    },
+    {
+      "parameter": "adPerMinute",
+      "value": 4,
+      "match": "policy_change",
+      "meanMargin": -677,
+      "minMargin": -677,
+      "maxMargin": -677
+    },
+    {
+      "parameter": "adPerMinute",
+      "value": 8,
+      "match": "best_vs_default",
+      "meanMargin": 173,
+      "minMargin": 173,
+      "maxMargin": 173
+    },
+    {
+      "parameter": "adPerMinute",
+      "value": 8,
+      "match": "exposed_no_recovery",
+      "meanMargin": -756,
+      "minMargin": -756,
+      "maxMargin": -756
+    },
+    {
+      "parameter": "adPerMinute",
+      "value": 8,
+      "match": "exposed_recovery",
+      "meanMargin": -607,
+      "minMargin": -607,
+      "maxMargin": -607
+    },
+    {
+      "parameter": "adPerMinute",
+      "value": 8,
+      "match": "full_vs_lean",
+      "meanMargin": 98,
+      "minMargin": 98,
+      "maxMargin": 98
+    },
+    {
+      "parameter": "adPerMinute",
+      "value": 8,
+      "match": "policy_change",
+      "meanMargin": -762,
+      "minMargin": -762,
+      "maxMargin": -762
+    },
+    {
+      "parameter": "awarenessRate",
+      "value": 0.0048,
+      "match": "best_vs_default",
+      "meanMargin": 184,
+      "minMargin": 184,
+      "maxMargin": 184
+    },
+    {
+      "parameter": "awarenessRate",
+      "value": 0.0048,
+      "match": "exposed_no_recovery",
+      "meanMargin": -762,
+      "minMargin": -762,
+      "maxMargin": -762
+    },
+    {
+      "parameter": "awarenessRate",
+      "value": 0.0048,
+      "match": "exposed_recovery",
+      "meanMargin": -599,
+      "minMargin": -599,
+      "maxMargin": -599
+    },
+    {
+      "parameter": "awarenessRate",
+      "value": 0.0048,
+      "match": "full_vs_lean",
+      "meanMargin": 165,
+      "minMargin": 165,
+      "maxMargin": 165
+    },
+    {
+      "parameter": "awarenessRate",
+      "value": 0.0048,
+      "match": "policy_change",
+      "meanMargin": -675,
+      "minMargin": -675,
+      "maxMargin": -675
+    },
+    {
+      "parameter": "awarenessRate",
+      "value": 0.0072,
+      "match": "best_vs_default",
+      "meanMargin": 183,
+      "minMargin": 183,
+      "maxMargin": 183
+    },
+    {
+      "parameter": "awarenessRate",
+      "value": 0.0072,
+      "match": "exposed_no_recovery",
+      "meanMargin": -789,
+      "minMargin": -789,
+      "maxMargin": -789
+    },
+    {
+      "parameter": "awarenessRate",
+      "value": 0.0072,
+      "match": "exposed_recovery",
+      "meanMargin": -619,
+      "minMargin": -619,
+      "maxMargin": -619
+    },
+    {
+      "parameter": "awarenessRate",
+      "value": 0.0072,
+      "match": "full_vs_lean",
+      "meanMargin": 121,
+      "minMargin": 121,
+      "maxMargin": 121
+    },
+    {
+      "parameter": "awarenessRate",
+      "value": 0.0072,
+      "match": "policy_change",
+      "meanMargin": -679,
+      "minMargin": -679,
+      "maxMargin": -679
+    },
+    {
+      "parameter": "baseline",
+      "value": 0,
+      "match": "best_vs_default",
+      "meanMargin": 183,
+      "minMargin": 183,
+      "maxMargin": 183
+    },
+    {
+      "parameter": "baseline",
+      "value": 0,
+      "match": "exposed_no_recovery",
+      "meanMargin": -777,
+      "minMargin": -777,
+      "maxMargin": -777
+    },
+    {
+      "parameter": "baseline",
+      "value": 0,
+      "match": "exposed_recovery",
+      "meanMargin": -610,
+      "minMargin": -610,
+      "maxMargin": -610
+    },
+    {
+      "parameter": "baseline",
+      "value": 0,
+      "match": "full_vs_lean",
+      "meanMargin": 143,
+      "minMargin": 143,
+      "maxMargin": 143
+    },
+    {
+      "parameter": "baseline",
+      "value": 0,
+      "match": "policy_change",
+      "meanMargin": -678,
+      "minMargin": -678,
+      "maxMargin": -678
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 10,
+      "match": "best_vs_default",
+      "meanMargin": 183,
+      "minMargin": 183,
+      "maxMargin": 183
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 10,
+      "match": "exposed_no_recovery",
+      "meanMargin": -367,
+      "minMargin": -367,
+      "maxMargin": -367
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 10,
+      "match": "exposed_recovery",
+      "meanMargin": -197,
+      "minMargin": -197,
+      "maxMargin": -197
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 10,
+      "match": "full_vs_lean",
+      "meanMargin": 143,
+      "minMargin": 143,
+      "maxMargin": 143
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 10,
+      "match": "policy_change",
+      "meanMargin": -678,
+      "minMargin": -678,
+      "maxMargin": -678
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 15,
+      "match": "best_vs_default",
+      "meanMargin": 183,
+      "minMargin": 183,
+      "maxMargin": 183
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 15,
+      "match": "exposed_no_recovery",
+      "meanMargin": -573,
+      "minMargin": -573,
+      "maxMargin": -573
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 15,
+      "match": "exposed_recovery",
+      "meanMargin": -404,
+      "minMargin": -404,
+      "maxMargin": -404
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 15,
+      "match": "full_vs_lean",
+      "meanMargin": 143,
+      "minMargin": 143,
+      "maxMargin": 143
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 15,
+      "match": "policy_change",
+      "meanMargin": -678,
+      "minMargin": -678,
+      "maxMargin": -678
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 25,
+      "match": "best_vs_default",
+      "meanMargin": 183,
+      "minMargin": 183,
+      "maxMargin": 183
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 25,
+      "match": "exposed_no_recovery",
+      "meanMargin": -978,
+      "minMargin": -978,
+      "maxMargin": -978
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 25,
+      "match": "exposed_recovery",
+      "meanMargin": -813,
+      "minMargin": -813,
+      "maxMargin": -813
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 25,
+      "match": "full_vs_lean",
+      "meanMargin": 143,
+      "minMargin": 143,
+      "maxMargin": 143
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 25,
+      "match": "policy_change",
+      "meanMargin": -678,
+      "minMargin": -678,
+      "maxMargin": -678
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 30,
+      "match": "best_vs_default",
+      "meanMargin": 183,
+      "minMargin": 183,
+      "maxMargin": 183
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 30,
+      "match": "exposed_no_recovery",
+      "meanMargin": -1177,
+      "minMargin": -1177,
+      "maxMargin": -1177
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 30,
+      "match": "exposed_recovery",
+      "meanMargin": -1014,
+      "minMargin": -1014,
+      "maxMargin": -1014
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 30,
+      "match": "full_vs_lean",
+      "meanMargin": 143,
+      "minMargin": 143,
+      "maxMargin": 143
+    },
+    {
+      "parameter": "exposurePenalty",
+      "value": 30,
+      "match": "policy_change",
+      "meanMargin": -678,
+      "minMargin": -678,
+      "maxMargin": -678
+    },
+    {
+      "parameter": "focusedAdContact",
+      "value": 1.2,
+      "match": "best_vs_default",
+      "meanMargin": 183,
+      "minMargin": 183,
+      "maxMargin": 183
+    },
+    {
+      "parameter": "focusedAdContact",
+      "value": 1.2,
+      "match": "exposed_no_recovery",
+      "meanMargin": -777,
+      "minMargin": -777,
+      "maxMargin": -777
+    },
+    {
+      "parameter": "focusedAdContact",
+      "value": 1.2,
+      "match": "exposed_recovery",
+      "meanMargin": -610,
+      "minMargin": -610,
+      "maxMargin": -610
+    },
+    {
+      "parameter": "focusedAdContact",
+      "value": 1.2,
+      "match": "full_vs_lean",
+      "meanMargin": 143,
+      "minMargin": 143,
+      "maxMargin": 143
+    },
+    {
+      "parameter": "focusedAdContact",
+      "value": 1.2,
+      "match": "policy_change",
+      "meanMargin": -678,
+      "minMargin": -678,
+      "maxMargin": -678
+    },
+    {
+      "parameter": "focusedAdContact",
+      "value": 2.4,
+      "match": "best_vs_default",
+      "meanMargin": 183,
+      "minMargin": 183,
+      "maxMargin": 183
+    },
+    {
+      "parameter": "focusedAdContact",
+      "value": 2.4,
+      "match": "exposed_no_recovery",
+      "meanMargin": -777,
+      "minMargin": -777,
+      "maxMargin": -777
+    },
+    {
+      "parameter": "focusedAdContact",
+      "value": 2.4,
+      "match": "exposed_recovery",
+      "meanMargin": -610,
+      "minMargin": -610,
+      "maxMargin": -610
+    },
+    {
+      "parameter": "focusedAdContact",
+      "value": 2.4,
+      "match": "full_vs_lean",
+      "meanMargin": 143,
+      "minMargin": 143,
+      "maxMargin": 143
+    },
+    {
+      "parameter": "focusedAdContact",
+      "value": 2.4,
+      "match": "policy_change",
+      "meanMargin": -678,
+      "minMargin": -678,
+      "maxMargin": -678
+    },
+    {
+      "parameter": "focusedAdPerMinute",
+      "value": 12,
+      "match": "best_vs_default",
+      "meanMargin": 183,
+      "minMargin": 183,
+      "maxMargin": 183
+    },
+    {
+      "parameter": "focusedAdPerMinute",
+      "value": 12,
+      "match": "exposed_no_recovery",
+      "meanMargin": -777,
+      "minMargin": -777,
+      "maxMargin": -777
+    },
+    {
+      "parameter": "focusedAdPerMinute",
+      "value": 12,
+      "match": "exposed_recovery",
+      "meanMargin": -610,
+      "minMargin": -610,
+      "maxMargin": -610
+    },
+    {
+      "parameter": "focusedAdPerMinute",
+      "value": 12,
+      "match": "full_vs_lean",
+      "meanMargin": 143,
+      "minMargin": 143,
+      "maxMargin": 143
+    },
+    {
+      "parameter": "focusedAdPerMinute",
+      "value": 12,
+      "match": "policy_change",
+      "meanMargin": -678,
+      "minMargin": -678,
+      "maxMargin": -678
+    },
+    {
+      "parameter": "focusedAdPerMinute",
+      "value": 24,
+      "match": "best_vs_default",
+      "meanMargin": 183,
+      "minMargin": 183,
+      "maxMargin": 183
+    },
+    {
+      "parameter": "focusedAdPerMinute",
+      "value": 24,
+      "match": "exposed_no_recovery",
+      "meanMargin": -777,
+      "minMargin": -777,
+      "maxMargin": -777
+    },
+    {
+      "parameter": "focusedAdPerMinute",
+      "value": 24,
+      "match": "exposed_recovery",
+      "meanMargin": -610,
+      "minMargin": -610,
+      "maxMargin": -610
+    },
+    {
+      "parameter": "focusedAdPerMinute",
+      "value": 24,
+      "match": "full_vs_lean",
+      "meanMargin": 143,
+      "minMargin": 143,
+      "maxMargin": 143
+    },
+    {
+      "parameter": "focusedAdPerMinute",
+      "value": 24,
+      "match": "policy_change",
+      "meanMargin": -678,
+      "minMargin": -678,
+      "maxMargin": -678
+    },
+    {
+      "parameter": "fundraiseFatigueStep",
+      "value": 2,
+      "match": "best_vs_default",
+      "meanMargin": 183,
+      "minMargin": 183,
+      "maxMargin": 183
+    },
+    {
+      "parameter": "fundraiseFatigueStep",
+      "value": 2,
+      "match": "exposed_no_recovery",
+      "meanMargin": -784,
+      "minMargin": -784,
+      "maxMargin": -784
+    },
+    {
+      "parameter": "fundraiseFatigueStep",
+      "value": 2,
+      "match": "exposed_recovery",
+      "meanMargin": -617,
+      "minMargin": -617,
+      "maxMargin": -617
+    },
+    {
+      "parameter": "fundraiseFatigueStep",
+      "value": 2,
+      "match": "full_vs_lean",
+      "meanMargin": 143,
+      "minMargin": 143,
+      "maxMargin": 143
+    },
+    {
+      "parameter": "fundraiseFatigueStep",
+      "value": 2,
+      "match": "policy_change",
+      "meanMargin": -678,
+      "minMargin": -678,
+      "maxMargin": -678
+    },
+    {
+      "parameter": "fundraiseFatigueStep",
+      "value": 4,
+      "match": "best_vs_default",
+      "meanMargin": 183,
+      "minMargin": 183,
+      "maxMargin": 183
+    },
+    {
+      "parameter": "fundraiseFatigueStep",
+      "value": 4,
+      "match": "exposed_no_recovery",
+      "meanMargin": -777,
+      "minMargin": -777,
+      "maxMargin": -777
+    },
+    {
+      "parameter": "fundraiseFatigueStep",
+      "value": 4,
+      "match": "exposed_recovery",
+      "meanMargin": -610,
+      "minMargin": -610,
+      "maxMargin": -610
+    },
+    {
+      "parameter": "fundraiseFatigueStep",
+      "value": 4,
+      "match": "full_vs_lean",
+      "meanMargin": 143,
+      "minMargin": 143,
+      "maxMargin": 143
+    },
+    {
+      "parameter": "fundraiseFatigueStep",
+      "value": 4,
+      "match": "policy_change",
+      "meanMargin": -678,
+      "minMargin": -678,
+      "maxMargin": -678
+    },
+    {
+      "parameter": "fundraiseRecoverSeconds",
+      "value": 120,
+      "match": "best_vs_default",
+      "meanMargin": 183,
+      "minMargin": 183,
+      "maxMargin": 183
+    },
+    {
+      "parameter": "fundraiseRecoverSeconds",
+      "value": 120,
+      "match": "exposed_no_recovery",
+      "meanMargin": -777,
+      "minMargin": -777,
+      "maxMargin": -777
+    },
+    {
+      "parameter": "fundraiseRecoverSeconds",
+      "value": 120,
+      "match": "exposed_recovery",
+      "meanMargin": -610,
+      "minMargin": -610,
+      "maxMargin": -610
+    },
+    {
+      "parameter": "fundraiseRecoverSeconds",
+      "value": 120,
+      "match": "full_vs_lean",
+      "meanMargin": 143,
+      "minMargin": 143,
+      "maxMargin": 143
+    },
+    {
+      "parameter": "fundraiseRecoverSeconds",
+      "value": 120,
+      "match": "policy_change",
+      "meanMargin": -678,
+      "minMargin": -678,
+      "maxMargin": -678
+    },
+    {
+      "parameter": "fundraiseRecoverSeconds",
+      "value": 240,
+      "match": "best_vs_default",
+      "meanMargin": 183,
+      "minMargin": 183,
+      "maxMargin": 183
+    },
+    {
+      "parameter": "fundraiseRecoverSeconds",
+      "value": 240,
+      "match": "exposed_no_recovery",
+      "meanMargin": -777,
+      "minMargin": -777,
+      "maxMargin": -777
+    },
+    {
+      "parameter": "fundraiseRecoverSeconds",
+      "value": 240,
+      "match": "exposed_recovery",
+      "meanMargin": -610,
+      "minMargin": -610,
+      "maxMargin": -610
+    },
+    {
+      "parameter": "fundraiseRecoverSeconds",
+      "value": 240,
+      "match": "full_vs_lean",
+      "meanMargin": 143,
+      "minMargin": 143,
+      "maxMargin": 143
+    },
+    {
+      "parameter": "fundraiseRecoverSeconds",
+      "value": 240,
+      "match": "policy_change",
+      "meanMargin": -678,
+      "minMargin": -678,
+      "maxMargin": -678
+    },
+    {
+      "parameter": "policyPenalty",
+      "value": 0,
+      "match": "best_vs_default",
+      "meanMargin": 183,
+      "minMargin": 183,
+      "maxMargin": 183
+    },
+    {
+      "parameter": "policyPenalty",
+      "value": 0,
+      "match": "exposed_no_recovery",
+      "meanMargin": -777,
+      "minMargin": -777,
+      "maxMargin": -777
+    },
+    {
+      "parameter": "policyPenalty",
+      "value": 0,
+      "match": "exposed_recovery",
+      "meanMargin": -610,
+      "minMargin": -610,
+      "maxMargin": -610
+    },
+    {
+      "parameter": "policyPenalty",
+      "value": 0,
+      "match": "full_vs_lean",
+      "meanMargin": 143,
+      "minMargin": 143,
+      "maxMargin": 143
+    },
+    {
+      "parameter": "policyPenalty",
+      "value": 0,
+      "match": "policy_change",
+      "meanMargin": -460,
+      "minMargin": -460,
+      "maxMargin": -460
+    },
+    {
+      "parameter": "policyPenalty",
+      "value": 10,
+      "match": "best_vs_default",
+      "meanMargin": 183,
+      "minMargin": 183,
+      "maxMargin": 183
+    },
+    {
+      "parameter": "policyPenalty",
+      "value": 10,
+      "match": "exposed_no_recovery",
+      "meanMargin": -777,
+      "minMargin": -777,
+      "maxMargin": -777
+    },
+    {
+      "parameter": "policyPenalty",
+      "value": 10,
+      "match": "exposed_recovery",
+      "meanMargin": -610,
+      "minMargin": -610,
+      "maxMargin": -610
+    },
+    {
+      "parameter": "policyPenalty",
+      "value": 10,
+      "match": "full_vs_lean",
+      "meanMargin": 143,
+      "minMargin": 143,
+      "maxMargin": 143
+    },
+    {
+      "parameter": "policyPenalty",
+      "value": 10,
+      "match": "policy_change",
+      "meanMargin": -894,
+      "minMargin": -894,
+      "maxMargin": -894
+    },
+    {
+      "parameter": "recoverGain",
+      "value": 4,
+      "match": "best_vs_default",
+      "meanMargin": 183,
+      "minMargin": 183,
+      "maxMargin": 183
+    },
+    {
+      "parameter": "recoverGain",
+      "value": 4,
+      "match": "exposed_no_recovery",
+      "meanMargin": -777,
+      "minMargin": -777,
+      "maxMargin": -777
+    },
+    {
+      "parameter": "recoverGain",
+      "value": 4,
+      "match": "exposed_recovery",
+      "meanMargin": -645,
+      "minMargin": -645,
+      "maxMargin": -645
+    },
+    {
+      "parameter": "recoverGain",
+      "value": 4,
+      "match": "full_vs_lean",
+      "meanMargin": 143,
+      "minMargin": 143,
+      "maxMargin": 143
+    },
+    {
+      "parameter": "recoverGain",
+      "value": 4,
+      "match": "policy_change",
+      "meanMargin": -678,
+      "minMargin": -678,
+      "maxMargin": -678
+    },
+    {
+      "parameter": "recoverGain",
+      "value": 6,
+      "match": "best_vs_default",
+      "meanMargin": 183,
+      "minMargin": 183,
+      "maxMargin": 183
+    },
+    {
+      "parameter": "recoverGain",
+      "value": 6,
+      "match": "exposed_no_recovery",
+      "meanMargin": -777,
+      "minMargin": -777,
+      "maxMargin": -777
+    },
+    {
+      "parameter": "recoverGain",
+      "value": 6,
+      "match": "exposed_recovery",
+      "meanMargin": -574,
+      "minMargin": -574,
+      "maxMargin": -574
+    },
+    {
+      "parameter": "recoverGain",
+      "value": 6,
+      "match": "full_vs_lean",
+      "meanMargin": 143,
+      "minMargin": 143,
+      "maxMargin": 143
+    },
+    {
+      "parameter": "recoverGain",
+      "value": 6,
+      "match": "policy_change",
+      "meanMargin": -678,
+      "minMargin": -678,
+      "maxMargin": -678
+    },
+    {
+      "parameter": "speechContact",
+      "value": 0.8,
+      "match": "best_vs_default",
+      "meanMargin": 185,
+      "minMargin": 185,
+      "maxMargin": 185
+    },
+    {
+      "parameter": "speechContact",
+      "value": 0.8,
+      "match": "exposed_no_recovery",
+      "meanMargin": -776,
+      "minMargin": -776,
+      "maxMargin": -776
+    },
+    {
+      "parameter": "speechContact",
+      "value": 0.8,
+      "match": "exposed_recovery",
+      "meanMargin": -609,
+      "minMargin": -609,
+      "maxMargin": -609
+    },
+    {
+      "parameter": "speechContact",
+      "value": 0.8,
+      "match": "full_vs_lean",
+      "meanMargin": 164,
+      "minMargin": 164,
+      "maxMargin": 164
+    },
+    {
+      "parameter": "speechContact",
+      "value": 0.8,
+      "match": "policy_change",
+      "meanMargin": -684,
+      "minMargin": -684,
+      "maxMargin": -684
+    },
+    {
+      "parameter": "speechContact",
+      "value": 1.2,
+      "match": "best_vs_default",
+      "meanMargin": 182,
+      "minMargin": 182,
+      "maxMargin": 182
+    },
+    {
+      "parameter": "speechContact",
+      "value": 1.2,
+      "match": "exposed_no_recovery",
+      "meanMargin": -777,
+      "minMargin": -777,
+      "maxMargin": -777
+    },
+    {
+      "parameter": "speechContact",
+      "value": 1.2,
+      "match": "exposed_recovery",
+      "meanMargin": -611,
+      "minMargin": -611,
+      "maxMargin": -611
+    },
+    {
+      "parameter": "speechContact",
+      "value": 1.2,
+      "match": "full_vs_lean",
+      "meanMargin": 129,
+      "minMargin": 129,
+      "maxMargin": 129
+    },
+    {
+      "parameter": "speechContact",
+      "value": 1.2,
+      "match": "policy_change",
+      "meanMargin": -673,
+      "minMargin": -673,
+      "maxMargin": -673
+    },
+    {
+      "parameter": "staffContact",
+      "value": 0.36,
+      "match": "best_vs_default",
+      "meanMargin": 198,
+      "minMargin": 198,
+      "maxMargin": 198
+    },
+    {
+      "parameter": "staffContact",
+      "value": 0.36,
+      "match": "exposed_no_recovery",
+      "meanMargin": -769,
+      "minMargin": -769,
+      "maxMargin": -769
+    },
+    {
+      "parameter": "staffContact",
+      "value": 0.36,
+      "match": "exposed_recovery",
+      "meanMargin": -603,
+      "minMargin": -603,
+      "maxMargin": -603
+    },
+    {
+      "parameter": "staffContact",
+      "value": 0.36,
+      "match": "full_vs_lean",
+      "meanMargin": 176,
+      "minMargin": 176,
+      "maxMargin": 176
+    },
+    {
+      "parameter": "staffContact",
+      "value": 0.36,
+      "match": "policy_change",
+      "meanMargin": -680,
+      "minMargin": -680,
+      "maxMargin": -680
+    },
+    {
+      "parameter": "staffContact",
+      "value": 0.54,
+      "match": "best_vs_default",
+      "meanMargin": 172,
+      "minMargin": 172,
+      "maxMargin": 172
+    },
+    {
+      "parameter": "staffContact",
+      "value": 0.54,
+      "match": "exposed_no_recovery",
+      "meanMargin": -784,
+      "minMargin": -784,
+      "maxMargin": -784
+    },
+    {
+      "parameter": "staffContact",
+      "value": 0.54,
+      "match": "exposed_recovery",
+      "meanMargin": -614,
+      "minMargin": -614,
+      "maxMargin": -614
+    },
+    {
+      "parameter": "staffContact",
+      "value": 0.54,
+      "match": "full_vs_lean",
+      "meanMargin": 119,
+      "minMargin": 119,
+      "maxMargin": 119
+    },
+    {
+      "parameter": "staffContact",
+      "value": 0.54,
+      "match": "policy_change",
+      "meanMargin": -674,
+      "minMargin": -674,
+      "maxMargin": -674
+    },
+    {
+      "parameter": "supportTimeConstant",
+      "value": 30,
+      "match": "best_vs_default",
+      "meanMargin": 180,
+      "minMargin": 180,
+      "maxMargin": 180
+    },
+    {
+      "parameter": "supportTimeConstant",
+      "value": 30,
+      "match": "exposed_no_recovery",
+      "meanMargin": -789,
+      "minMargin": -789,
+      "maxMargin": -789
+    },
+    {
+      "parameter": "supportTimeConstant",
+      "value": 30,
+      "match": "exposed_recovery",
+      "meanMargin": -604,
+      "minMargin": -604,
+      "maxMargin": -604
+    },
+    {
+      "parameter": "supportTimeConstant",
+      "value": 30,
+      "match": "full_vs_lean",
+      "meanMargin": 138,
+      "minMargin": 138,
+      "maxMargin": 138
+    },
+    {
+      "parameter": "supportTimeConstant",
+      "value": 30,
+      "match": "policy_change",
+      "meanMargin": -659,
+      "minMargin": -659,
+      "maxMargin": -659
+    },
+    {
+      "parameter": "supportTimeConstant",
+      "value": 60,
+      "match": "best_vs_default",
+      "meanMargin": 187,
+      "minMargin": 187,
+      "maxMargin": 187
+    },
+    {
+      "parameter": "supportTimeConstant",
+      "value": 60,
+      "match": "exposed_no_recovery",
+      "meanMargin": -751,
+      "minMargin": -751,
+      "maxMargin": -751
+    },
+    {
+      "parameter": "supportTimeConstant",
+      "value": 60,
+      "match": "exposed_recovery",
+      "meanMargin": -602,
+      "minMargin": -602,
+      "maxMargin": -602
+    },
+    {
+      "parameter": "supportTimeConstant",
+      "value": 60,
+      "match": "full_vs_lean",
+      "meanMargin": 149,
+      "minMargin": 149,
+      "maxMargin": 149
+    },
+    {
+      "parameter": "supportTimeConstant",
+      "value": 60,
+      "match": "policy_change",
+      "meanMargin": -696,
+      "minMargin": -696,
+      "maxMargin": -696
+    },
+    {
+      "parameter": "temperature",
+      "value": 0.4,
+      "match": "best_vs_default",
+      "meanMargin": 225,
+      "minMargin": 225,
+      "maxMargin": 225
+    },
+    {
+      "parameter": "temperature",
+      "value": 0.4,
+      "match": "exposed_no_recovery",
+      "meanMargin": -1002,
+      "minMargin": -1002,
+      "maxMargin": -1002
+    },
+    {
+      "parameter": "temperature",
+      "value": 0.4,
+      "match": "exposed_recovery",
+      "meanMargin": -788,
+      "minMargin": -788,
+      "maxMargin": -788
+    },
+    {
+      "parameter": "temperature",
+      "value": 0.4,
+      "match": "full_vs_lean",
+      "meanMargin": 184,
+      "minMargin": 184,
+      "maxMargin": 184
+    },
+    {
+      "parameter": "temperature",
+      "value": 0.4,
+      "match": "policy_change",
+      "meanMargin": -873,
+      "minMargin": -873,
+      "maxMargin": -873
+    },
+    {
+      "parameter": "temperature",
+      "value": 0.6,
+      "match": "best_vs_default",
+      "meanMargin": 153,
+      "minMargin": 153,
+      "maxMargin": 153
+    },
+    {
+      "parameter": "temperature",
+      "value": 0.6,
+      "match": "exposed_no_recovery",
+      "meanMargin": -631,
+      "minMargin": -631,
+      "maxMargin": -631
+    },
+    {
+      "parameter": "temperature",
+      "value": 0.6,
+      "match": "exposed_recovery",
+      "meanMargin": -495,
+      "minMargin": -495,
+      "maxMargin": -495
+    },
+    {
+      "parameter": "temperature",
+      "value": 0.6,
+      "match": "full_vs_lean",
+      "meanMargin": 116,
+      "minMargin": 116,
+      "maxMargin": 116
+    },
+    {
+      "parameter": "temperature",
+      "value": 0.6,
+      "match": "policy_change",
+      "meanMargin": -550,
+      "minMargin": -550,
+      "maxMargin": -550
+    },
+    {
+      "parameter": "understandingRate",
+      "value": 0.0096,
+      "match": "best_vs_default",
+      "meanMargin": 210,
+      "minMargin": 210,
+      "maxMargin": 210
+    },
+    {
+      "parameter": "understandingRate",
+      "value": 0.0096,
+      "match": "exposed_no_recovery",
+      "meanMargin": -771,
+      "minMargin": -771,
+      "maxMargin": -771
+    },
+    {
+      "parameter": "understandingRate",
+      "value": 0.0096,
+      "match": "exposed_recovery",
+      "meanMargin": -605,
+      "minMargin": -605,
+      "maxMargin": -605
+    },
+    {
+      "parameter": "understandingRate",
+      "value": 0.0096,
+      "match": "full_vs_lean",
+      "meanMargin": 164,
+      "minMargin": 164,
+      "maxMargin": 164
+    },
+    {
+      "parameter": "understandingRate",
+      "value": 0.0096,
+      "match": "policy_change",
+      "meanMargin": -687,
+      "minMargin": -687,
+      "maxMargin": -687
+    },
+    {
+      "parameter": "understandingRate",
+      "value": 0.0144,
+      "match": "best_vs_default",
+      "meanMargin": 164,
+      "minMargin": 164,
+      "maxMargin": 164
+    },
+    {
+      "parameter": "understandingRate",
+      "value": 0.0144,
+      "match": "exposed_no_recovery",
+      "meanMargin": -781,
+      "minMargin": -781,
+      "maxMargin": -781
+    },
+    {
+      "parameter": "understandingRate",
+      "value": 0.0144,
+      "match": "exposed_recovery",
+      "meanMargin": -613,
+      "minMargin": -613,
+      "maxMargin": -613
+    },
+    {
+      "parameter": "understandingRate",
+      "value": 0.0144,
+      "match": "full_vs_lean",
+      "meanMargin": 130,
+      "minMargin": 130,
+      "maxMargin": 130
+    },
+    {
+      "parameter": "understandingRate",
+      "value": 0.0144,
+      "match": "policy_change",
+      "meanMargin": -659,
+      "minMargin": -659,
+      "maxMargin": -659
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+---
+description: ゲームの機能変更と計算仕様・バランス評価方法を同期する
+alwaysApply: true
+---
+
+プロジェクトルートの `AGENTS.md` の「計算仕様とバランス評価を実装と同期する」を適用する。
+機能追加・修正では、計算仕様と評価方法・実験コードへの影響を確認し、必要な更新を同じ変更に含める。
+推奨する評価頻度と再現手順は `docs/verification/balance-evaluation/README.md` を参照する。

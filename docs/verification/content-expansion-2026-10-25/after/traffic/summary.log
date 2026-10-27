@@ -1,0 +1,176 @@
+{
+  "counts": {
+    "policies": 1250,
+    "strategies": 392,
+    "actions": 900,
+    "secrets": 168,
+    "changes": 484,
+    "ablation": 21,
+    "sensitivity": 165,
+    "integrity": 1,
+    "timing": 122,
+    "policies_best": 625,
+    "funding": 36,
+    "strong_secrets": 40,
+    "policy_tradeoff": 4,
+    "saturation": 300,
+    "news": 50,
+    "tactics": 28
+  },
+  "strategyRanks": [
+    {
+      "name": "rotate_spaced",
+      "n": 26,
+      "wins": 26,
+      "draws": 0,
+      "losses": 0,
+      "meanMargin": 1125.615,
+      "worstMargin": 24,
+      "bestMargin": 3560,
+      "score": 1
+    },
+    {
+      "name": "rotate_mixed",
+      "n": 26,
+      "wins": 24,
+      "draws": 0,
+      "losses": 2,
+      "meanMargin": 1095.615,
+      "worstMargin": -32,
+      "bestMargin": 3532,
+      "score": 0.923
+    },
+    {
+      "name": "rotate_focused",
+      "n": 26,
+      "wins": 22,
+      "draws": 0,
+      "losses": 4,
+      "meanMargin": 680.192,
+      "worstMargin": -461,
+      "bestMargin": 3157,
+      "score": 0.846
+    },
+    {
+      "name": "rotate_best",
+      "n": 26,
+      "wins": 20,
+      "draws": 0,
+      "losses": 6,
+      "meanMargin": 500.5,
+      "worstMargin": -649,
+      "bestMargin": 3072,
+      "score": 0.769
+    },
+    {
+      "name": "rotate_300",
+      "n": 26,
+      "wins": 18,
+      "draws": 0,
+      "losses": 8,
+      "meanMargin": 486.154,
+      "worstMargin": -662,
+      "bestMargin": 3060,
+      "score": 0.692
+    },
+    {
+      "name": "rotate_unmanaged",
+      "n": 26,
+      "wins": 16,
+      "draws": 0,
+      "losses": 10,
+      "meanMargin": 459.846,
+      "worstMargin": -685,
+      "bestMargin": 3038,
+      "score": 0.615
+    },
+    {
+      "name": "rotate_90",
+      "n": 26,
+      "wins": 14,
+      "draws": 0,
+      "losses": 12,
+      "meanMargin": 441.038,
+      "worstMargin": -702,
+      "bestMargin": 3020,
+      "score": 0.538
+    },
+    {
+      "name": "lean_rotate",
+      "n": 26,
+      "wins": 12,
+      "draws": 0,
+      "losses": 14,
+      "meanMargin": 363.962,
+      "worstMargin": -774,
+      "bestMargin": 2954,
+      "score": 0.462
+    },
+    {
+      "name": "fixed_spread",
+      "n": 26,
+      "wins": 10,
+      "draws": 0,
+      "losses": 16,
+      "meanMargin": 68.346,
+      "worstMargin": -1047,
+      "bestMargin": 2591,
+      "score": 0.385
+    },
+    {
+      "name": "rotate_development",
+      "n": 26,
+      "wins": 7,
+      "draws": 0,
+      "losses": 19,
+      "meanMargin": -185.192,
+      "worstMargin": -1476,
+      "bestMargin": 2207,
+      "score": 0.269
+    },
+    {
+      "name": "staff_rotate",
+      "n": 26,
+      "wins": 7,
+      "draws": 0,
+      "losses": 19,
+      "meanMargin": -210.962,
+      "worstMargin": -1272,
+      "bestMargin": 2425,
+      "score": 0.269
+    },
+    {
+      "name": "candidate_rotate",
+      "n": 26,
+      "wins": 4,
+      "draws": 0,
+      "losses": 22,
+      "meanMargin": -454.846,
+      "worstMargin": -1486,
+      "bestMargin": 2190,
+      "score": 0.154
+    },
+    {
+      "name": "concentrated",
+      "n": 26,
+      "wins": 2,
+      "draws": 0,
+      "losses": 24,
+      "meanMargin": -1873.423,
+      "worstMargin": -2998,
+      "bestMargin": 588,
+      "score": 0.077
+    },
+    {
+      "name": "idle",
+      "n": 26,
+      "wins": 0,
+      "draws": 0,
+      "losses": 26,
+      "meanMargin": -2496.846,
+      "worstMargin": -3560,
+      "bestMargin": -580,
+      "score": 0
+    }
+  ]
+}

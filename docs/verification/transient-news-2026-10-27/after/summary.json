@@ -1,0 +1,556 @@
+{
+  "date": "2026-10-27",
+  "rulesVersion": "1.3.0",
+  "simulations": 420,
+  "elapsedSeconds": 95.71577366700001,
+  "policyNewsEffect": {
+    "min": -100,
+    "max": 47
+  },
+  "responseMargin": {
+    "min": -86,
+    "max": 245
+  },
+  "responseSpending": {
+    "min": -12.133333333333326,
+    "max": 2.133333333333354
+  },
+  "responseAdPreparation": {
+    "min": 30,
+    "max": 135
+  },
+  "responseSpeechSeconds": {
+    "min": -60,
+    "max": 60
+  },
+  "responseDeltas": [
+    {
+      "scenario": "employment",
+      "policy": "phased/maintain/maintain",
+      "focused": false,
+      "response": "instant",
+      "opponentResponse": "ignore",
+      "margin": -14,
+      "spent": -7,
+      "preparation": 90,
+      "speech": 60
+    },
+    {
+      "scenario": "employment",
+      "policy": "phased/maintain/maintain",
+      "focused": false,
+      "response": "instant",
+      "opponentResponse": "instant",
+      "margin": -14,
+      "spent": -7,
+      "preparation": 90,
+      "speech": 60
+    },
+    {
+      "scenario": "employment",
+      "policy": "phased/maintain/maintain",
+      "focused": false,
+      "response": "delay60",
+      "opponentResponse": "ignore",
+      "margin": -18,
+      "spent": -11.5,
+      "preparation": 135,
+      "speech": 60
+    },
+    {
+      "scenario": "employment",
+      "policy": "phased/maintain/maintain",
+      "focused": false,
+      "response": "delay60",
+      "opponentResponse": "instant",
+      "margin": -17,
+      "spent": -11.5,
+      "preparation": 135,
+      "speech": 60
+    },
+    {
+      "scenario": "employment",
+      "policy": "phased/maintain/maintain",
+      "focused": true,
+      "response": "instant",
+      "opponentResponse": "ignore",
+      "margin": -86,
+      "spent": 2.133333333333354,
+      "preparation": 30,
+      "speech": -60
+    },
+    {
+      "scenario": "employment",
+      "policy": "phased/maintain/maintain",
+      "focused": true,
+      "response": "instant",
+      "opponentResponse": "instant",
+      "margin": -86,
+      "spent": 2.133333333333354,
+      "preparation": 30,
+      "speech": -60
+    },
+    {
+      "scenario": "employment",
+      "policy": "phased/maintain/maintain",
+      "focused": true,
+      "response": "delay60",
+      "opponentResponse": "ignore",
+      "margin": 21,
+      "spent": -12.133333333333326,
+      "preparation": 72,
+      "speech": 0
+    },
+    {
+      "scenario": "employment",
+      "policy": "phased/maintain/maintain",
+      "focused": true,
+      "response": "delay60",
+      "opponentResponse": "instant",
+      "margin": 21,
+      "spent": -12.133333333333326,
+      "preparation": 72,
+      "speech": 0
+    },
+    {
+      "scenario": "employment",
+      "policy": "large/maintain/maintain",
+      "focused": false,
+      "response": "instant",
+      "opponentResponse": "ignore",
+      "margin": -42,
+      "spent": -7,
+      "preparation": 90,
+      "speech": 60
+    },
+    {
+      "scenario": "employment",
+      "policy": "large/maintain/maintain",
+      "focused": false,
+      "response": "instant",
+      "opponentResponse": "instant",
+      "margin": -42,
+      "spent": -7,
+      "preparation": 90,
+      "speech": 60
+    },
+    {
+      "scenario": "employment",
+      "policy": "large/maintain/maintain",
+      "focused": false,
+      "response": "delay60",
+      "opponentResponse": "ignore",
+      "margin": -32,
+      "spent": -11.5,
+      "preparation": 135,
+      "speech": 60
+    },
+    {
+      "scenario": "employment",
+      "policy": "large/maintain/maintain",
+      "focused": false,
+      "response": "delay60",
+      "opponentResponse": "instant",
+      "margin": -32,
+      "spent": -11.5,
+      "preparation": 135,
+      "speech": 60
+    },
+    {
+      "scenario": "employment",
+      "policy": "large/maintain/maintain",
+      "focused": true,
+      "response": "instant",
+      "opponentResponse": "ignore",
+      "margin": -34,
+      "spent": 2.133333333333354,
+      "preparation": 30,
+      "speech": -60
+    },
+    {
+      "scenario": "employment",
+      "policy": "large/maintain/maintain",
+      "focused": true,
+      "response": "instant",
+      "opponentResponse": "instant",
+      "margin": -34,
+      "spent": 2.133333333333354,
+      "preparation": 30,
+      "speech": -60
+    },
+    {
+      "scenario": "employment",
+      "policy": "large/maintain/maintain",
+      "focused": true,
+      "response": "delay60",
+      "opponentResponse": "ignore",
+      "margin": 16,
+      "spent": -12.133333333333326,
+      "preparation": 72,
+      "speech": 0
+    },
+    {
+      "scenario": "employment",
+      "policy": "large/maintain/maintain",
+      "focused": true,
+      "response": "delay60",
+      "opponentResponse": "instant",
+      "margin": 16,
+      "spent": -12.133333333333326,
+      "preparation": 72,
+      "speech": 0
+    },
+    {
+      "scenario": "traffic",
+      "policy": "phased/maintain/maintain",
+      "focused": false,
+      "response": "instant",
+      "opponentResponse": "ignore",
+      "margin": -17,
+      "spent": -7,
+      "preparation": 90,
+      "speech": 60
+    },
+    {
+      "scenario": "traffic",
+      "policy": "phased/maintain/maintain",
+      "focused": false,
+      "response": "instant",
+      "opponentResponse": "instant",
+      "margin": -17,
+      "spent": -7,
+      "preparation": 90,
+      "speech": 60
+    },
+    {
+      "scenario": "traffic",
+      "policy": "phased/maintain/maintain",
+      "focused": false,
+      "response": "delay60",
+      "opponentResponse": "ignore",
+      "margin": -8,
+      "spent": -11.5,
+      "preparation": 135,
+      "speech": 60
+    },
+    {
+      "scenario": "traffic",
+      "policy": "phased/maintain/maintain",
+      "focused": false,
+      "response": "delay60",
+      "opponentResponse": "instant",
+      "margin": -8,
+      "spent": -11.5,
+      "preparation": 135,
+      "speech": 60
+    },
+    {
+      "scenario": "traffic",
+      "policy": "phased/maintain/maintain",
+      "focused": true,
+      "response": "instant",
+      "opponentResponse": "ignore",
+      "margin": -32,
+      "spent": 2.133333333333354,
+      "preparation": 30,
+      "speech": -60
+    },
+    {
+      "scenario": "traffic",
+      "policy": "phased/maintain/maintain",
+      "focused": true,
+      "response": "instant",
+      "opponentResponse": "instant",
+      "margin": -32,
+      "spent": 2.133333333333354,
+      "preparation": 30,
+      "speech": -60
+    },
+    {
+      "scenario": "traffic",
+      "policy": "phased/maintain/maintain",
+      "focused": true,
+      "response": "delay60",
+      "opponentResponse": "ignore",
+      "margin": -43,
+      "spent": -12.133333333333326,
+      "preparation": 72,
+      "speech": 0
+    },
+    {
+      "scenario": "traffic",
+      "policy": "phased/maintain/maintain",
+      "focused": true,
+      "response": "delay60",
+      "opponentResponse": "instant",
+      "margin": -42,
+      "spent": -12.133333333333326,
+      "preparation": 72,
+      "speech": 0
+    },
+    {
+      "scenario": "traffic",
+      "policy": "large/maintain/maintain",
+      "focused": false,
+      "response": "instant",
+      "opponentResponse": "ignore",
+      "margin": -30,
+      "spent": -7,
+      "preparation": 90,
+      "speech": 60
+    },
+    {
+      "scenario": "traffic",
+      "policy": "large/maintain/maintain",
+      "focused": false,
+      "response": "instant",
+      "opponentResponse": "instant",
+      "margin": -31,
+      "spent": -7,
+      "preparation": 90,
+      "speech": 60
+    },
+    {
+      "scenario": "traffic",
+      "policy": "large/maintain/maintain",
+      "focused": false,
+      "response": "delay60",
+      "opponentResponse": "ignore",
+      "margin": -16,
+      "spent": -11.5,
+      "preparation": 135,
+      "speech": 60
+    },
+    {
+      "scenario": "traffic",
+      "policy": "large/maintain/maintain",
+      "focused": false,
+      "response": "delay60",
+      "opponentResponse": "instant",
+      "margin": -16,
+      "spent": -11.5,
+      "preparation": 135,
+      "speech": 60
+    },
+    {
+      "scenario": "traffic",
+      "policy": "large/maintain/maintain",
+      "focused": true,
+      "response": "instant",
+      "opponentResponse": "ignore",
+      "margin": 9,
+      "spent": 2.133333333333354,
+      "preparation": 30,
+      "speech": -60
+    },
+    {
+      "scenario": "traffic",
+      "policy": "large/maintain/maintain",
+      "focused": true,
+      "response": "instant",
+      "opponentResponse": "instant",
+      "margin": 10,
+      "spent": 2.133333333333354,
+      "preparation": 30,
+      "speech": -60
+    },
+    {
+      "scenario": "traffic",
+      "policy": "large/maintain/maintain",
+      "focused": true,
+      "response": "delay60",
+      "opponentResponse": "ignore",
+      "margin": -55,
+      "spent": -12.133333333333326,
+      "preparation": 72,
+      "speech": 0
+    },
+    {
+      "scenario": "traffic",
+      "policy": "large/maintain/maintain",
+      "focused": true,
+      "response": "delay60",
+      "opponentResponse": "instant",
+      "margin": -55,
+      "spent": -12.133333333333326,
+      "preparation": 72,
+      "speech": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/maintain",
+      "focused": false,
+      "response": "instant",
+      "opponentResponse": "ignore",
+      "margin": -20,
+      "spent": -7,
+      "preparation": 90,
+      "speech": 60
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/maintain",
+      "focused": false,
+      "response": "instant",
+      "opponentResponse": "instant",
+      "margin": -20,
+      "spent": -7,
+      "preparation": 90,
+      "speech": 60
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/maintain",
+      "focused": false,
+      "response": "delay60",
+      "opponentResponse": "ignore",
+      "margin": -56,
+      "spent": -11.5,
+      "preparation": 135,
+      "speech": 60
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/maintain",
+      "focused": false,
+      "response": "delay60",
+      "opponentResponse": "instant",
+      "margin": -55,
+      "spent": -11.5,
+      "preparation": 135,
+      "speech": 60
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/maintain",
+      "focused": true,
+      "response": "instant",
+      "opponentResponse": "ignore",
+      "margin": 168,
+      "spent": 2.133333333333354,
+      "preparation": 30,
+      "speech": -60
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/maintain",
+      "focused": true,
+      "response": "instant",
+      "opponentResponse": "instant",
+      "margin": 169,
+      "spent": 2.133333333333354,
+      "preparation": 30,
+      "speech": -60
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/maintain",
+      "focused": true,
+      "response": "delay60",
+      "opponentResponse": "ignore",
+      "margin": 77,
+      "spent": -12.133333333333326,
+      "preparation": 72,
+      "speech": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "phased/maintain/maintain",
+      "focused": true,
+      "response": "delay60",
+      "opponentResponse": "instant",
+      "margin": 77,
+      "spent": -12.133333333333326,
+      "preparation": 72,
+      "speech": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "large/maintain/maintain",
+      "focused": false,
+      "response": "instant",
+      "opponentResponse": "ignore",
+      "margin": -33,
+      "spent": -7,
+      "preparation": 90,
+      "speech": 60
+    },
+    {
+      "scenario": "services",
+      "policy": "large/maintain/maintain",
+      "focused": false,
+      "response": "instant",
+      "opponentResponse": "instant",
+      "margin": -34,
+      "spent": -7,
+      "preparation": 90,
+      "speech": 60
+    },
+    {
+      "scenario": "services",
+      "policy": "large/maintain/maintain",
+      "focused": false,
+      "response": "delay60",
+      "opponentResponse": "ignore",
+      "margin": -58,
+      "spent": -11.5,
+      "preparation": 135,
+      "speech": 60
+    },
+    {
+      "scenario": "services",
+      "policy": "large/maintain/maintain",
+      "focused": false,
+      "response": "delay60",
+      "opponentResponse": "instant",
+      "margin": -58,
+      "spent": -11.5,
+      "preparation": 135,
+      "speech": 60
+    },
+    {
+      "scenario": "services",
+      "policy": "large/maintain/maintain",
+      "focused": true,
+      "response": "instant",
+      "opponentResponse": "ignore",
+      "margin": 244,
+      "spent": 2.133333333333354,
+      "preparation": 30,
+      "speech": -60
+    },
+    {
+      "scenario": "services",
+      "policy": "large/maintain/maintain",
+      "focused": true,
+      "response": "instant",
+      "opponentResponse": "instant",
+      "margin": 245,
+      "spent": 2.133333333333354,
+      "preparation": 30,
+      "speech": -60
+    },
+    {
+      "scenario": "services",
+      "policy": "large/maintain/maintain",
+      "focused": true,
+      "response": "delay60",
+      "opponentResponse": "ignore",
+      "margin": 62,
+      "spent": -12.133333333333326,
+      "preparation": 72,
+      "speech": 0
+    },
+    {
+      "scenario": "services",
+      "policy": "large/maintain/maintain",
+      "focused": true,
+      "response": "delay60",
+      "opponentResponse": "instant",
+      "margin": 62,
+      "spent": -12.133333333333326,
+      "preparation": 72,
+      "speech": 0
+    }
+  ]
+}

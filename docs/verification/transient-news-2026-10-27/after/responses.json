@@ -1,0 +1,4682 @@
+[
+  {
+    "scenario": "employment",
+    "policy": "phased/maintain/maintain",
+    "focused": false,
+    "response": "ignore",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4468,
+        "b": 4468
+      },
+      "margin": 0,
+      "abstention": 1062,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4518913915107138,
+            "b": 0.4518913915107138
+          },
+          "abstention": 0.09621721697857231
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4381546956691004,
+            "b": 0.4381546956691004
+          },
+          "abstention": 0.12369060866179916
+        },
+        "suburban": {
+          "support": {
+            "a": 0.44597172821811343,
+            "b": 0.44597172821811343
+          },
+          "abstention": 0.10805654356377326
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4527609277922008,
+            "b": 0.4527609277922008
+          },
+          "abstention": 0.09447814441559867
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "phased/maintain/maintain",
+    "focused": false,
+    "response": "ignore",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4474,
+        "b": 4460
+      },
+      "margin": 14,
+      "abstention": 1065,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.448452863706708,
+            "b": 0.4560247087261061
+          },
+          "abstention": 0.09552242756718594
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.44285977789511155,
+            "b": 0.4320965702330904
+          },
+          "abstention": 0.1250436518717982
+        },
+        "suburban": {
+          "support": {
+            "a": 0.4429352042853855,
+            "b": 0.4496261760062432
+          },
+          "abstention": 0.10743861970837144
+        },
+        "hillside": {
+          "support": {
+            "a": 0.45884717013080595,
+            "b": 0.4454780296211077
+          },
+          "abstention": 0.09567480024808636
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "phased/maintain/maintain",
+    "focused": false,
+    "response": "instant",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4460,
+        "b": 4474
+      },
+      "margin": -14,
+      "abstention": 1065,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4560247087261061,
+            "b": 0.448452863706708
+          },
+          "abstention": 0.09552242756718594
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4320965702330904,
+            "b": 0.44285977789511144
+          },
+          "abstention": 0.1250436518717982
+        },
+        "suburban": {
+          "support": {
+            "a": 0.44962617600624316,
+            "b": 0.4429352042853855
+          },
+          "abstention": 0.10743861970837143
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4454780296211077,
+            "b": 0.458847170130806
+          },
+          "abstention": 0.09567480024808636
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "phased/maintain/maintain",
+    "focused": false,
+    "response": "instant",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4466,
+        "b": 4466
+      },
+      "margin": 0,
+      "abstention": 1067,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4525783377454585,
+            "b": 0.4525783377454585
+          },
+          "abstention": 0.09484332450908298
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4367762528525297,
+            "b": 0.4367762528525297
+          },
+          "abstention": 0.1264474942949408
+        },
+        "suburban": {
+          "support": {
+            "a": 0.44658248284387186,
+            "b": 0.44658248284387186
+          },
+          "abstention": 0.10683503431225638
+        },
+        "hillside": {
+          "support": {
+            "a": 0.45154396259272533,
+            "b": 0.45154396259272533
+          },
+          "abstention": 0.0969120748145493
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "phased/maintain/maintain",
+    "focused": false,
+    "response": "delay60",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4458,
+        "b": 4476
+      },
+      "margin": -18,
+      "abstention": 1065,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.45240445846371713,
+            "b": 0.451443485759192
+          },
+          "abstention": 0.09615205577709086
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.43434674995397626,
+            "b": 0.44113181533692114
+          },
+          "abstention": 0.12452143470910264
+        },
+        "suburban": {
+          "support": {
+            "a": 0.44684627774535995,
+            "b": 0.4451963155148522
+          },
+          "abstention": 0.10795740673978783
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4505204629919696,
+            "b": 0.4546228669728269
+          },
+          "abstention": 0.0948566700352034
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 13.666666666666666,
+          "credit": 60,
+          "spent": 179.33333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 225,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "phased/maintain/maintain",
+    "focused": false,
+    "response": "delay60",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4464,
+        "b": 4467
+      },
+      "margin": -3,
+      "abstention": 1067,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4489629889481889,
+            "b": 0.4555740322141779
+          },
+          "abstention": 0.09546297883763315
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4390402881074755,
+            "b": 0.4350614849563397
+          },
+          "abstention": 0.12589822693618474
+        },
+        "suburban": {
+          "support": {
+            "a": 0.44380633441579986,
+            "b": 0.448847624051244
+          },
+          "abstention": 0.10734604153295625
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4566004884572813,
+            "b": 0.4473325048565762
+          },
+          "abstention": 0.09606700668614271
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 13.666666666666666,
+          "credit": 60,
+          "spent": 179.33333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 225,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "phased/maintain/maintain",
+    "focused": true,
+    "response": "ignore",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4240,
+        "b": 4652
+      },
+      "margin": -412,
+      "abstention": 1106,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4402525355135909,
+            "b": 0.46153149093671647
+          },
+          "abstention": 0.09821597354969265
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.41301478294594424,
+            "b": 0.45788349560043223
+          },
+          "abstention": 0.1291017214536236
+        },
+        "suburban": {
+          "support": {
+            "a": 0.4068713908447744,
+            "b": 0.47769472487957637
+          },
+          "abstention": 0.1154338842756493
+        },
+        "hillside": {
+          "support": {
+            "a": 0.44345958038718,
+            "b": 0.46050102731627834
+          },
+          "abstention": 0.0960393922965417
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 1.8333333333333333,
+          "credit": 60,
+          "spent": 242.16666666666666,
+          "raised": 72,
+          "travelSeconds": 225,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "phased/maintain/maintain",
+    "focused": true,
+    "response": "ignore",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4246,
+        "b": 4644
+      },
+      "margin": -398,
+      "abstention": 1108,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.43683188286359936,
+            "b": 0.46567692212553746
+          },
+          "abstention": 0.09749119501086312
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4176547583671436,
+            "b": 0.4517724477805408
+          },
+          "abstention": 0.1305727938523155
+        },
+        "suburban": {
+          "support": {
+            "a": 0.4038964793688045,
+            "b": 0.48137143570522845
+          },
+          "abstention": 0.11473208492596723
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4495252886222375,
+            "b": 0.45319768513234443
+          },
+          "abstention": 0.09727702624541802
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 1.8333333333333333,
+          "credit": 60,
+          "spent": 242.16666666666666,
+          "raised": 72,
+          "travelSeconds": 225,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "phased/maintain/maintain",
+    "focused": true,
+    "response": "instant",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4193,
+        "b": 4691
+      },
+      "margin": -498,
+      "abstention": 1115,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4413722031123547,
+            "b": 0.46061241329183283
+          },
+          "abstention": 0.09801538359581245
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.41097460233132016,
+            "b": 0.4594057600274441
+          },
+          "abstention": 0.12961963764123585
+        },
+        "suburban": {
+          "support": {
+            "a": 0.39624555506031167,
+            "b": 0.48648489587246757
+          },
+          "abstention": 0.11726954906722081
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4367049448677839,
+            "b": 0.4661809322381019
+          },
+          "abstention": 0.09711412289411414
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 8.7,
+          "credit": 60,
+          "spent": 244.3,
+          "raised": 81,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 210,
+          "speechSeconds": 300
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "phased/maintain/maintain",
+    "focused": true,
+    "response": "instant",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4199,
+        "b": 4683
+      },
+      "margin": -484,
+      "abstention": 1117,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.43794659539086644,
+            "b": 0.46475491824694365
+          },
+          "abstention": 0.09729848636218986
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.41560617573115144,
+            "b": 0.45328928983647054
+          },
+          "abstention": 0.131104534432378
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3933057878061724,
+            "b": 0.4901618215615151
+          },
+          "abstention": 0.11653239063231234
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4427497728764268,
+            "b": 0.45886343206137037
+          },
+          "abstention": 0.09838679506220299
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 8.7,
+          "credit": 60,
+          "spent": 244.3,
+          "raised": 81,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 210,
+          "speechSeconds": 300
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "phased/maintain/maintain",
+    "focused": true,
+    "response": "delay60",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4252,
+        "b": 4643
+      },
+      "margin": -391,
+      "abstention": 1103,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.44587428251251765,
+            "b": 0.45683651536012004
+          },
+          "abstention": 0.09728920212736239
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.41763678294004203,
+            "b": 0.45421297012162587
+          },
+          "abstention": 0.1281502469383321
+        },
+        "suburban": {
+          "support": {
+            "a": 0.4062940968441232,
+            "b": 0.4783042853533781
+          },
+          "abstention": 0.11540161780249872
+        },
+        "hillside": {
+          "support": {
+            "a": 0.437341569469889,
+            "b": 0.4656119742045752
+          },
+          "abstention": 0.09704645632553581
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 16.966666666666665,
+          "credit": 60,
+          "spent": 230.03333333333333,
+          "raised": 75,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 252,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "phased/maintain/maintain",
+    "focused": true,
+    "response": "delay60",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4258,
+        "b": 4635
+      },
+      "margin": -377,
+      "abstention": 1106,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.44244163005871795,
+            "b": 0.46097451160926795
+          },
+          "abstention": 0.09658385833201408
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.42228959482159856,
+            "b": 0.44810941515336583
+          },
+          "abstention": 0.12960099002503558
+        },
+        "suburban": {
+          "support": {
+            "a": 0.4033239686202834,
+            "b": 0.48198033442697413
+          },
+          "abstention": 0.11469569695274259
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4433915699037786,
+            "b": 0.45829734198916
+          },
+          "abstention": 0.09831108810706139
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 16.966666666666665,
+          "credit": 60,
+          "spent": 230.03333333333333,
+          "raised": 75,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 252,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "large/maintain/maintain",
+    "focused": false,
+    "response": "ignore",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4270,
+        "b": 4650
+      },
+      "margin": -380,
+      "abstention": 1078,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4441829317648899,
+            "b": 0.4564579051051211
+          },
+          "abstention": 0.09935916312998926
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.5108726843968133,
+            "b": 0.38394320310605673
+          },
+          "abstention": 0.10518411249712997
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3586461959416489,
+            "b": 0.5225483303967166
+          },
+          "abstention": 0.11880547366163448
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4035641866828224,
+            "b": 0.4909003336165184
+          },
+          "abstention": 0.10553547970065903
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "large/maintain/maintain",
+    "focused": false,
+    "response": "ignore",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4278,
+        "b": 4642
+      },
+      "margin": -364,
+      "abstention": 1079,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4408304862017455,
+            "b": 0.4604839481102141
+          },
+          "abstention": 0.0986855656880404
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.5153821745056896,
+            "b": 0.3784640995113207
+          },
+          "abstention": 0.10615372598298979
+        },
+        "suburban": {
+          "support": {
+            "a": 0.35636975560335743,
+            "b": 0.5258871112340963
+          },
+          "abstention": 0.11774313316254631
+        },
+        "hillside": {
+          "support": {
+            "a": 0.40925163466387526,
+            "b": 0.48371546389086645
+          },
+          "abstention": 0.10703290144525823
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "large/maintain/maintain",
+    "focused": false,
+    "response": "instant",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4247,
+        "b": 4669
+      },
+      "margin": -422,
+      "abstention": 1083,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4482643557497925,
+            "b": 0.45303456864335023
+          },
+          "abstention": 0.09870107560685733
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.5018739188734876,
+            "b": 0.3908412291755486
+          },
+          "abstention": 0.10728485195096371
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3585389169153129,
+            "b": 0.5228091361298017
+          },
+          "abstention": 0.11865194695488536
+        },
+        "hillside": {
+          "support": {
+            "a": 0.398204660051159,
+            "b": 0.4954914375526639
+          },
+          "abstention": 0.106303902396177
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "large/maintain/maintain",
+    "focused": false,
+    "response": "instant",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4254,
+        "b": 4660
+      },
+      "margin": -406,
+      "abstention": 1084,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.44491098567130866,
+            "b": 0.4570451693140221
+          },
+          "abstention": 0.09804384501466916
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.5064332727407799,
+            "b": 0.3852499512844786
+          },
+          "abstention": 0.10831677597474147
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3562863354826458,
+            "b": 0.5261313777856217
+          },
+          "abstention": 0.11758228673173252
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4038872994629953,
+            "b": 0.48828541637610223
+          },
+          "abstention": 0.10782728416090234
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "large/maintain/maintain",
+    "focused": false,
+    "response": "delay60",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4252,
+        "b": 4664
+      },
+      "margin": -412,
+      "abstention": 1082,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4449315842059991,
+            "b": 0.45580199247012804
+          },
+          "abstention": 0.09926642332387287
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.5049918690160314,
+            "b": 0.3884646431672879
+          },
+          "abstention": 0.10654348781668041
+        },
+        "suburban": {
+          "support": {
+            "a": 0.35833036848568334,
+            "b": 0.5228167907941255
+          },
+          "abstention": 0.1188528407201911
+        },
+        "hillside": {
+          "support": {
+            "a": 0.40150516472292586,
+            "b": 0.4926211918418606
+          },
+          "abstention": 0.1058736434352133
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 13.666666666666666,
+          "credit": 60,
+          "spent": 179.33333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 225,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "large/maintain/maintain",
+    "focused": false,
+    "response": "delay60",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4260,
+        "b": 4656
+      },
+      "margin": -396,
+      "abstention": 1083,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.44157865199225843,
+            "b": 0.4598218151122479
+          },
+          "abstention": 0.09859953289549363
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.5095278172203815,
+            "b": 0.3829273311922843
+          },
+          "abstention": 0.10754485158733419
+        },
+        "suburban": {
+          "support": {
+            "a": 0.35606173083774545,
+            "b": 0.5261502384316009
+          },
+          "abstention": 0.11778803073065373
+        },
+        "hillside": {
+          "support": {
+            "a": 0.40718678005355124,
+            "b": 0.4854308689480301
+          },
+          "abstention": 0.1073823509984187
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 13.666666666666666,
+          "credit": 60,
+          "spent": 179.33333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 225,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "large/maintain/maintain",
+    "focused": true,
+    "response": "ignore",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4057,
+        "b": 4820
+      },
+      "margin": -763,
+      "abstention": 1121,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.43306167667245765,
+            "b": 0.4657417890054398
+          },
+          "abstention": 0.10119653432210252
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.48120627716171965,
+            "b": 0.40697885869162925
+          },
+          "abstention": 0.1118148641466512
+        },
+        "suburban": {
+          "support": {
+            "a": 0.32743064723696746,
+            "b": 0.5474216105126617
+          },
+          "abstention": 0.12514774225037092
+        },
+        "hillside": {
+          "support": {
+            "a": 0.3949651114694241,
+            "b": 0.4980892076623803
+          },
+          "abstention": 0.10694568086819549
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 1.8333333333333333,
+          "credit": 60,
+          "spent": 242.16666666666666,
+          "raised": 72,
+          "travelSeconds": 225,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "large/maintain/maintain",
+    "focused": true,
+    "response": "ignore",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4065,
+        "b": 4811
+      },
+      "margin": -746,
+      "abstention": 1122,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.42971177366033214,
+            "b": 0.46979379064491367
+          },
+          "abstention": 0.10049443569475411
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.485765971130832,
+            "b": 0.40132978786937923
+          },
+          "abstention": 0.11290424099978887
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3252828659658398,
+            "b": 0.5506988901215185
+          },
+          "abstention": 0.12401824391264198
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4006204446166453,
+            "b": 0.49089616411303405
+          },
+          "abstention": 0.10848339127032065
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 1.8333333333333333,
+          "credit": 60,
+          "spent": 242.16666666666666,
+          "raised": 72,
+          "travelSeconds": 225,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "large/maintain/maintain",
+    "focused": true,
+    "response": "instant",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4037,
+        "b": 4834
+      },
+      "margin": -797,
+      "abstention": 1128,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.43399950950498617,
+            "b": 0.4649588529332392
+          },
+          "abstention": 0.10104163756177487
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4738137326271183,
+            "b": 0.4125367399554125
+          },
+          "abstention": 0.11364952741746913
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3286305092163396,
+            "b": 0.5458349445682703
+          },
+          "abstention": 0.12553454621539037
+        },
+        "hillside": {
+          "support": {
+            "a": 0.39114576821297475,
+            "b": 0.5014896066579824
+          },
+          "abstention": 0.10736462512904295
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 8.7,
+          "credit": 60,
+          "spent": 244.3,
+          "raised": 81,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 210,
+          "speechSeconds": 300
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "large/maintain/maintain",
+    "focused": true,
+    "response": "instant",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4045,
+        "b": 4825
+      },
+      "margin": -780,
+      "abstention": 1128,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4306433966298762,
+            "b": 0.46900682429693963
+          },
+          "abstention": 0.10034977907318407
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.47840610647125725,
+            "b": 0.40682099700967517
+          },
+          "abstention": 0.11477289651906765
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3264141043831819,
+            "b": 0.549158679672011
+          },
+          "abstention": 0.12442721594480698
+        },
+        "hillside": {
+          "support": {
+            "a": 0.3968143968136201,
+            "b": 0.49427047570687355
+          },
+          "abstention": 0.10891512747950635
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 8.7,
+          "credit": 60,
+          "spent": 244.3,
+          "raised": 81,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 210,
+          "speechSeconds": 300
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "large/maintain/maintain",
+    "focused": true,
+    "response": "delay60",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4066,
+        "b": 4813
+      },
+      "margin": -747,
+      "abstention": 1120,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4388856120984245,
+            "b": 0.46079634084451415
+          },
+          "abstention": 0.10031804705706118
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.48324170293127344,
+            "b": 0.4052821866138818
+          },
+          "abstention": 0.11147611045484461
+        },
+        "suburban": {
+          "support": {
+            "a": 0.32715937591116323,
+            "b": 0.547774163095265
+          },
+          "abstention": 0.12506646099357185
+        },
+        "hillside": {
+          "support": {
+            "a": 0.3898772249221347,
+            "b": 0.5023985736471799
+          },
+          "abstention": 0.10772420143068534
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 16.966666666666665,
+          "credit": 60,
+          "spent": 230.03333333333333,
+          "raised": 75,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 252,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "employment",
+    "policy": "large/maintain/maintain",
+    "focused": true,
+    "response": "delay60",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4074,
+        "b": 4804
+      },
+      "margin": -730,
+      "abstention": 1120,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4355361884854711,
+            "b": 0.4648272846240908
+          },
+          "abstention": 0.09963652689043791
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.48781817903551244,
+            "b": 0.3996239898436354
+          },
+          "abstention": 0.11255783112085219
+        },
+        "suburban": {
+          "support": {
+            "a": 0.32503292339400197,
+            "b": 0.5510375152025471
+          },
+          "abstention": 0.12392956140345102
+        },
+        "hillside": {
+          "support": {
+            "a": 0.3955243784119605,
+            "b": 0.49519357633177236
+          },
+          "abstention": 0.1092820452562672
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 16.966666666666665,
+          "credit": 60,
+          "spent": 230.03333333333333,
+          "raised": 75,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 252,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "phased/maintain/maintain",
+    "focused": false,
+    "response": "ignore",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4360,
+        "b": 4360
+      },
+      "margin": 0,
+      "abstention": 1278,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4378100387799321,
+            "b": 0.4378100387799321
+          },
+          "abstention": 0.12437992244013585
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.43624486195007683,
+            "b": 0.43624486195007683
+          },
+          "abstention": 0.12751027609984641
+        },
+        "suburban": {
+          "support": {
+            "a": 0.431301047452144,
+            "b": 0.431301047452144
+          },
+          "abstention": 0.13739790509571206
+        },
+        "hillside": {
+          "support": {
+            "a": 0.44097071972071084,
+            "b": 0.44097071972071084
+          },
+          "abstention": 0.11805856055857829
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "phased/maintain/maintain",
+    "focused": false,
+    "response": "ignore",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4368,
+        "b": 4351
+      },
+      "margin": 17,
+      "abstention": 1280,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.43494180780557123,
+            "b": 0.44143877225665745
+          },
+          "abstention": 0.12361941993777112
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4412109609004332,
+            "b": 0.42986256024747316
+          },
+          "abstention": 0.12892647885209368
+        },
+        "suburban": {
+          "support": {
+            "a": 0.43047676439460475,
+            "b": 0.43232992941566156
+          },
+          "abstention": 0.13719330618973374
+        },
+        "hillside": {
+          "support": {
+            "a": 0.443213206003228,
+            "b": 0.4381635146930948
+          },
+          "abstention": 0.11862327930367712
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "phased/maintain/maintain",
+    "focused": false,
+    "response": "instant",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4351,
+        "b": 4368
+      },
+      "margin": -17,
+      "abstention": 1280,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.44143877225665745,
+            "b": 0.43494180780557123
+          },
+          "abstention": 0.12361941993777112
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.42986256024747316,
+            "b": 0.4412109609004332
+          },
+          "abstention": 0.12892647885209368
+        },
+        "suburban": {
+          "support": {
+            "a": 0.43232992941566156,
+            "b": 0.43047676439460475
+          },
+          "abstention": 0.13719330618973374
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4381635146930948,
+            "b": 0.44321320600322806
+          },
+          "abstention": 0.11862327930367711
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "phased/maintain/maintain",
+    "focused": false,
+    "response": "instant",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4358,
+        "b": 4358
+      },
+      "margin": 0,
+      "abstention": 1282,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.43856364321130686,
+            "b": 0.43856364321130686
+          },
+          "abstention": 0.12287271357738626
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4348091348030644,
+            "b": 0.4348091348030644
+          },
+          "abstention": 0.1303817303938713
+        },
+        "suburban": {
+          "support": {
+            "a": 0.43150444862904064,
+            "b": 0.43150444862904064
+          },
+          "abstention": 0.1369911027419187
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4404025950717356,
+            "b": 0.4404025950717356
+          },
+          "abstention": 0.11919480985652862
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "phased/maintain/maintain",
+    "focused": false,
+    "response": "delay60",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4356,
+        "b": 4364
+      },
+      "margin": -8,
+      "abstention": 1279,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.43836398437084334,
+            "b": 0.43738683837533693
+          },
+          "abstention": 0.12424917725381977
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4348226918291971,
+            "b": 0.43732130676761655
+          },
+          "abstention": 0.12785600140318637
+        },
+        "suburban": {
+          "support": {
+            "a": 0.43202500251385784,
+            "b": 0.43065673302233426
+          },
+          "abstention": 0.13731826446380807
+        },
+        "hillside": {
+          "support": {
+            "a": 0.438635968923493,
+            "b": 0.44283863822630215
+          },
+          "abstention": 0.1185253928502049
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 13.666666666666666,
+          "credit": 60,
+          "spent": 179.33333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 225,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "phased/maintain/maintain",
+    "focused": false,
+    "response": "delay60",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4363,
+        "b": 4354
+      },
+      "margin": 9,
+      "abstention": 1281,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.43549275355042616,
+            "b": 0.4410127670530897
+          },
+          "abstention": 0.12349447939648406
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4397846183882404,
+            "b": 0.43093455547871673
+          },
+          "abstention": 0.12928082613304306
+        },
+        "suburban": {
+          "support": {
+            "a": 0.4311998439739068,
+            "b": 0.4316847472684722
+          },
+          "abstention": 0.137115408757621
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4408759375950315,
+            "b": 0.4400288725824166
+          },
+          "abstention": 0.11909518982255181
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 13.666666666666666,
+          "credit": 60,
+          "spent": 179.33333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 225,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "phased/maintain/maintain",
+    "focused": true,
+    "response": "ignore",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4161,
+        "b": 4516
+      },
+      "margin": -355,
+      "abstention": 1321,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.43095660529225877,
+            "b": 0.4432123779188778
+          },
+          "abstention": 0.12583101678886352
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.41113793083341904,
+            "b": 0.455951664262418
+          },
+          "abstention": 0.13291040490416278
+        },
+        "suburban": {
+          "support": {
+            "a": 0.39763973294704313,
+            "b": 0.45734495125569535
+          },
+          "abstention": 0.1450153157972614
+        },
+        "hillside": {
+          "support": {
+            "a": 0.43154754325723677,
+            "b": 0.448502484726269
+          },
+          "abstention": 0.11994997201649411
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 1.8333333333333333,
+          "credit": 60,
+          "spent": 242.16666666666666,
+          "raised": 72,
+          "travelSeconds": 225,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "phased/maintain/maintain",
+    "focused": true,
+    "response": "ignore",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4168,
+        "b": 4507
+      },
+      "margin": -339,
+      "abstention": 1324,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.42810054948826226,
+            "b": 0.4468503039288678
+          },
+          "abstention": 0.12504914658286984
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.416031745504788,
+            "b": 0.4495156908064308
+          },
+          "abstention": 0.13445256368878106
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3968315311702559,
+            "b": 0.45838137917991767
+          },
+          "abstention": 0.14478708964982648
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4337801653333211,
+            "b": 0.4456864761955687
+          },
+          "abstention": 0.12053335847111027
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 1.8333333333333333,
+          "credit": 60,
+          "spent": 242.16666666666666,
+          "raised": 72,
+          "travelSeconds": 225,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "phased/maintain/maintain",
+    "focused": true,
+    "response": "instant",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4143,
+        "b": 4530
+      },
+      "margin": -387,
+      "abstention": 1325,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4255623134489111,
+            "b": 0.44756669002579746
+          },
+          "abstention": 0.1268709965252913
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.41164694303573024,
+            "b": 0.4554433834582298
+          },
+          "abstention": 0.1329096735060399
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3959934706476558,
+            "b": 0.45859430879428154
+          },
+          "abstention": 0.14541222055806283
+        },
+        "hillside": {
+          "support": {
+            "a": 0.43123875459588373,
+            "b": 0.4488141625473327
+          },
+          "abstention": 0.11994708285678353
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 8.7,
+          "credit": 60,
+          "spent": 244.3,
+          "raised": 81,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 210,
+          "speechSeconds": 300
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "phased/maintain/maintain",
+    "focused": true,
+    "response": "instant",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4150,
+        "b": 4521
+      },
+      "margin": -371,
+      "abstention": 1327,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4227125484544479,
+            "b": 0.45120880643004785
+          },
+          "abstention": 0.1260786451155041
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.416541680601388,
+            "b": 0.44900636620774004
+          },
+          "abstention": 0.13445195319087205
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3951892198547291,
+            "b": 0.45963160872640596
+          },
+          "abstention": 0.14517917141886474
+        },
+        "hillside": {
+          "support": {
+            "a": 0.43347047816711237,
+            "b": 0.445997599347167
+          },
+          "abstention": 0.12053192248572053
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 8.7,
+          "credit": 60,
+          "spent": 244.3,
+          "raised": 81,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 210,
+          "speechSeconds": 300
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "phased/maintain/maintain",
+    "focused": true,
+    "response": "delay60",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4138,
+        "b": 4536
+      },
+      "margin": -398,
+      "abstention": 1325,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4222688265766742,
+            "b": 0.4502625599225057
+          },
+          "abstention": 0.12746861350082006
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.41984628192307355,
+            "b": 0.44901580455052625
+          },
+          "abstention": 0.13113791352640022
+        },
+        "suburban": {
+          "support": {
+            "a": 0.39429497708704964,
+            "b": 0.4601701507234234
+          },
+          "abstention": 0.1455348721895268
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4250298466918327,
+            "b": 0.4537981503086292
+          },
+          "abstention": 0.12117200299953819
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 16.966666666666665,
+          "credit": 60,
+          "spent": 230.03333333333333,
+          "raised": 75,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 252,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "phased/maintain/maintain",
+    "focused": true,
+    "response": "delay60",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4145,
+        "b": 4526
+      },
+      "margin": -381,
+      "abstention": 1327,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4194227969863372,
+            "b": 0.4539063767942447
+          },
+          "abstention": 0.12667082621941803
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.42476792189486934,
+            "b": 0.44259462181820725
+          },
+          "abstention": 0.13263745628692344
+        },
+        "suburban": {
+          "support": {
+            "a": 0.39349084148782004,
+            "b": 0.4612068248086858
+          },
+          "abstention": 0.14530233370349424
+        },
+        "hillside": {
+          "support": {
+            "a": 0.42725461567784123,
+            "b": 0.45097710771529687
+          },
+          "abstention": 0.12176827660686192
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 16.966666666666665,
+          "credit": 60,
+          "spent": 230.03333333333333,
+          "raised": 75,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 252,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "large/maintain/maintain",
+    "focused": false,
+    "response": "ignore",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 3996,
+        "b": 4646
+      },
+      "margin": -650,
+      "abstention": 1356,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.36735524652448376,
+            "b": 0.4905976419756035
+          },
+          "abstention": 0.1420471114999128
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.45274586834065655,
+            "b": 0.426081902981192
+          },
+          "abstention": 0.12117222867815144
+        },
+        "suburban": {
+          "support": {
+            "a": 0.38144971731442284,
+            "b": 0.4716338640429409
+          },
+          "abstention": 0.1469164186426364
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4010952842254536,
+            "b": 0.46983747200535725
+          },
+          "abstention": 0.1290672437691893
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "large/maintain/maintain",
+    "focused": false,
+    "response": "ignore",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4004,
+        "b": 4637
+      },
+      "margin": -633,
+      "abstention": 1358,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.3646542637578786,
+            "b": 0.4942397962391954
+          },
+          "abstention": 0.14110594000292603
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4576662713996384,
+            "b": 0.4198571737174024
+          },
+          "abstention": 0.12247655488295918
+        },
+        "suburban": {
+          "support": {
+            "a": 0.38071486405301624,
+            "b": 0.4726570330559915
+          },
+          "abstention": 0.14662810289099226
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4032534657365382,
+            "b": 0.4670064629968532
+          },
+          "abstention": 0.12974007126660855
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "large/maintain/maintain",
+    "focused": false,
+    "response": "instant",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 3979,
+        "b": 4659
+      },
+      "margin": -680,
+      "abstention": 1360,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.36978158628934743,
+            "b": 0.48863239376259
+          },
+          "abstention": 0.14158601994806258
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4457298273651359,
+            "b": 0.4314223951282811
+          },
+          "abstention": 0.12284777750658295
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3802917388780483,
+            "b": 0.4725785129563925
+          },
+          "abstention": 0.14712974816555932
+        },
+        "hillside": {
+          "support": {
+            "a": 0.3998569572321003,
+            "b": 0.4709435185039871
+          },
+          "abstention": 0.12919952426391268
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "large/maintain/maintain",
+    "focused": false,
+    "response": "instant",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 3986,
+        "b": 4650
+      },
+      "margin": -664,
+      "abstention": 1362,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.36707112910260814,
+            "b": 0.4922711328080961
+          },
+          "abstention": 0.14065773808929577
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.45064213663701475,
+            "b": 0.42516198409174083
+          },
+          "abstention": 0.12419587927124441
+        },
+        "suburban": {
+          "support": {
+            "a": 0.37955961666096,
+            "b": 0.4736006329143212
+          },
+          "abstention": 0.14683975042471872
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4020147818550464,
+            "b": 0.4681103889719765
+          },
+          "abstention": 0.12987482917297724
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "large/maintain/maintain",
+    "focused": false,
+    "response": "delay60",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 3987,
+        "b": 4653
+      },
+      "margin": -666,
+      "abstention": 1359,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.3672368415596141,
+            "b": 0.49067691072637815
+          },
+          "abstention": 0.14208624771400752
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.45082178487592245,
+            "b": 0.42747052130621144
+          },
+          "abstention": 0.12170769381786599
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3814974442032188,
+            "b": 0.47154073975528565
+          },
+          "abstention": 0.1469618160414955
+        },
+        "hillside": {
+          "support": {
+            "a": 0.3988885018640702,
+            "b": 0.47161104060832487
+          },
+          "abstention": 0.1295004575276052
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 13.666666666666666,
+          "credit": 60,
+          "spent": 179.33333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 225,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "large/maintain/maintain",
+    "focused": false,
+    "response": "delay60",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 3995,
+        "b": 4644
+      },
+      "margin": -649,
+      "abstention": 1360,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.36453290147393036,
+            "b": 0.49431690999868777
+          },
+          "abstention": 0.14115018852738184
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.45574505429006384,
+            "b": 0.4212308583528332
+          },
+          "abstention": 0.12302408735710306
+        },
+        "suburban": {
+          "support": {
+            "a": 0.38076205630833987,
+            "b": 0.47256420201631133
+          },
+          "abstention": 0.14667374167534888
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4010434238780213,
+            "b": 0.46877837707840386
+          },
+          "abstention": 0.130178199043575
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 13.666666666666666,
+          "credit": 60,
+          "spent": 179.33333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 225,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "large/maintain/maintain",
+    "focused": true,
+    "response": "ignore",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 3812,
+        "b": 4789
+      },
+      "margin": -977,
+      "abstention": 1398,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.36331851300015416,
+            "b": 0.4938868940782361
+          },
+          "abstention": 0.14279459292160954
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4266601482337296,
+            "b": 0.4463170151884953
+          },
+          "abstention": 0.1270228365777752
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3510632949976163,
+            "b": 0.4950061406135056
+          },
+          "abstention": 0.153930564388878
+        },
+        "hillside": {
+          "support": {
+            "a": 0.3920206314301867,
+            "b": 0.477109808139524
+          },
+          "abstention": 0.13086956043028927
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 1.8333333333333333,
+          "credit": 60,
+          "spent": 242.16666666666666,
+          "raised": 72,
+          "travelSeconds": 225,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "large/maintain/maintain",
+    "focused": true,
+    "response": "ignore",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 3819,
+        "b": 4780
+      },
+      "margin": -961,
+      "abstention": 1399,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.3606285872729751,
+            "b": 0.49753314280853544
+          },
+          "abstention": 0.14183826991848925
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.43151882459783647,
+            "b": 0.4400248587006863
+          },
+          "abstention": 0.12845631670147734
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3503632911982644,
+            "b": 0.496016736140899
+          },
+          "abstention": 0.1536199726608364
+        },
+        "hillside": {
+          "support": {
+            "a": 0.3941648794928226,
+            "b": 0.47427365340795846
+          },
+          "abstention": 0.13156146709921893
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 1.8333333333333333,
+          "credit": 60,
+          "spent": 242.16666666666666,
+          "raised": 72,
+          "travelSeconds": 225,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "large/maintain/maintain",
+    "focused": true,
+    "response": "instant",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 3817,
+        "b": 4785
+      },
+      "margin": -968,
+      "abstention": 1397,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.3577150993403676,
+            "b": 0.4983956278695393
+          },
+          "abstention": 0.14388927279009323
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4258713370310359,
+            "b": 0.4466521908019571
+          },
+          "abstention": 0.127476472167007
+        },
+        "suburban": {
+          "support": {
+            "a": 0.35657026574973044,
+            "b": 0.4904844386238084
+          },
+          "abstention": 0.15294529562646114
+        },
+        "hillside": {
+          "support": {
+            "a": 0.39427438442647383,
+            "b": 0.4755711533545194
+          },
+          "abstention": 0.13015446221900676
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 8.7,
+          "credit": 60,
+          "spent": 244.3,
+          "raised": 81,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 210,
+          "speechSeconds": 300
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "large/maintain/maintain",
+    "focused": true,
+    "response": "instant",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 3824,
+        "b": 4775
+      },
+      "margin": -951,
+      "abstention": 1399,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.35502879391219533,
+            "b": 0.5020467576402959
+          },
+          "abstention": 0.1429244484475087
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.43074548686552305,
+            "b": 0.4403386767944784
+          },
+          "abstention": 0.1289158363399987
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3558573649611572,
+            "b": 0.4915008649453317
+          },
+          "abstention": 0.1526417700935112
+        },
+        "hillside": {
+          "support": {
+            "a": 0.3964260432389814,
+            "b": 0.4727339542320671
+          },
+          "abstention": 0.13084000252895153
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 8.7,
+          "credit": 60,
+          "spent": 244.3,
+          "raised": 81,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 210,
+          "speechSeconds": 300
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "large/maintain/maintain",
+    "focused": true,
+    "response": "delay60",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 3782,
+        "b": 4814
+      },
+      "margin": -1032,
+      "abstention": 1403,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.3515562463883435,
+            "b": 0.5032241693661166
+          },
+          "abstention": 0.1452195842455399
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.43466128398222037,
+            "b": 0.4398752416794976
+          },
+          "abstention": 0.125463474338282
+        },
+        "suburban": {
+          "support": {
+            "a": 0.34791164993134405,
+            "b": 0.49765795768771415
+          },
+          "abstention": 0.15443039238094186
+        },
+        "hillside": {
+          "support": {
+            "a": 0.38636152247991074,
+            "b": 0.4817834691081571
+          },
+          "abstention": 0.13185500841193226
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 16.966666666666665,
+          "credit": 60,
+          "spent": 230.03333333333333,
+          "raised": 75,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 252,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "traffic",
+    "policy": "large/maintain/maintain",
+    "focused": true,
+    "response": "delay60",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 3789,
+        "b": 4805
+      },
+      "margin": -1016,
+      "abstention": 1405,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.348892156549878,
+            "b": 0.5068699296049446
+          },
+          "abstention": 0.14423791384517742
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4395574266366777,
+            "b": 0.43358510128467187
+          },
+          "abstention": 0.1268574720786504
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3472208444145635,
+            "b": 0.49866443927755644
+          },
+          "abstention": 0.15411471630787987
+        },
+        "hillside": {
+          "support": {
+            "a": 0.38849846846696107,
+            "b": 0.4789436926545418
+          },
+          "abstention": 0.13255783887849715
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 16.966666666666665,
+          "credit": 60,
+          "spent": 230.03333333333333,
+          "raised": 75,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 252,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "phased/maintain/maintain",
+    "focused": false,
+    "response": "ignore",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4410,
+        "b": 4410
+      },
+      "margin": 0,
+      "abstention": 1178,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4370754996088969,
+            "b": 0.4370754996088969
+          },
+          "abstention": 0.12584900078220623
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.43996357615171855,
+            "b": 0.43996357615171855
+          },
+          "abstention": 0.12007284769656291
+        },
+        "suburban": {
+          "support": {
+            "a": 0.45018290304432,
+            "b": 0.45018290304432
+          },
+          "abstention": 0.09963419391135975
+        },
+        "hillside": {
+          "support": {
+            "a": 0.43381625689442366,
+            "b": 0.43381625689442366
+          },
+          "abstention": 0.13236748621115257
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "phased/maintain/maintain",
+    "focused": false,
+    "response": "ignore",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4419,
+        "b": 4399
+      },
+      "margin": 20,
+      "abstention": 1180,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4371860151404557,
+            "b": 0.4370055324016002
+          },
+          "abstention": 0.1258084524579441
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.43880833407953834,
+            "b": 0.4412753327957882
+          },
+          "abstention": 0.11991633312467341
+        },
+        "suburban": {
+          "support": {
+            "a": 0.4522102197252582,
+            "b": 0.4477516821018388
+          },
+          "abstention": 0.10003809817290303
+        },
+        "hillside": {
+          "support": {
+            "a": 0.43665594826611326,
+            "b": 0.43017872768527377
+          },
+          "abstention": 0.13316532404861295
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "phased/maintain/maintain",
+    "focused": false,
+    "response": "instant",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4399,
+        "b": 4419
+      },
+      "margin": -20,
+      "abstention": 1180,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4370055324016002,
+            "b": 0.4371860151404557
+          },
+          "abstention": 0.12580845245794411
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4412753327957882,
+            "b": 0.43880833407953834
+          },
+          "abstention": 0.11991633312467342
+        },
+        "suburban": {
+          "support": {
+            "a": 0.4477516821018388,
+            "b": 0.4522102197252582
+          },
+          "abstention": 0.100038098172903
+        },
+        "hillside": {
+          "support": {
+            "a": 0.43017872768527377,
+            "b": 0.43665594826611326
+          },
+          "abstention": 0.13316532404861295
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "phased/maintain/maintain",
+    "focused": false,
+    "response": "instant",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4408,
+        "b": 4408
+      },
+      "margin": 0,
+      "abstention": 1183,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.43710993597545655,
+            "b": 0.43710993597545655
+          },
+          "abstention": 0.1257801280490869
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.44011237616282217,
+            "b": 0.44011237616282217
+          },
+          "abstention": 0.11977524767435568
+        },
+        "suburban": {
+          "support": {
+            "a": 0.4497744655388342,
+            "b": 0.4497744655388342
+          },
+          "abstention": 0.10045106892233177
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4330116956170679,
+            "b": 0.4330116956170679
+          },
+          "abstention": 0.13397660876586392
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "phased/maintain/maintain",
+    "focused": false,
+    "response": "delay60",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4379,
+        "b": 4435
+      },
+      "margin": -56,
+      "abstention": 1184,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.43125101867318044,
+            "b": 0.44176520249907897
+          },
+          "abstention": 0.12698377882774062
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.43841656691428443,
+            "b": 0.4411690954480744
+          },
+          "abstention": 0.1204143376376413
+        },
+        "suburban": {
+          "support": {
+            "a": 0.4482568980357016,
+            "b": 0.4517566854476568
+          },
+          "abstention": 0.09998641651664153
+        },
+        "hillside": {
+          "support": {
+            "a": 0.43046816619438316,
+            "b": 0.436429667331785
+          },
+          "abstention": 0.13310216647383172
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 13.666666666666666,
+          "credit": 60,
+          "spent": 179.33333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 225,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "phased/maintain/maintain",
+    "focused": false,
+    "response": "delay60",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4388,
+        "b": 4423
+      },
+      "margin": -35,
+      "abstention": 1187,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.43135358729746787,
+            "b": 0.4416886415948363
+          },
+          "abstention": 0.12695777110769577
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4372602363041533,
+            "b": 0.4424796970888461
+          },
+          "abstention": 0.12026006660700055
+        },
+        "suburban": {
+          "support": {
+            "a": 0.4502815438311709,
+            "b": 0.44932262837023024
+          },
+          "abstention": 0.10039582779859882
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4333015541794681,
+            "b": 0.43278580554820395
+          },
+          "abstention": 0.1339126402723279
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 13.666666666666666,
+          "credit": 60,
+          "spent": 179.33333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 225,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "phased/maintain/maintain",
+    "focused": true,
+    "response": "ignore",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4103,
+        "b": 4660
+      },
+      "margin": -557,
+      "abstention": 1235,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.426295556305617,
+            "b": 0.44559507092850964
+          },
+          "abstention": 0.12810937276587334
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.41172195789235194,
+            "b": 0.4624438928498705
+          },
+          "abstention": 0.12583414925777753
+        },
+        "suburban": {
+          "support": {
+            "a": 0.38985124102780244,
+            "b": 0.5001805023636517
+          },
+          "abstention": 0.10996825660854588
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4192762007782772,
+            "b": 0.4451489025191064
+          },
+          "abstention": 0.13557489670261622
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 1.8333333333333333,
+          "credit": 60,
+          "spent": 242.16666666666666,
+          "raised": 72,
+          "travelSeconds": 225,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "phased/maintain/maintain",
+    "focused": true,
+    "response": "ignore",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4112,
+        "b": 4649
+      },
+      "margin": -537,
+      "abstention": 1238,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.42641198752658166,
+            "b": 0.44552724399520394
+          },
+          "abstention": 0.12806076847821452
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4105882534379785,
+            "b": 0.463763292062017
+          },
+          "abstention": 0.12564845450000453
+        },
+        "suburban": {
+          "support": {
+            "a": 0.39178710131500655,
+            "b": 0.4977353867349811
+          },
+          "abstention": 0.11047751195001232
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4220927830244192,
+            "b": 0.44149226679688774
+          },
+          "abstention": 0.13641495017869307
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 1.8333333333333333,
+          "credit": 60,
+          "spent": 242.16666666666666,
+          "raised": 72,
+          "travelSeconds": 225,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "phased/maintain/maintain",
+    "focused": true,
+    "response": "instant",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4196,
+        "b": 4585
+      },
+      "margin": -389,
+      "abstention": 1218,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4325329199170652,
+            "b": 0.4406295282306909
+          },
+          "abstention": 0.12683755185224382
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.42504354171365905,
+            "b": 0.45164011863234627
+          },
+          "abstention": 0.12331633965399469
+        },
+        "suburban": {
+          "support": {
+            "a": 0.4002183527465345,
+            "b": 0.4915094584513346
+          },
+          "abstention": 0.1082721888021309
+        },
+        "hillside": {
+          "support": {
+            "a": 0.425951159629001,
+            "b": 0.43994222023632
+          },
+          "abstention": 0.13410662013467894
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 8.7,
+          "credit": 60,
+          "spent": 244.3,
+          "raised": 81,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 210,
+          "speechSeconds": 300
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "phased/maintain/maintain",
+    "focused": true,
+    "response": "instant",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4205,
+        "b": 4573
+      },
+      "margin": -368,
+      "abstention": 1221,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4326407313039142,
+            "b": 0.4405566813345584
+          },
+          "abstention": 0.12680258736152722
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4238894525295912,
+            "b": 0.4529511368828149
+          },
+          "abstention": 0.12315941058759393
+        },
+        "suburban": {
+          "support": {
+            "a": 0.4021900148175952,
+            "b": 0.48905982917131785
+          },
+          "abstention": 0.10875015601108676
+        },
+        "hillside": {
+          "support": {
+            "a": 0.42877703251185073,
+            "b": 0.43629197267169295
+          },
+          "abstention": 0.13493099481645623
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 8.7,
+          "credit": 60,
+          "spent": 244.3,
+          "raised": 81,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 210,
+          "speechSeconds": 300
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "phased/maintain/maintain",
+    "focused": true,
+    "response": "delay60",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 4146,
+        "b": 4626
+      },
+      "margin": -480,
+      "abstention": 1227,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4259349081176149,
+            "b": 0.4459480360540336
+          },
+          "abstention": 0.1281170558283515
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.42626237911279896,
+            "b": 0.4507539935299366
+          },
+          "abstention": 0.12298362735726423
+        },
+        "suburban": {
+          "support": {
+            "a": 0.39334388839433504,
+            "b": 0.49736371428160875
+          },
+          "abstention": 0.10929239732405627
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4178190042691959,
+            "b": 0.4462726395269388
+          },
+          "abstention": 0.13590835620386532
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 16.966666666666665,
+          "credit": 60,
+          "spent": 230.03333333333333,
+          "raised": 75,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 252,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "phased/maintain/maintain",
+    "focused": true,
+    "response": "delay60",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 4154,
+        "b": 4614
+      },
+      "margin": -460,
+      "abstention": 1230,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.4260362818716525,
+            "b": 0.44587170652253727
+          },
+          "abstention": 0.12809201160581032
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4251107313547773,
+            "b": 0.45206685187056994
+          },
+          "abstention": 0.12282241677465304
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3952841095775855,
+            "b": 0.49491929376199073
+          },
+          "abstention": 0.10979659666042359
+        },
+        "hillside": {
+          "support": {
+            "a": 0.4206300338623339,
+            "b": 0.4426124852058131
+          },
+          "abstention": 0.13675748093185308
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 16.966666666666665,
+          "credit": 60,
+          "spent": 230.03333333333333,
+          "raised": 75,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 252,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "large/maintain/maintain",
+    "focused": false,
+    "response": "ignore",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 3793,
+        "b": 4904
+      },
+      "margin": -1111,
+      "abstention": 1301,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.3682213354770829,
+            "b": 0.48833243115112646
+          },
+          "abstention": 0.14344623337179047
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4201275116285276,
+            "b": 0.45782213365514707
+          },
+          "abstention": 0.1220503547163255
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3562587054917839,
+            "b": 0.5291211605952161
+          },
+          "abstention": 0.114620133913
+        },
+        "hillside": {
+          "support": {
+            "a": 0.3771035011118678,
+            "b": 0.4758608275727514
+          },
+          "abstention": 0.1470356713153806
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "large/maintain/maintain",
+    "focused": false,
+    "response": "ignore",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 3802,
+        "b": 4893
+      },
+      "margin": -1091,
+      "abstention": 1303,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.36835385921878117,
+            "b": 0.48826048616895357
+          },
+          "abstention": 0.14338565461226535
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4190741301886877,
+            "b": 0.4591949891404443
+          },
+          "abstention": 0.12173088067086801
+        },
+        "suburban": {
+          "support": {
+            "a": 0.35822768667232,
+            "b": 0.5267047397437791
+          },
+          "abstention": 0.11506757358390098
+        },
+        "hillside": {
+          "support": {
+            "a": 0.379821820926541,
+            "b": 0.47217681101333914
+          },
+          "abstention": 0.14800136806011974
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "large/maintain/maintain",
+    "focused": false,
+    "response": "instant",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 3775,
+        "b": 4919
+      },
+      "margin": -1144,
+      "abstention": 1305,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.3671721631544451,
+            "b": 0.4891706213995869
+          },
+          "abstention": 0.14365721544596818
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4221414433424594,
+            "b": 0.45602387156729346
+          },
+          "abstention": 0.12183468509024702
+        },
+        "suburban": {
+          "support": {
+            "a": 0.35010589764661365,
+            "b": 0.5342763352889093
+          },
+          "abstention": 0.11561776706447703
+        },
+        "hillside": {
+          "support": {
+            "a": 0.3757318405141489,
+            "b": 0.4770230779010558
+          },
+          "abstention": 0.14724508158479524
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "large/maintain/maintain",
+    "focused": false,
+    "response": "instant",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 3783,
+        "b": 4908
+      },
+      "margin": -1125,
+      "abstention": 1307,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.3672880246123346,
+            "b": 0.48909956390493264
+          },
+          "abstention": 0.14361241148273288
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4210735063999185,
+            "b": 0.45738723498266093
+          },
+          "abstention": 0.12153925861742065
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3520595486339952,
+            "b": 0.531863673831924
+          },
+          "abstention": 0.11607677753408072
+        },
+        "hillside": {
+          "support": {
+            "a": 0.3784440375728573,
+            "b": 0.4733358010998505
+          },
+          "abstention": 0.14822016132729218
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "large/maintain/maintain",
+    "focused": false,
+    "response": "delay60",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 3761,
+        "b": 4930
+      },
+      "margin": -1169,
+      "abstention": 1308,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.36209518238719485,
+            "b": 0.49323805696816037
+          },
+          "abstention": 0.14466676064464484
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.4191606132229435,
+            "b": 0.4585063679909217
+          },
+          "abstention": 0.12233301878613485
+        },
+        "suburban": {
+          "support": {
+            "a": 0.353349101732453,
+            "b": 0.531523358987262
+          },
+          "abstention": 0.11512753928028518
+        },
+        "hillside": {
+          "support": {
+            "a": 0.37396677016232105,
+            "b": 0.4783181854415044
+          },
+          "abstention": 0.14771504439617447
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 13.666666666666666,
+          "credit": 60,
+          "spent": 179.33333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 225,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "large/maintain/maintain",
+    "focused": false,
+    "response": "delay60",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 3770,
+        "b": 4919
+      },
+      "margin": -1149,
+      "abstention": 1310,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.36220790162172406,
+            "b": 0.4931683753695328
+          },
+          "abstention": 0.1446237230087431
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.41810040371034185,
+            "b": 0.4598765841572713
+          },
+          "abstention": 0.12202301213238698
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3553112556066425,
+            "b": 0.5291074769142781
+          },
+          "abstention": 0.11558126747907937
+        },
+        "hillside": {
+          "support": {
+            "a": 0.37667437594904507,
+            "b": 0.47463070412098773
+          },
+          "abstention": 0.14869491992996703
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 13.666666666666666,
+          "credit": 60,
+          "spent": 179.33333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 225,
+          "speechSeconds": 840
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "large/maintain/maintain",
+    "focused": true,
+    "response": "ignore",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 3527,
+        "b": 5120
+      },
+      "margin": -1593,
+      "abstention": 1352,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.36042066228834485,
+            "b": 0.4946269121233516
+          },
+          "abstention": 0.14495242558830365
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.39411826675072686,
+            "b": 0.4783466232232843
+          },
+          "abstention": 0.1275351100259888
+        },
+        "suburban": {
+          "support": {
+            "a": 0.30480685313660016,
+            "b": 0.5716394592936193
+          },
+          "abstention": 0.12355368756978072
+        },
+        "hillside": {
+          "support": {
+            "a": 0.36324094764457876,
+            "b": 0.48668647511600316
+          },
+          "abstention": 0.15007257723941791
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 1.8333333333333333,
+          "credit": 60,
+          "spent": 242.16666666666666,
+          "raised": 72,
+          "travelSeconds": 225,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "large/maintain/maintain",
+    "focused": true,
+    "response": "ignore",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 3535,
+        "b": 5109
+      },
+      "margin": -1574,
+      "abstention": 1354,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.36055945961435115,
+            "b": 0.4945559004364997
+          },
+          "abstention": 0.144884639949149
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.39310466261517363,
+            "b": 0.47970043187524664
+          },
+          "abstention": 0.1271949055095797
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3066319004614719,
+            "b": 0.5692608237994272
+          },
+          "abstention": 0.12410727573910096
+        },
+        "hillside": {
+          "support": {
+            "a": 0.3659253144426443,
+            "b": 0.4829929806081671
+          },
+          "abstention": 0.1510817049491886
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 1.8333333333333333,
+          "credit": 60,
+          "spent": 242.16666666666666,
+          "raised": 72,
+          "travelSeconds": 225,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "large/maintain/maintain",
+    "focused": true,
+    "response": "instant",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 3661,
+        "b": 5010
+      },
+      "margin": -1349,
+      "abstention": 1327,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.3658157709650216,
+            "b": 0.4903012187913577
+          },
+          "abstention": 0.14388301024362066
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.40796580641870694,
+            "b": 0.467003266625813
+          },
+          "abstention": 0.12503092695548015
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3267499104582029,
+            "b": 0.5532604423348955
+          },
+          "abstention": 0.11998964720690189
+        },
+        "hillside": {
+          "support": {
+            "a": 0.37333901574943984,
+            "b": 0.47894788215089557
+          },
+          "abstention": 0.1477131020996644
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 8.7,
+          "credit": 60,
+          "spent": 244.3,
+          "raised": 81,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 210,
+          "speechSeconds": 300
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "large/maintain/maintain",
+    "focused": true,
+    "response": "instant",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 3670,
+        "b": 4999
+      },
+      "margin": -1329,
+      "abstention": 1330,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.36593319104560285,
+            "b": 0.4902319638175404
+          },
+          "abstention": 0.14383484513685665
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.40691082734696477,
+            "b": 0.46835793650659163
+          },
+          "abstention": 0.12473123614644378
+        },
+        "suburban": {
+          "support": {
+            "a": 0.32864399365102276,
+            "b": 0.550851305433257
+          },
+          "abstention": 0.12050470091572027
+        },
+        "hillside": {
+          "support": {
+            "a": 0.3760462991219808,
+            "b": 0.4752579184971388
+          },
+          "abstention": 0.14869578238088024
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 8.7,
+          "credit": 60,
+          "spent": 244.3,
+          "raised": 81,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 210,
+          "speechSeconds": 300
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "large/maintain/maintain",
+    "focused": true,
+    "response": "delay60",
+    "opponentResponse": "ignore",
+    "result": {
+      "votes": {
+        "a": 3561,
+        "b": 5092
+      },
+      "margin": -1531,
+      "abstention": 1345,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.35656240520390553,
+            "b": 0.4975792822061096
+          },
+          "abstention": 0.14585831258998494
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.40855928121954965,
+            "b": 0.4666930877443945
+          },
+          "abstention": 0.12474763103605578
+        },
+        "suburban": {
+          "support": {
+            "a": 0.30763263941513175,
+            "b": 0.569386236898566
+          },
+          "abstention": 0.1229811236863023
+        },
+        "hillside": {
+          "support": {
+            "a": 0.3628321615157011,
+            "b": 0.4870347064558651
+          },
+          "abstention": 0.15013313202843367
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 16.966666666666665,
+          "credit": 60,
+          "spent": 230.03333333333333,
+          "raised": 75,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 252,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 11.166666666666666,
+          "credit": 60,
+          "spent": 190.83333333333334,
+          "raised": 30,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 90,
+          "speechSeconds": 780
+        }
+      }
+    }
+  },
+  {
+    "scenario": "services",
+    "policy": "large/maintain/maintain",
+    "focused": true,
+    "response": "delay60",
+    "opponentResponse": "instant",
+    "result": {
+      "votes": {
+        "a": 3569,
+        "b": 5081
+      },
+      "margin": -1512,
+      "abstention": 1348,
+      "districts": {
+        "station-oldtown": {
+          "support": {
+            "a": 0.3566734362747676,
+            "b": 0.49751081916787654
+          },
+          "abstention": 0.14581574455735585
+        },
+        "factory-riverside": {
+          "support": {
+            "a": 0.40750940132110824,
+            "b": 0.4680525942844759
+          },
+          "abstention": 0.12443800439441574
+        },
+        "suburban": {
+          "support": {
+            "a": 0.3094608982729651,
+            "b": 0.567009147419695
+          },
+          "abstention": 0.12352995430734001
+        },
+        "hillside": {
+          "support": {
+            "a": 0.36551111443250184,
+            "b": 0.48333978195214533
+          },
+          "abstention": 0.15114910361535272
+        }
+      },
+      "candidates": {
+        "a": {
+          "funds": 16.966666666666665,
+          "credit": 60,
+          "spent": 230.03333333333333,
+          "raised": 75,
+          "travelSeconds": 210,
+          "adPreparationSeconds": 252,
+          "speechSeconds": 360
+        },
+        "b": {
+          "funds": 9.166666666666666,
+          "credit": 60,
+          "spent": 183.83333333333334,
+          "raised": 21,
+          "travelSeconds": 270,
+          "adPreparationSeconds": 180,
+          "speechSeconds": 840
+        }
+      }
+    }
+  }
+]

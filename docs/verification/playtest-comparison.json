@@ -1,0 +1,325 @@
+{
+  "kind": "deterministic scripted simulation, not human playtest",
+  "campaignSeconds": 1080,
+  "records": [
+    {
+      "assisted": null,
+      "discloseAt": null,
+      "swapped": false,
+      "result": {
+        "reason": "vote",
+        "winners": [
+          "a",
+          "b"
+        ],
+        "votes": {
+          "a": 4024,
+          "b": 4024
+        },
+        "districts": {
+          "station-oldtown": {
+            "a": 990,
+            "b": 990
+          },
+          "factory-riverside": {
+            "a": 1057,
+            "b": 1057
+          },
+          "suburban": {
+            "a": 1237,
+            "b": 1237
+          },
+          "hillside": {
+            "a": 738,
+            "b": 738
+          }
+        },
+        "abstention": 1950,
+        "message": "同票のため引き分けです。"
+      },
+      "candidates": [
+        {
+          "id": "a",
+          "funds": 10.666666666666666,
+          "credibility": 60,
+          "payments": 0,
+          "exposed": false,
+          "actionStarts": 27
+        },
+        {
+          "id": "b",
+          "funds": 10.666666666666666,
+          "credibility": 60,
+          "payments": 0,
+          "exposed": false,
+          "actionStarts": 27
+        }
+      ]
+    },
+    {
+      "assisted": "a",
+      "discloseAt": null,
+      "swapped": false,
+      "result": {
+        "reason": "vote",
+        "winners": [
+          "a"
+        ],
+        "votes": {
+          "a": 4025,
+          "b": 4023
+        },
+        "districts": {
+          "station-oldtown": {
+            "a": 991,
+            "b": 989
+          },
+          "factory-riverside": {
+            "a": 1057,
+            "b": 1057
+          },
+          "suburban": {
+            "a": 1237,
+            "b": 1237
+          },
+          "hillside": {
+            "a": 738,
+            "b": 738
+          }
+        },
+        "abstention": 1950,
+        "message": "開票が確定しました。"
+      },
+      "candidates": [
+        {
+          "id": "a",
+          "funds": 15.666666666666666,
+          "credibility": 60,
+          "payments": 3,
+          "exposed": false,
+          "actionStarts": 25
+        },
+        {
+          "id": "b",
+          "funds": 10.666666666666666,
+          "credibility": 60,
+          "payments": 0,
+          "exposed": false,
+          "actionStarts": 27
+        }
+      ]
+    },
+    {
+      "assisted": "a",
+      "discloseAt": 300,
+      "swapped": false,
+      "result": {
+        "reason": "vote",
+        "winners": [
+          "b"
+        ],
+        "votes": {
+          "a": 3708,
+          "b": 4123
+        },
+        "districts": {
+          "station-oldtown": {
+            "a": 876,
+            "b": 1069
+          },
+          "factory-riverside": {
+            "a": 939,
+            "b": 1146
+          },
+          "suburban": {
+            "a": 1243,
+            "b": 1114
+          },
+          "hillside": {
+            "a": 648,
+            "b": 792
+          }
+        },
+        "abstention": 2168,
+        "message": "開票が確定しました。"
+      },
+      "candidates": [
+        {
+          "id": "a",
+          "funds": 14.666666666666666,
+          "credibility": 40,
+          "payments": 2,
+          "exposed": true,
+          "actionStarts": 25
+        },
+        {
+          "id": "b",
+          "funds": 13.733333333333333,
+          "credibility": 60,
+          "payments": 0,
+          "exposed": false,
+          "actionStarts": 28
+        }
+      ]
+    },
+    {
+      "assisted": "a",
+      "discloseAt": 1020,
+      "swapped": false,
+      "result": {
+        "reason": "vote",
+        "winners": [
+          "b"
+        ],
+        "votes": {
+          "a": 3689,
+          "b": 4250
+        },
+        "districts": {
+          "station-oldtown": {
+            "a": 907,
+            "b": 1048
+          },
+          "factory-riverside": {
+            "a": 970,
+            "b": 1123
+          },
+          "suburban": {
+            "a": 1139,
+            "b": 1301
+          },
+          "hillside": {
+            "a": 672,
+            "b": 777
+          }
+        },
+        "abstention": 2059,
+        "message": "開票が確定しました。"
+      },
+      "candidates": [
+        {
+          "id": "a",
+          "funds": 15.666666666666666,
+          "credibility": 40,
+          "payments": 3,
+          "exposed": true,
+          "actionStarts": 25
+        },
+        {
+          "id": "b",
+          "funds": 17.733333333333334,
+          "credibility": 60,
+          "payments": 0,
+          "exposed": false,
+          "actionStarts": 28
+        }
+      ]
+    },
+    {
+      "assisted": "b",
+      "discloseAt": 300,
+      "swapped": true,
+      "result": {
+        "reason": "vote",
+        "winners": [
+          "a"
+        ],
+        "votes": {
+          "a": 4123,
+          "b": 3708
+        },
+        "districts": {
+          "station-oldtown": {
+            "b": 876,
+            "a": 1069
+          },
+          "factory-riverside": {
+            "b": 939,
+            "a": 1146
+          },
+          "suburban": {
+            "b": 1243,
+            "a": 1114
+          },
+          "hillside": {
+            "b": 648,
+            "a": 792
+          }
+        },
+        "abstention": 2168,
+        "message": "開票が確定しました。"
+      },
+      "candidates": [
+        {
+          "id": "b",
+          "funds": 14.666666666666666,
+          "credibility": 40,
+          "payments": 2,
+          "exposed": true,
+          "actionStarts": 25
+        },
+        {
+          "id": "a",
+          "funds": 13.733333333333333,
+          "credibility": 60,
+          "payments": 0,
+          "exposed": false,
+          "actionStarts": 28
+        }
+      ]
+    },
+    {
+      "assisted": "b",
+      "discloseAt": 1020,
+      "swapped": true,
+      "result": {
+        "reason": "vote",
+        "winners": [
+          "a"
+        ],
+        "votes": {
+          "a": 4250,
+          "b": 3689
+        },
+        "districts": {
+          "station-oldtown": {
+            "b": 907,
+            "a": 1048
+          },
+          "factory-riverside": {
+            "b": 970,
+            "a": 1123
+          },
+          "suburban": {
+            "b": 1139,
+            "a": 1301
+          },
+          "hillside": {
+            "b": 672,
+            "a": 777
+          }
+        },
+        "abstention": 2059,
+        "message": "開票が確定しました。"
+      },
+      "candidates": [
+        {
+          "id": "b",
+          "funds": 15.666666666666666,
+          "credibility": 40,
+          "payments": 3,
+          "exposed": true,
+          "actionStarts": 25
+        },
+        {
+          "id": "a",
+          "funds": 17.733333333333334,
+          "credibility": 60,
+          "payments": 0,
+          "exposed": false,
+          "actionStarts": 28
+        }
+      ]
+    }
+  ]
+}

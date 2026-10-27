@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-25",
+  "note": "Before resident/policy expansion. Includes existing secret-funding changes. Copied old evaluation results are historical; their manifest may not match this source snapshot.",
+  "hashes": {
+    "packages/content/src/balance.ts": "b03b0f4a874e0f6d537e4923030b0b1eebdf3920bc66f2269e4b14049ae11938",
+    "packages/content/src/policies.ts": "232c3739bc4ee8de944a32f56b75133a52181ba7ff872e1529f6fd7d703768eb",
+    "packages/content/src/types.ts": "b8267f11c6fcfc20bce61a67e76e4a593339b53acc6ee40ad74c75869dc3aeaa",
+    "packages/content/src/index.ts": "2ae1036fdab33f59635deddfd8906f5b7ca46f4e4e00180359ff7dda1d411db3",
+    "packages/content/src/city.ts": "ee3a501033b9bf6b32fadc910278dc5d72b858c6ce20bec632fb910262f70e64",
+    "packages/content/src/scenarios.ts": "91440670c8224242e9e240f14f8f7e779fad35ef6087a556016e4ecd97854120",
+    "packages/game-core/src/evidence.ts": "fe4d010ccdd34ca754b17885e4a839e1ab9cda6a09eb3abb2f3ac97eacc97fe0",
+    "packages/game-core/src/step.ts": "273fab1feec2d2268a3cef7b2d926a3827882476528f90aea19819c8fd5f993a",
+    "packages/game-core/src/types.ts": "b4d16dae5833375320a6e01726d4a34d9bcff848768a1dc423fbbfac79896ce4",
+    "packages/game-core/src/actions.ts": "d6b90ea92a4db950e3f9a3834bf516ea958880148d89e0d93018e21b735af289",
+    "packages/game-core/src/events.ts": "ffe9f13d6e2d8775b31b07b23965607944da772c486cff2aae65960c19013466",
+    "packages/game-core/src/index.ts": "0e0712c36ac7508cbf15c741f5d673d2422354c21e155ee6b6216ad8d24ea614",
+    "packages/game-core/src/support.ts": "1cdf9ed2e7d9ea93c2608cfcf7a31fbd3b0a98545a8e8a01022a63de5d5e7c7b",
+    "packages/game-core/src/funding.ts": "07e0d5aa4f47c46b661f93a02a86fe150eb5f5b16c260fa2d44637d047b694e3",
+    "packages/game-core/src/create-match.ts": "7eff8121e5baa0b89a2f43c2dd7cb38a57d39b5d200e90c4a8bd02c6e9900b11",
+    "packages/game-core/src/tally.ts": "81e4f85447d4cf7a86c9a35e5dc5fa814afb2c8aae95b2efdcac169dd6207092",
+    "packages/protocol/src/views.ts": "f384cf4dd82e02fe4796650fddd6fb8e2d9b65da79a56a77551607496da7348c",
+    "packages/protocol/src/commands.ts": "193a8f21bcff6a931a148ac2297ee757b65cea9ac6c5f09f96dc73f98c880cb3",
+    "packages/protocol/src/events.ts": "2ca6296656099ef61520634136b0c91c92d504e427b5471788c76a77e1ff2f15",
+    "packages/protocol/src/index.ts": "e5b719b0ab1e2f6c0c3121bfd7db160e575350272c5677b471fdd6ef291ae470"
+  }
+}

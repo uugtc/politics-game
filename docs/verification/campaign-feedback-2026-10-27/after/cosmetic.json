@@ -1,0 +1,17 @@
+[
+  {
+    "scenario": "employment",
+    "identical": true,
+    "margin": 3509
+  },
+  {
+    "scenario": "traffic",
+    "identical": true,
+    "margin": 3046
+  },
+  {
+    "scenario": "services",
+    "identical": true,
+    "margin": 3238
+  }
+]

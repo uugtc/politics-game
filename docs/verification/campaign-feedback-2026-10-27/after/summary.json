@@ -1,0 +1,72 @@
+{
+  "date": "2026-10-27",
+  "rulesVersion": "1.2.0",
+  "simulations": 468,
+  "elapsedSeconds": 74.479235334,
+  "activity": {
+    "cases": 108,
+    "min": -42,
+    "max": 1
+  },
+  "activityByCredibility": {
+    "0": {
+      "cases": 36,
+      "min": -42,
+      "max": 1
+    },
+    "40": {
+      "cases": 36,
+      "min": -12,
+      "max": 1
+    },
+    "60": {
+      "cases": 36,
+      "min": 0,
+      "max": 0
+    }
+  },
+  "secrets": {
+    "cases": 48,
+    "min": -44,
+    "max": 0
+  },
+  "news": {
+    "cases": 75,
+    "min": -367,
+    "max": 329
+  },
+  "newsByScenario": {
+    "employment": {
+      "cases": 25,
+      "min": -205,
+      "max": 217
+    },
+    "traffic": {
+      "cases": 25,
+      "min": -367,
+      "max": 213
+    },
+    "services": {
+      "cases": 25,
+      "min": -43,
+      "max": 329
+    }
+  },
+  "cosmetic": [
+    {
+      "scenario": "employment",
+      "identical": true,
+      "margin": 3509
+    },
+    {
+      "scenario": "traffic",
+      "identical": true,
+      "margin": 3046
+    },
+    {
+      "scenario": "services",
+      "identical": true,
+      "margin": 3238
+    }
+  ]
+}

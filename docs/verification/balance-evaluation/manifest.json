@@ -1,0 +1,1849 @@
+{
+  "generatedAt": "2026-10-21T14:28:47.940Z",
+  "node": "v24.18.1",
+  "config": [
+    {
+      "rulesVersion": "1.0.0",
+      "electorate": 10000,
+      "policies": [
+        {
+          "id": "development.large",
+          "issue": "development",
+          "label": "駅前の大規模再開発",
+          "description": "駅前を大規模に再開発して雇用を増やします。移転や家賃上昇への懸念があります。",
+          "cost": 2
+        },
+        {
+          "id": "development.phased",
+          "issue": "development",
+          "label": "商店街と公共設備の段階改修",
+          "description": "商店街と公共設備を段階的に改修します。効果が出るまで時間がかかります。",
+          "cost": 1
+        },
+        {
+          "id": "development.preserve",
+          "issue": "development",
+          "label": "既存市街の修繕を優先",
+          "description": "既存市街の修繕を優先し、新規開発は抑えます。",
+          "cost": 1
+        },
+        {
+          "id": "transit.expand",
+          "issue": "transit",
+          "label": "郊外バスを増便",
+          "description": "郊外と中心部を結ぶバスを増便します。運営費が増えます。",
+          "cost": 2
+        },
+        {
+          "id": "transit.maintain",
+          "issue": "transit",
+          "label": "現行路線を維持・改善",
+          "description": "現行路線を維持して時刻表を改善します。大幅な増便はしません。",
+          "cost": 1
+        },
+        {
+          "id": "transit.consolidate",
+          "issue": "transit",
+          "label": "幹線へ路線を集約",
+          "description": "幹線へ路線を集約します。周辺地区の乗換負担が増えます。",
+          "cost": 0
+        },
+        {
+          "id": "service.childcare",
+          "issue": "service",
+          "label": "保育枠と学童を拡充",
+          "description": "保育枠と学童を増やします。他の生活支援の拡充は見送ります。",
+          "cost": 2
+        },
+        {
+          "id": "service.care",
+          "issue": "service",
+          "label": "地域診療・通院支援を強化",
+          "description": "地域診療と高齢者の通院支援を強化します。保育の拡充は見送ります。",
+          "cost": 2
+        },
+        {
+          "id": "service.maintain",
+          "issue": "service",
+          "label": "既存サービスを維持・改善",
+          "description": "既存サービスを維持し窓口運営を改善します。新たな枠は増やしません。",
+          "cost": 1
+        }
+      ],
+      "defaultPolicies": {
+        "development": "development.phased",
+        "transit": "transit.maintain",
+        "service": "service.maintain"
+      },
+      "budget": 4,
+      "balance": {
+        "preparationSeconds": 120,
+        "campaignSeconds": 1080,
+        "disconnectSeconds": 90,
+        "movementSeconds": 15,
+        "speechSeconds": 60,
+        "fundraiseSeconds": 60,
+        "pollSeconds": 45,
+        "investigateSeconds": 90,
+        "recoverSeconds": 90,
+        "adPrepareSeconds": 15,
+        "policyChangeSeconds": 60,
+        "initialFunds": 100,
+        "initialCredibility": 60,
+        "baseIncomePerMinute": 4,
+        "speechCost": 2,
+        "fundraiseIncome": 12,
+        "staffPerMinute": 2,
+        "adPerMinute": 6,
+        "pollCost": 4,
+        "investigateCost": 10,
+        "recoverCost": 6,
+        "recoverGain": 5,
+        "policyPenalty": 5,
+        "exposurePenalty": 20,
+        "fundingOpen": 120,
+        "fundingClose": 600,
+        "fundingAmount": 15,
+        "fundingInterval": 120,
+        "fundingPayments": 3,
+        "outlookInterval": 30,
+        "initialAwareness": 0.25,
+        "initialUnderstanding": 0.25,
+        "temperature": 0.5,
+        "supportTimeConstant": 45,
+        "awarenessRate": 0.006,
+        "understandingRate": 0.012,
+        "speechContact": 1,
+        "staffContact": 0.45,
+        "adContact": 0.6,
+        "policyBaseline": 0.25,
+        "policyUnderstanding": 0.75,
+        "awarenessWeight": 0.3,
+        "credibilityWeight": 0.5
+      },
+      "scenarioId": "employment",
+      "cityName": "川瀬市",
+      "districts": [
+        {
+          "id": "station-oldtown",
+          "label": "駅前地区",
+          "description": "商店主は売上や再開発を期待し、借家人は家賃や立ち退きを心配します。",
+          "populationShare": 0.25,
+          "groups": [
+            {
+              "id": "shopkeepers",
+              "label": "商店主",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "shopkeepers.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.6900000000000001,
+                    "transit": 0.18,
+                    "service": 0.13
+                  },
+                  "ratings": {
+                    "development.large": 0.8,
+                    "development.phased": 0.7,
+                    "development.preserve": -0.4,
+                    "transit.expand": 0.5,
+                    "transit.maintain": 0.4,
+                    "transit.consolidate": -0.3,
+                    "service.childcare": 0.2,
+                    "service.care": 0.1,
+                    "service.maintain": 0.5
+                  }
+                },
+                {
+                  "id": "shopkeepers.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.34,
+                    "transit": 0.18,
+                    "service": 0.48000000000000004
+                  },
+                  "ratings": {
+                    "development.large": -0.7,
+                    "development.phased": 0.5,
+                    "development.preserve": 0.9,
+                    "transit.expand": 0.2,
+                    "transit.maintain": 0.7,
+                    "transit.consolidate": -0.4,
+                    "service.childcare": 0.4,
+                    "service.care": 0.1,
+                    "service.maintain": 0.6
+                  }
+                }
+              ]
+            },
+            {
+              "id": "renters",
+              "label": "借家人",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "renters.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.44,
+                    "transit": 0.18,
+                    "service": 0.38
+                  },
+                  "ratings": {
+                    "development.large": -0.9,
+                    "development.phased": 0.4,
+                    "development.preserve": 0.9,
+                    "transit.expand": 0.8,
+                    "transit.maintain": 0.2,
+                    "transit.consolidate": -0.8,
+                    "service.childcare": 0.5,
+                    "service.care": 0.3,
+                    "service.maintain": 0.2
+                  }
+                },
+                {
+                  "id": "renters.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.5900000000000001,
+                    "transit": 0.18,
+                    "service": 0.22999999999999998
+                  },
+                  "ratings": {
+                    "development.large": 0.8,
+                    "development.phased": 0.5,
+                    "development.preserve": -0.4,
+                    "transit.expand": 0.4,
+                    "transit.maintain": 0.5,
+                    "transit.consolidate": -0.2,
+                    "service.childcare": 0.2,
+                    "service.care": 0.5,
+                    "service.maintain": 0.5
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "factory-riverside",
+          "label": "工場地区",
+          "description": "事業者は産業投資を、労働者は雇用と住環境を重視します。",
+          "populationShare": 0.25,
+          "groups": [
+            {
+              "id": "businesses",
+              "label": "工場・物流事業者",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "businesses.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.6900000000000001,
+                    "transit": 0.18,
+                    "service": 0.13
+                  },
+                  "ratings": {
+                    "development.large": 0.9,
+                    "development.phased": 0.5,
+                    "development.preserve": -0.7,
+                    "transit.expand": 0.5,
+                    "transit.maintain": 0.3,
+                    "transit.consolidate": 0.2,
+                    "service.childcare": -0.2,
+                    "service.care": 0.1,
+                    "service.maintain": 0.7
+                  }
+                },
+                {
+                  "id": "businesses.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.34,
+                    "transit": 0.18,
+                    "service": 0.48000000000000004
+                  },
+                  "ratings": {
+                    "development.large": -0.5,
+                    "development.phased": 0.8,
+                    "development.preserve": 0.5,
+                    "transit.expand": 0.6,
+                    "transit.maintain": 0.4,
+                    "transit.consolidate": -0.4,
+                    "service.childcare": 0.6,
+                    "service.care": 0.2,
+                    "service.maintain": 0.3
+                  }
+                }
+              ]
+            },
+            {
+              "id": "workers",
+              "label": "工場労働者",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "workers.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.5900000000000001,
+                    "transit": 0.27999999999999997,
+                    "service": 0.13
+                  },
+                  "ratings": {
+                    "development.large": 0.9,
+                    "development.phased": 0.4,
+                    "development.preserve": -0.5,
+                    "transit.expand": 0.8,
+                    "transit.maintain": 0.2,
+                    "transit.consolidate": -0.6,
+                    "service.childcare": 0.6,
+                    "service.care": 0.3,
+                    "service.maintain": 0.1
+                  }
+                },
+                {
+                  "id": "workers.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.34,
+                    "transit": 0.27999999999999997,
+                    "service": 0.38
+                  },
+                  "ratings": {
+                    "development.large": -0.7,
+                    "development.phased": 0.5,
+                    "development.preserve": 0.8,
+                    "transit.expand": 0.4,
+                    "transit.maintain": 0.7,
+                    "transit.consolidate": -0.4,
+                    "service.childcare": -0.2,
+                    "service.care": 0.8,
+                    "service.maintain": 0.5
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "suburban",
+          "label": "住宅地区",
+          "description": "通勤・通学世帯と地元で働く世帯で、交通や子育ての優先度が異なります。",
+          "populationShare": 0.3,
+          "groups": [
+            {
+              "id": "commuters",
+              "label": "通勤・通学世帯",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "commuters.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.39,
+                    "transit": 0.43,
+                    "service": 0.18
+                  },
+                  "ratings": {
+                    "development.large": 0.2,
+                    "development.phased": 0.6,
+                    "development.preserve": 0.1,
+                    "transit.expand": 0.9,
+                    "transit.maintain": 0.1,
+                    "transit.consolidate": -0.9,
+                    "service.childcare": 0.9,
+                    "service.care": 0,
+                    "service.maintain": 0.3
+                  }
+                },
+                {
+                  "id": "commuters.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.39,
+                    "transit": 0.43,
+                    "service": 0.18
+                  },
+                  "ratings": {
+                    "development.large": -0.5,
+                    "development.phased": 0.7,
+                    "development.preserve": 0.5,
+                    "transit.expand": -0.3,
+                    "transit.maintain": 0.9,
+                    "transit.consolidate": 0.2,
+                    "service.childcare": -0.2,
+                    "service.care": 0.5,
+                    "service.maintain": 0.8
+                  }
+                }
+              ]
+            },
+            {
+              "id": "local-workers",
+              "label": "地元で働く世帯",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "local-workers.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.54,
+                    "transit": 0.27999999999999997,
+                    "service": 0.18
+                  },
+                  "ratings": {
+                    "development.large": -0.4,
+                    "development.phased": 0.8,
+                    "development.preserve": 0.6,
+                    "transit.expand": 0.3,
+                    "transit.maintain": 0.6,
+                    "transit.consolidate": -0.3,
+                    "service.childcare": 0.8,
+                    "service.care": 0.1,
+                    "service.maintain": 0.4
+                  }
+                },
+                {
+                  "id": "local-workers.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.39,
+                    "transit": 0.27999999999999997,
+                    "service": 0.33
+                  },
+                  "ratings": {
+                    "development.large": 0.8,
+                    "development.phased": 0.4,
+                    "development.preserve": -0.5,
+                    "transit.expand": 0.7,
+                    "transit.maintain": 0.2,
+                    "transit.consolidate": -0.5,
+                    "service.childcare": -0.1,
+                    "service.care": 0.8,
+                    "service.maintain": 0.4
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hillside",
+          "label": "丘陵地区",
+          "description": "高齢世帯は医療や移動を、自営業者は地域の維持も気にかけています。",
+          "populationShare": 0.2,
+          "groups": [
+            {
+              "id": "elderly",
+              "label": "高齢世帯",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "elderly.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.34,
+                    "transit": 0.22999999999999998,
+                    "service": 0.43
+                  },
+                  "ratings": {
+                    "development.large": -0.6,
+                    "development.phased": 0.5,
+                    "development.preserve": 0.8,
+                    "transit.expand": 0.8,
+                    "transit.maintain": 0.3,
+                    "transit.consolidate": -0.9,
+                    "service.childcare": -0.2,
+                    "service.care": 0.9,
+                    "service.maintain": 0.3
+                  }
+                },
+                {
+                  "id": "elderly.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.64,
+                    "transit": 0.22999999999999998,
+                    "service": 0.13
+                  },
+                  "ratings": {
+                    "development.large": 0.7,
+                    "development.phased": 0.5,
+                    "development.preserve": -0.3,
+                    "transit.expand": -0.2,
+                    "transit.maintain": 0.8,
+                    "transit.consolidate": 0.1,
+                    "service.childcare": 0.3,
+                    "service.care": 0.4,
+                    "service.maintain": 0.8
+                  }
+                }
+              ]
+            },
+            {
+              "id": "self-employed",
+              "label": "自営業者",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "self-employed.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.5900000000000001,
+                    "transit": 0.22999999999999998,
+                    "service": 0.18
+                  },
+                  "ratings": {
+                    "development.large": 0.6,
+                    "development.phased": 0.8,
+                    "development.preserve": -0.2,
+                    "transit.expand": -0.2,
+                    "transit.maintain": 0.6,
+                    "transit.consolidate": 0.7,
+                    "service.childcare": -0.3,
+                    "service.care": 0.3,
+                    "service.maintain": 0.8
+                  }
+                },
+                {
+                  "id": "self-employed.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.39,
+                    "transit": 0.22999999999999998,
+                    "service": 0.38
+                  },
+                  "ratings": {
+                    "development.large": -0.7,
+                    "development.phased": 0.6,
+                    "development.preserve": 0.8,
+                    "transit.expand": 0.9,
+                    "transit.maintain": 0.2,
+                    "transit.consolidate": -0.8,
+                    "service.childcare": 0.7,
+                    "service.care": 0.6,
+                    "service.maintain": 0.1
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "organizations": [
+        {
+          "id": "builders",
+          "label": "川瀬建設連合",
+          "policyId": "development.large"
+        },
+        {
+          "id": "care-network",
+          "label": "地域ケアネットワーク",
+          "policyId": "service.care"
+        }
+      ],
+      "news": [
+        {
+          "id": "employment.station",
+          "at": 480,
+          "issue": "development",
+          "label": "駅前再開発の雇用効果に注目",
+          "description": "駅前の再開発計画が新しい雇用を生むか、住民の関心が高まっています。",
+          "weightBoost": 0.15,
+          "duration": 120
+        },
+        {
+          "id": "employment.jobs",
+          "at": 480,
+          "issue": "development",
+          "label": "工場の雇用維持を求める声",
+          "description": "工場や物流の仕事を地域に残してほしいという声が集まっています。",
+          "weightBoost": 0.15,
+          "duration": 120
+        }
+      ]
+    },
+    {
+      "rulesVersion": "1.0.0",
+      "electorate": 10000,
+      "policies": [
+        {
+          "id": "development.large",
+          "issue": "development",
+          "label": "駅前の大規模再開発",
+          "description": "駅前を大規模に再開発して雇用を増やします。移転や家賃上昇への懸念があります。",
+          "cost": 2
+        },
+        {
+          "id": "development.phased",
+          "issue": "development",
+          "label": "商店街と公共設備の段階改修",
+          "description": "商店街と公共設備を段階的に改修します。効果が出るまで時間がかかります。",
+          "cost": 1
+        },
+        {
+          "id": "development.preserve",
+          "issue": "development",
+          "label": "既存市街の修繕を優先",
+          "description": "既存市街の修繕を優先し、新規開発は抑えます。",
+          "cost": 1
+        },
+        {
+          "id": "transit.expand",
+          "issue": "transit",
+          "label": "郊外バスを増便",
+          "description": "郊外と中心部を結ぶバスを増便します。運営費が増えます。",
+          "cost": 2
+        },
+        {
+          "id": "transit.maintain",
+          "issue": "transit",
+          "label": "現行路線を維持・改善",
+          "description": "現行路線を維持して時刻表を改善します。大幅な増便はしません。",
+          "cost": 1
+        },
+        {
+          "id": "transit.consolidate",
+          "issue": "transit",
+          "label": "幹線へ路線を集約",
+          "description": "幹線へ路線を集約します。周辺地区の乗換負担が増えます。",
+          "cost": 0
+        },
+        {
+          "id": "service.childcare",
+          "issue": "service",
+          "label": "保育枠と学童を拡充",
+          "description": "保育枠と学童を増やします。他の生活支援の拡充は見送ります。",
+          "cost": 2
+        },
+        {
+          "id": "service.care",
+          "issue": "service",
+          "label": "地域診療・通院支援を強化",
+          "description": "地域診療と高齢者の通院支援を強化します。保育の拡充は見送ります。",
+          "cost": 2
+        },
+        {
+          "id": "service.maintain",
+          "issue": "service",
+          "label": "既存サービスを維持・改善",
+          "description": "既存サービスを維持し窓口運営を改善します。新たな枠は増やしません。",
+          "cost": 1
+        }
+      ],
+      "defaultPolicies": {
+        "development": "development.phased",
+        "transit": "transit.maintain",
+        "service": "service.maintain"
+      },
+      "budget": 4,
+      "balance": {
+        "preparationSeconds": 120,
+        "campaignSeconds": 1080,
+        "disconnectSeconds": 90,
+        "movementSeconds": 15,
+        "speechSeconds": 60,
+        "fundraiseSeconds": 60,
+        "pollSeconds": 45,
+        "investigateSeconds": 90,
+        "recoverSeconds": 90,
+        "adPrepareSeconds": 15,
+        "policyChangeSeconds": 60,
+        "initialFunds": 100,
+        "initialCredibility": 60,
+        "baseIncomePerMinute": 4,
+        "speechCost": 2,
+        "fundraiseIncome": 12,
+        "staffPerMinute": 2,
+        "adPerMinute": 6,
+        "pollCost": 4,
+        "investigateCost": 10,
+        "recoverCost": 6,
+        "recoverGain": 5,
+        "policyPenalty": 5,
+        "exposurePenalty": 20,
+        "fundingOpen": 120,
+        "fundingClose": 600,
+        "fundingAmount": 15,
+        "fundingInterval": 120,
+        "fundingPayments": 3,
+        "outlookInterval": 30,
+        "initialAwareness": 0.25,
+        "initialUnderstanding": 0.25,
+        "temperature": 0.5,
+        "supportTimeConstant": 45,
+        "awarenessRate": 0.006,
+        "understandingRate": 0.012,
+        "speechContact": 1,
+        "staffContact": 0.45,
+        "adContact": 0.6,
+        "policyBaseline": 0.25,
+        "policyUnderstanding": 0.75,
+        "awarenessWeight": 0.3,
+        "credibilityWeight": 0.5
+      },
+      "scenarioId": "traffic",
+      "cityName": "川瀬市",
+      "districts": [
+        {
+          "id": "station-oldtown",
+          "label": "駅前地区",
+          "description": "商店主は売上や再開発を期待し、借家人は家賃や立ち退きを心配します。",
+          "populationShare": 0.25,
+          "groups": [
+            {
+              "id": "shopkeepers",
+              "label": "商店主",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "shopkeepers.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.49000000000000005,
+                    "transit": 0.37,
+                    "service": 0.14
+                  },
+                  "ratings": {
+                    "development.large": 0.8,
+                    "development.phased": 0.7,
+                    "development.preserve": -0.4,
+                    "transit.expand": 0.5,
+                    "transit.maintain": 0.4,
+                    "transit.consolidate": -0.3,
+                    "service.childcare": 0.2,
+                    "service.care": 0.1,
+                    "service.maintain": 0.5
+                  }
+                },
+                {
+                  "id": "shopkeepers.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.14,
+                    "transit": 0.37,
+                    "service": 0.49000000000000005
+                  },
+                  "ratings": {
+                    "development.large": -0.7,
+                    "development.phased": 0.5,
+                    "development.preserve": 0.9,
+                    "transit.expand": 0.2,
+                    "transit.maintain": 0.7,
+                    "transit.consolidate": -0.4,
+                    "service.childcare": 0.4,
+                    "service.care": 0.1,
+                    "service.maintain": 0.6
+                  }
+                }
+              ]
+            },
+            {
+              "id": "renters",
+              "label": "借家人",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "renters.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.24,
+                    "transit": 0.37,
+                    "service": 0.39
+                  },
+                  "ratings": {
+                    "development.large": -0.9,
+                    "development.phased": 0.4,
+                    "development.preserve": 0.9,
+                    "transit.expand": 0.8,
+                    "transit.maintain": 0.2,
+                    "transit.consolidate": -0.8,
+                    "service.childcare": 0.5,
+                    "service.care": 0.3,
+                    "service.maintain": 0.2
+                  }
+                },
+                {
+                  "id": "renters.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.39,
+                    "transit": 0.37,
+                    "service": 0.24
+                  },
+                  "ratings": {
+                    "development.large": 0.8,
+                    "development.phased": 0.5,
+                    "development.preserve": -0.4,
+                    "transit.expand": 0.4,
+                    "transit.maintain": 0.5,
+                    "transit.consolidate": -0.2,
+                    "service.childcare": 0.2,
+                    "service.care": 0.5,
+                    "service.maintain": 0.5
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "factory-riverside",
+          "label": "工場地区",
+          "description": "事業者は産業投資を、労働者は雇用と住環境を重視します。",
+          "populationShare": 0.25,
+          "groups": [
+            {
+              "id": "businesses",
+              "label": "工場・物流事業者",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "businesses.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.49000000000000005,
+                    "transit": 0.37,
+                    "service": 0.14
+                  },
+                  "ratings": {
+                    "development.large": 0.9,
+                    "development.phased": 0.5,
+                    "development.preserve": -0.7,
+                    "transit.expand": 0.5,
+                    "transit.maintain": 0.3,
+                    "transit.consolidate": 0.2,
+                    "service.childcare": -0.2,
+                    "service.care": 0.1,
+                    "service.maintain": 0.7
+                  }
+                },
+                {
+                  "id": "businesses.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.14,
+                    "transit": 0.37,
+                    "service": 0.49000000000000005
+                  },
+                  "ratings": {
+                    "development.large": -0.5,
+                    "development.phased": 0.8,
+                    "development.preserve": 0.5,
+                    "transit.expand": 0.6,
+                    "transit.maintain": 0.4,
+                    "transit.consolidate": -0.4,
+                    "service.childcare": 0.6,
+                    "service.care": 0.2,
+                    "service.maintain": 0.3
+                  }
+                }
+              ]
+            },
+            {
+              "id": "workers",
+              "label": "工場労働者",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "workers.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.39,
+                    "transit": 0.47,
+                    "service": 0.14
+                  },
+                  "ratings": {
+                    "development.large": 0.9,
+                    "development.phased": 0.4,
+                    "development.preserve": -0.5,
+                    "transit.expand": 0.8,
+                    "transit.maintain": 0.2,
+                    "transit.consolidate": -0.6,
+                    "service.childcare": 0.6,
+                    "service.care": 0.3,
+                    "service.maintain": 0.1
+                  }
+                },
+                {
+                  "id": "workers.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.14,
+                    "transit": 0.47,
+                    "service": 0.39
+                  },
+                  "ratings": {
+                    "development.large": -0.7,
+                    "development.phased": 0.5,
+                    "development.preserve": 0.8,
+                    "transit.expand": 0.4,
+                    "transit.maintain": 0.7,
+                    "transit.consolidate": -0.4,
+                    "service.childcare": -0.2,
+                    "service.care": 0.8,
+                    "service.maintain": 0.5
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "suburban",
+          "label": "住宅地区",
+          "description": "通勤・通学世帯と地元で働く世帯で、交通や子育ての優先度が異なります。",
+          "populationShare": 0.3,
+          "groups": [
+            {
+              "id": "commuters",
+              "label": "通勤・通学世帯",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "commuters.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.19,
+                    "transit": 0.62,
+                    "service": 0.19
+                  },
+                  "ratings": {
+                    "development.large": 0.2,
+                    "development.phased": 0.6,
+                    "development.preserve": 0.1,
+                    "transit.expand": 0.9,
+                    "transit.maintain": 0.1,
+                    "transit.consolidate": -0.9,
+                    "service.childcare": 0.9,
+                    "service.care": 0,
+                    "service.maintain": 0.3
+                  }
+                },
+                {
+                  "id": "commuters.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.19,
+                    "transit": 0.62,
+                    "service": 0.19
+                  },
+                  "ratings": {
+                    "development.large": -0.5,
+                    "development.phased": 0.7,
+                    "development.preserve": 0.5,
+                    "transit.expand": -0.3,
+                    "transit.maintain": 0.9,
+                    "transit.consolidate": 0.2,
+                    "service.childcare": -0.2,
+                    "service.care": 0.5,
+                    "service.maintain": 0.8
+                  }
+                }
+              ]
+            },
+            {
+              "id": "local-workers",
+              "label": "地元で働く世帯",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "local-workers.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.34,
+                    "transit": 0.47,
+                    "service": 0.19
+                  },
+                  "ratings": {
+                    "development.large": -0.4,
+                    "development.phased": 0.8,
+                    "development.preserve": 0.6,
+                    "transit.expand": 0.3,
+                    "transit.maintain": 0.6,
+                    "transit.consolidate": -0.3,
+                    "service.childcare": 0.8,
+                    "service.care": 0.1,
+                    "service.maintain": 0.4
+                  }
+                },
+                {
+                  "id": "local-workers.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.19,
+                    "transit": 0.47,
+                    "service": 0.34
+                  },
+                  "ratings": {
+                    "development.large": 0.8,
+                    "development.phased": 0.4,
+                    "development.preserve": -0.5,
+                    "transit.expand": 0.7,
+                    "transit.maintain": 0.2,
+                    "transit.consolidate": -0.5,
+                    "service.childcare": -0.1,
+                    "service.care": 0.8,
+                    "service.maintain": 0.4
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hillside",
+          "label": "丘陵地区",
+          "description": "高齢世帯は医療や移動を、自営業者は地域の維持も気にかけています。",
+          "populationShare": 0.2,
+          "groups": [
+            {
+              "id": "elderly",
+              "label": "高齢世帯",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "elderly.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.14,
+                    "transit": 0.42,
+                    "service": 0.44
+                  },
+                  "ratings": {
+                    "development.large": -0.6,
+                    "development.phased": 0.5,
+                    "development.preserve": 0.8,
+                    "transit.expand": 0.8,
+                    "transit.maintain": 0.3,
+                    "transit.consolidate": -0.9,
+                    "service.childcare": -0.2,
+                    "service.care": 0.9,
+                    "service.maintain": 0.3
+                  }
+                },
+                {
+                  "id": "elderly.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.44,
+                    "transit": 0.42,
+                    "service": 0.14
+                  },
+                  "ratings": {
+                    "development.large": 0.7,
+                    "development.phased": 0.5,
+                    "development.preserve": -0.3,
+                    "transit.expand": -0.2,
+                    "transit.maintain": 0.8,
+                    "transit.consolidate": 0.1,
+                    "service.childcare": 0.3,
+                    "service.care": 0.4,
+                    "service.maintain": 0.8
+                  }
+                }
+              ]
+            },
+            {
+              "id": "self-employed",
+              "label": "自営業者",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "self-employed.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.39,
+                    "transit": 0.42,
+                    "service": 0.19
+                  },
+                  "ratings": {
+                    "development.large": 0.6,
+                    "development.phased": 0.8,
+                    "development.preserve": -0.2,
+                    "transit.expand": -0.2,
+                    "transit.maintain": 0.6,
+                    "transit.consolidate": 0.7,
+                    "service.childcare": -0.3,
+                    "service.care": 0.3,
+                    "service.maintain": 0.8
+                  }
+                },
+                {
+                  "id": "self-employed.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.19,
+                    "transit": 0.42,
+                    "service": 0.39
+                  },
+                  "ratings": {
+                    "development.large": -0.7,
+                    "development.phased": 0.6,
+                    "development.preserve": 0.8,
+                    "transit.expand": 0.9,
+                    "transit.maintain": 0.2,
+                    "transit.consolidate": -0.8,
+                    "service.childcare": 0.7,
+                    "service.care": 0.6,
+                    "service.maintain": 0.1
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "organizations": [
+        {
+          "id": "builders",
+          "label": "川瀬建設連合",
+          "policyId": "development.large"
+        },
+        {
+          "id": "care-network",
+          "label": "地域ケアネットワーク",
+          "policyId": "service.care"
+        }
+      ],
+      "news": [
+        {
+          "id": "traffic.delay",
+          "at": 480,
+          "issue": "transit",
+          "label": "通勤時間帯の遅れが拡大",
+          "description": "中心部へ向かう路線の遅れが続き、交通政策が注目されています。",
+          "weightBoost": 0.15,
+          "duration": 120
+        },
+        {
+          "id": "traffic.outer",
+          "at": 480,
+          "issue": "transit",
+          "label": "郊外の減便案に不安の声",
+          "description": "路線集約による郊外の乗換負担が議論になっています。",
+          "weightBoost": 0.15,
+          "duration": 120
+        }
+      ]
+    },
+    {
+      "rulesVersion": "1.0.0",
+      "electorate": 10000,
+      "policies": [
+        {
+          "id": "development.large",
+          "issue": "development",
+          "label": "駅前の大規模再開発",
+          "description": "駅前を大規模に再開発して雇用を増やします。移転や家賃上昇への懸念があります。",
+          "cost": 2
+        },
+        {
+          "id": "development.phased",
+          "issue": "development",
+          "label": "商店街と公共設備の段階改修",
+          "description": "商店街と公共設備を段階的に改修します。効果が出るまで時間がかかります。",
+          "cost": 1
+        },
+        {
+          "id": "development.preserve",
+          "issue": "development",
+          "label": "既存市街の修繕を優先",
+          "description": "既存市街の修繕を優先し、新規開発は抑えます。",
+          "cost": 1
+        },
+        {
+          "id": "transit.expand",
+          "issue": "transit",
+          "label": "郊外バスを増便",
+          "description": "郊外と中心部を結ぶバスを増便します。運営費が増えます。",
+          "cost": 2
+        },
+        {
+          "id": "transit.maintain",
+          "issue": "transit",
+          "label": "現行路線を維持・改善",
+          "description": "現行路線を維持して時刻表を改善します。大幅な増便はしません。",
+          "cost": 1
+        },
+        {
+          "id": "transit.consolidate",
+          "issue": "transit",
+          "label": "幹線へ路線を集約",
+          "description": "幹線へ路線を集約します。周辺地区の乗換負担が増えます。",
+          "cost": 0
+        },
+        {
+          "id": "service.childcare",
+          "issue": "service",
+          "label": "保育枠と学童を拡充",
+          "description": "保育枠と学童を増やします。他の生活支援の拡充は見送ります。",
+          "cost": 2
+        },
+        {
+          "id": "service.care",
+          "issue": "service",
+          "label": "地域診療・通院支援を強化",
+          "description": "地域診療と高齢者の通院支援を強化します。保育の拡充は見送ります。",
+          "cost": 2
+        },
+        {
+          "id": "service.maintain",
+          "issue": "service",
+          "label": "既存サービスを維持・改善",
+          "description": "既存サービスを維持し窓口運営を改善します。新たな枠は増やしません。",
+          "cost": 1
+        }
+      ],
+      "defaultPolicies": {
+        "development": "development.phased",
+        "transit": "transit.maintain",
+        "service": "service.maintain"
+      },
+      "budget": 4,
+      "balance": {
+        "preparationSeconds": 120,
+        "campaignSeconds": 1080,
+        "disconnectSeconds": 90,
+        "movementSeconds": 15,
+        "speechSeconds": 60,
+        "fundraiseSeconds": 60,
+        "pollSeconds": 45,
+        "investigateSeconds": 90,
+        "recoverSeconds": 90,
+        "adPrepareSeconds": 15,
+        "policyChangeSeconds": 60,
+        "initialFunds": 100,
+        "initialCredibility": 60,
+        "baseIncomePerMinute": 4,
+        "speechCost": 2,
+        "fundraiseIncome": 12,
+        "staffPerMinute": 2,
+        "adPerMinute": 6,
+        "pollCost": 4,
+        "investigateCost": 10,
+        "recoverCost": 6,
+        "recoverGain": 5,
+        "policyPenalty": 5,
+        "exposurePenalty": 20,
+        "fundingOpen": 120,
+        "fundingClose": 600,
+        "fundingAmount": 15,
+        "fundingInterval": 120,
+        "fundingPayments": 3,
+        "outlookInterval": 30,
+        "initialAwareness": 0.25,
+        "initialUnderstanding": 0.25,
+        "temperature": 0.5,
+        "supportTimeConstant": 45,
+        "awarenessRate": 0.006,
+        "understandingRate": 0.012,
+        "speechContact": 1,
+        "staffContact": 0.45,
+        "adContact": 0.6,
+        "policyBaseline": 0.25,
+        "policyUnderstanding": 0.75,
+        "awarenessWeight": 0.3,
+        "credibilityWeight": 0.5
+      },
+      "scenarioId": "services",
+      "cityName": "川瀬市",
+      "districts": [
+        {
+          "id": "station-oldtown",
+          "label": "駅前地区",
+          "description": "商店主は売上や再開発を期待し、借家人は家賃や立ち退きを心配します。",
+          "populationShare": 0.25,
+          "groups": [
+            {
+              "id": "shopkeepers",
+              "label": "商店主",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "shopkeepers.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.49000000000000005,
+                    "transit": 0.19,
+                    "service": 0.32
+                  },
+                  "ratings": {
+                    "development.large": 0.8,
+                    "development.phased": 0.7,
+                    "development.preserve": -0.4,
+                    "transit.expand": 0.5,
+                    "transit.maintain": 0.4,
+                    "transit.consolidate": -0.3,
+                    "service.childcare": 0.2,
+                    "service.care": 0.1,
+                    "service.maintain": 0.5
+                  }
+                },
+                {
+                  "id": "shopkeepers.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.14,
+                    "transit": 0.19,
+                    "service": 0.67
+                  },
+                  "ratings": {
+                    "development.large": -0.7,
+                    "development.phased": 0.5,
+                    "development.preserve": 0.9,
+                    "transit.expand": 0.2,
+                    "transit.maintain": 0.7,
+                    "transit.consolidate": -0.4,
+                    "service.childcare": 0.4,
+                    "service.care": 0.1,
+                    "service.maintain": 0.6
+                  }
+                }
+              ]
+            },
+            {
+              "id": "renters",
+              "label": "借家人",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "renters.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.24,
+                    "transit": 0.19,
+                    "service": 0.5700000000000001
+                  },
+                  "ratings": {
+                    "development.large": -0.9,
+                    "development.phased": 0.4,
+                    "development.preserve": 0.9,
+                    "transit.expand": 0.8,
+                    "transit.maintain": 0.2,
+                    "transit.consolidate": -0.8,
+                    "service.childcare": 0.5,
+                    "service.care": 0.3,
+                    "service.maintain": 0.2
+                  }
+                },
+                {
+                  "id": "renters.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.39,
+                    "transit": 0.19,
+                    "service": 0.42
+                  },
+                  "ratings": {
+                    "development.large": 0.8,
+                    "development.phased": 0.5,
+                    "development.preserve": -0.4,
+                    "transit.expand": 0.4,
+                    "transit.maintain": 0.5,
+                    "transit.consolidate": -0.2,
+                    "service.childcare": 0.2,
+                    "service.care": 0.5,
+                    "service.maintain": 0.5
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "factory-riverside",
+          "label": "工場地区",
+          "description": "事業者は産業投資を、労働者は雇用と住環境を重視します。",
+          "populationShare": 0.25,
+          "groups": [
+            {
+              "id": "businesses",
+              "label": "工場・物流事業者",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "businesses.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.49000000000000005,
+                    "transit": 0.19,
+                    "service": 0.32
+                  },
+                  "ratings": {
+                    "development.large": 0.9,
+                    "development.phased": 0.5,
+                    "development.preserve": -0.7,
+                    "transit.expand": 0.5,
+                    "transit.maintain": 0.3,
+                    "transit.consolidate": 0.2,
+                    "service.childcare": -0.2,
+                    "service.care": 0.1,
+                    "service.maintain": 0.7
+                  }
+                },
+                {
+                  "id": "businesses.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.14,
+                    "transit": 0.19,
+                    "service": 0.67
+                  },
+                  "ratings": {
+                    "development.large": -0.5,
+                    "development.phased": 0.8,
+                    "development.preserve": 0.5,
+                    "transit.expand": 0.6,
+                    "transit.maintain": 0.4,
+                    "transit.consolidate": -0.4,
+                    "service.childcare": 0.6,
+                    "service.care": 0.2,
+                    "service.maintain": 0.3
+                  }
+                }
+              ]
+            },
+            {
+              "id": "workers",
+              "label": "工場労働者",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "workers.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.39,
+                    "transit": 0.29,
+                    "service": 0.32
+                  },
+                  "ratings": {
+                    "development.large": 0.9,
+                    "development.phased": 0.4,
+                    "development.preserve": -0.5,
+                    "transit.expand": 0.8,
+                    "transit.maintain": 0.2,
+                    "transit.consolidate": -0.6,
+                    "service.childcare": 0.6,
+                    "service.care": 0.3,
+                    "service.maintain": 0.1
+                  }
+                },
+                {
+                  "id": "workers.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.14,
+                    "transit": 0.29,
+                    "service": 0.5700000000000001
+                  },
+                  "ratings": {
+                    "development.large": -0.7,
+                    "development.phased": 0.5,
+                    "development.preserve": 0.8,
+                    "transit.expand": 0.4,
+                    "transit.maintain": 0.7,
+                    "transit.consolidate": -0.4,
+                    "service.childcare": -0.2,
+                    "service.care": 0.8,
+                    "service.maintain": 0.5
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "suburban",
+          "label": "住宅地区",
+          "description": "通勤・通学世帯と地元で働く世帯で、交通や子育ての優先度が異なります。",
+          "populationShare": 0.3,
+          "groups": [
+            {
+              "id": "commuters",
+              "label": "通勤・通学世帯",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "commuters.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.19,
+                    "transit": 0.44,
+                    "service": 0.37
+                  },
+                  "ratings": {
+                    "development.large": 0.2,
+                    "development.phased": 0.6,
+                    "development.preserve": 0.1,
+                    "transit.expand": 0.9,
+                    "transit.maintain": 0.1,
+                    "transit.consolidate": -0.9,
+                    "service.childcare": 0.9,
+                    "service.care": 0,
+                    "service.maintain": 0.3
+                  }
+                },
+                {
+                  "id": "commuters.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.19,
+                    "transit": 0.44,
+                    "service": 0.37
+                  },
+                  "ratings": {
+                    "development.large": -0.5,
+                    "development.phased": 0.7,
+                    "development.preserve": 0.5,
+                    "transit.expand": -0.3,
+                    "transit.maintain": 0.9,
+                    "transit.consolidate": 0.2,
+                    "service.childcare": -0.2,
+                    "service.care": 0.5,
+                    "service.maintain": 0.8
+                  }
+                }
+              ]
+            },
+            {
+              "id": "local-workers",
+              "label": "地元で働く世帯",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "local-workers.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.34,
+                    "transit": 0.29,
+                    "service": 0.37
+                  },
+                  "ratings": {
+                    "development.large": -0.4,
+                    "development.phased": 0.8,
+                    "development.preserve": 0.6,
+                    "transit.expand": 0.3,
+                    "transit.maintain": 0.6,
+                    "transit.consolidate": -0.3,
+                    "service.childcare": 0.8,
+                    "service.care": 0.1,
+                    "service.maintain": 0.4
+                  }
+                },
+                {
+                  "id": "local-workers.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.19,
+                    "transit": 0.29,
+                    "service": 0.52
+                  },
+                  "ratings": {
+                    "development.large": 0.8,
+                    "development.phased": 0.4,
+                    "development.preserve": -0.5,
+                    "transit.expand": 0.7,
+                    "transit.maintain": 0.2,
+                    "transit.consolidate": -0.5,
+                    "service.childcare": -0.1,
+                    "service.care": 0.8,
+                    "service.maintain": 0.4
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hillside",
+          "label": "丘陵地区",
+          "description": "高齢世帯は医療や移動を、自営業者は地域の維持も気にかけています。",
+          "populationShare": 0.2,
+          "groups": [
+            {
+              "id": "elderly",
+              "label": "高齢世帯",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "elderly.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.14,
+                    "transit": 0.24,
+                    "service": 0.62
+                  },
+                  "ratings": {
+                    "development.large": -0.6,
+                    "development.phased": 0.5,
+                    "development.preserve": 0.8,
+                    "transit.expand": 0.8,
+                    "transit.maintain": 0.3,
+                    "transit.consolidate": -0.9,
+                    "service.childcare": -0.2,
+                    "service.care": 0.9,
+                    "service.maintain": 0.3
+                  }
+                },
+                {
+                  "id": "elderly.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.44,
+                    "transit": 0.24,
+                    "service": 0.32
+                  },
+                  "ratings": {
+                    "development.large": 0.7,
+                    "development.phased": 0.5,
+                    "development.preserve": -0.3,
+                    "transit.expand": -0.2,
+                    "transit.maintain": 0.8,
+                    "transit.consolidate": 0.1,
+                    "service.childcare": 0.3,
+                    "service.care": 0.4,
+                    "service.maintain": 0.8
+                  }
+                }
+              ]
+            },
+            {
+              "id": "self-employed",
+              "label": "自営業者",
+              "share": 0.5,
+              "types": [
+                {
+                  "id": "self-employed.growth",
+                  "share": 0.6,
+                  "weights": {
+                    "development": 0.39,
+                    "transit": 0.24,
+                    "service": 0.37
+                  },
+                  "ratings": {
+                    "development.large": 0.6,
+                    "development.phased": 0.8,
+                    "development.preserve": -0.2,
+                    "transit.expand": -0.2,
+                    "transit.maintain": 0.6,
+                    "transit.consolidate": 0.7,
+                    "service.childcare": -0.3,
+                    "service.care": 0.3,
+                    "service.maintain": 0.8
+                  }
+                },
+                {
+                  "id": "self-employed.access",
+                  "share": 0.4,
+                  "weights": {
+                    "development": 0.19,
+                    "transit": 0.24,
+                    "service": 0.5700000000000001
+                  },
+                  "ratings": {
+                    "development.large": -0.7,
+                    "development.phased": 0.6,
+                    "development.preserve": 0.8,
+                    "transit.expand": 0.9,
+                    "transit.maintain": 0.2,
+                    "transit.consolidate": -0.8,
+                    "service.childcare": 0.7,
+                    "service.care": 0.6,
+                    "service.maintain": 0.1
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "organizations": [
+        {
+          "id": "builders",
+          "label": "川瀬建設連合",
+          "policyId": "development.large"
+        },
+        {
+          "id": "care-network",
+          "label": "地域ケアネットワーク",
+          "policyId": "service.care"
+        }
+      ],
+      "news": [
+        {
+          "id": "services.childcare",
+          "at": 480,
+          "issue": "service",
+          "label": "保育枠不足を訴える声",
+          "description": "保育と学童の受け入れ枠が足りないという声が集まっています。",
+          "weightBoost": 0.15,
+          "duration": 120
+        },
+        {
+          "id": "services.care",
+          "at": 480,
+          "issue": "service",
+          "label": "高齢者の通院支援が焦点に",
+          "description": "地域診療と通院手段の確保が争点として浮上しました。",
+          "weightBoost": 0.15,
+          "duration": 120
+        }
+      ]
+    }
+  ],
+  "policySets": [
+    {
+      "development": "development.large",
+      "transit": "transit.maintain",
+      "service": "service.maintain"
+    },
+    {
+      "development": "development.large",
+      "transit": "transit.consolidate",
+      "service": "service.childcare"
+    },
+    {
+      "development": "development.large",
+      "transit": "transit.consolidate",
+      "service": "service.care"
+    },
+    {
+      "development": "development.large",
+      "transit": "transit.consolidate",
+      "service": "service.maintain"
+    },
+    {
+      "development": "development.phased",
+      "transit": "transit.expand",
+      "service": "service.maintain"
+    },
+    {
+      "development": "development.phased",
+      "transit": "transit.maintain",
+      "service": "service.childcare"
+    },
+    {
+      "development": "development.phased",
+      "transit": "transit.maintain",
+      "service": "service.care"
+    },
+    {
+      "development": "development.phased",
+      "transit": "transit.maintain",
+      "service": "service.maintain"
+    },
+    {
+      "development": "development.phased",
+      "transit": "transit.consolidate",
+      "service": "service.childcare"
+    },
+    {
+      "development": "development.phased",
+      "transit": "transit.consolidate",
+      "service": "service.care"
+    },
+    {
+      "development": "development.phased",
+      "transit": "transit.consolidate",
+      "service": "service.maintain"
+    },
+    {
+      "development": "development.preserve",
+      "transit": "transit.expand",
+      "service": "service.maintain"
+    },
+    {
+      "development": "development.preserve",
+      "transit": "transit.maintain",
+      "service": "service.childcare"
+    },
+    {
+      "development": "development.preserve",
+      "transit": "transit.maintain",
+      "service": "service.care"
+    },
+    {
+      "development": "development.preserve",
+      "transit": "transit.maintain",
+      "service": "service.maintain"
+    },
+    {
+      "development": "development.preserve",
+      "transit": "transit.consolidate",
+      "service": "service.childcare"
+    },
+    {
+      "development": "development.preserve",
+      "transit": "transit.consolidate",
+      "service": "service.care"
+    },
+    {
+      "development": "development.preserve",
+      "transit": "transit.consolidate",
+      "service": "service.maintain"
+    }
+  ],
+  "strategies": {
+    "idle": {
+      "idle": true
+    },
+    "concentrated": {
+      "layout": "concentrate",
+      "issue": "development"
+    },
+    "fixed_spread": {
+      "layout": "spread",
+      "issue": "fixed"
+    },
+    "rotate_development": {
+      "issue": "development"
+    },
+    "rotate_mixed": {
+      "issue": "mixed"
+    },
+    "rotate_best": {},
+    "lean_rotate": {
+      "ad": false
+    },
+    "staff_rotate": {
+      "ad": false,
+      "candidate": false
+    },
+    "candidate_rotate": {
+      "ad": false,
+      "staff": false
+    },
+    "rotate_90": {
+      "period": 90
+    },
+    "rotate_300": {
+      "period": 300
+    },
+    "rotate_unmanaged": {
+      "money": false
+    }
+  },
+  "hashes": {
+    "packages/game-core/src/actions.ts": "06de27ae3ceeecfe228aa6b6f5ff58af936100251e33d25f5e51165bd65f9f50",
+    "packages/game-core/src/create-match.ts": "e2d69129c809908974ab8e57bead33667e3e8111415c61bcbb5228667aee9b1d",
+    "packages/game-core/src/events.ts": "ffe9f13d6e2d8775b31b07b23965607944da772c486cff2aae65960c19013466",
+    "packages/game-core/src/evidence.ts": "fe4d010ccdd34ca754b17885e4a839e1ab9cda6a09eb3abb2f3ac97eacc97fe0",
+    "packages/game-core/src/funding.ts": "07e0d5aa4f47c46b661f93a02a86fe150eb5f5b16c260fa2d44637d047b694e3",
+    "packages/game-core/src/index.ts": "bf0a1edc3a85b092ba56eb29b617bd0adf37163966546f95161681f42029fe85",
+    "packages/game-core/src/step.ts": "273fab1feec2d2268a3cef7b2d926a3827882476528f90aea19819c8fd5f993a",
+    "packages/game-core/src/support.ts": "1cdf9ed2e7d9ea93c2608cfcf7a31fbd3b0a98545a8e8a01022a63de5d5e7c7b",
+    "packages/game-core/src/tally.ts": "81e4f85447d4cf7a86c9a35e5dc5fa814afb2c8aae95b2efdcac169dd6207092",
+    "packages/game-core/src/types.ts": "4e40c7df26ccd530ff77e0c48e50ca6db898fd82f7969dc3b303bcb18c3e235c",
+    "packages/content/src/balance.ts": "ad4d377ed2a2de42ac94533fe85e2a6fbbeb9fa4778870b6dc6fa91315f3f6b3",
+    "packages/content/src/city.ts": "ee3a501033b9bf6b32fadc910278dc5d72b858c6ce20bec632fb910262f70e64",
+    "packages/content/src/index.ts": "2ae1036fdab33f59635deddfd8906f5b7ca46f4e4e00180359ff7dda1d411db3",
+    "packages/content/src/policies.ts": "232c3739bc4ee8de944a32f56b75133a52181ba7ff872e1529f6fd7d703768eb",
+    "packages/content/src/scenarios.ts": "91440670c8224242e9e240f14f8f7e779fad35ef6087a556016e4ecd97854120",
+    "packages/content/src/types.ts": "f976f7329b29f7cd7762ef8e2cf72dd2dc85f3a90bd48142447af8552e62d678"
+  },
+  "scriptHash": "5cae6ee60c65f5c80e44e67100a2f8023d4f4a26a7d1380f776650a6669bde64"
+}
