@@ -1,0 +1,13 @@
+
+> politics-game@0.1.0 test:integration
+> vitest run --config vitest.integration.config.ts
+
+
+ RUN  v5.0.5 /Users/seiju/Desktop/Programs/politics_game
+
+
+ Test Files  4 passed (4)
+      Tests  5 passed (5)
+   Start at  23:31:28
+   Duration  3.93s (tests 93%, import 5%, transform 2%)
+

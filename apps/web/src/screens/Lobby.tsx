@@ -105,6 +105,7 @@ export default function Lobby({
         <div className="masthead-meta">
           <span className="live-dot" />
           オンライン対戦 <span className="edition">第 01 号</span>
+          <a className="mode-back" href="/">モード選択へ</a>
         </div>
       </header>
 
@@ -117,7 +118,7 @@ export default function Lobby({
             <em>選挙戦に勝て。</em>
           </h1>
           <p className="hero-text">
-            再開発か、暮らしの足もとか。公約と選挙活動を組み立て、もう一つの陣営と18分間の選挙戦へ。
+            再開発か、暮らしの足もとか。公約と選挙活動を組み立て、もう一つの陣営との選挙戦へ。
           </p>
           <a className="text-link" href="#how-to-play">
             遊び方を見る <span aria-hidden="true">↓</span>
@@ -362,7 +363,7 @@ export default function Lobby({
           <li>
             <span>1</span>
             <b>公約を選ぶ</b>
-            <small>3つの争点と街の予算を見て、政策を組み立てる。</small>
+            <small>街の課題と予算を見て、政策を組み立てる。</small>
           </li>
           <li>
             <span>2</span>

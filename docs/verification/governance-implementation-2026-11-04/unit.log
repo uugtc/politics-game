@@ -1,0 +1,16 @@
+
+> politics-game@0.1.0 test
+> vitest run
+
+
+ RUN  v5.0.5 /Users/seiju/Desktop/Programs/politics_game
+
+
+ Test Files  45 passed (45)
+      Tests  181 passed (181)
+   Start at  23:52:34
+   Duration  4.42s (tests 77%, import 18%, transform 5%, worker 1%)
+
+    Isolate  45 workers spawned · ~132ms startup each (spawn + environment, per file)
+             at least ~325ms faster with isolate: false — reuses workers across files instead of one per file
+

@@ -5,7 +5,8 @@
   "type": "module",
   "exports": {
     ".": "./src/index.ts",
-    "./types": "./src/types.ts"
+    "./types": "./src/types.ts",
+    "./governance": "./src/governance/index.ts"
   },
   "dependencies": {
     "@politics/content": "^0.1.0"

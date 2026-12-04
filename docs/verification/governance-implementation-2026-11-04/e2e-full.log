@@ -1,0 +1,44 @@
+
+> politics-game@0.1.0 test:e2e
+> playwright test
+
+[WebServer] (node:81835) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:81855) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:81881) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 27 tests using 1 worker
+
+(node:81963) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [chromium] › tests/e2e/accessibility.spec.ts:3:1 › keyboard can select districts and labeled controls fit the desktop viewport (1.3s)
+  ✓   2 [chromium] › tests/e2e/action-orders.spec.ts:12:1 › a new order stays separate from current work and inspecting the map does not retarget it (1.2s)
+  ✓   3 [chromium] › tests/e2e/action-orders.spec.ts:69:1 › each crew keeps its own draft and sends the selected crew's destination (1.1s)
+  ✓   4 [chromium] › tests/e2e/action-orders.spec.ts:110:1 › a queued activity is visibly a single execution even when the start draft repeats (1.0s)
+  ✓   5 [chromium] › tests/e2e/action-orders.spec.ts:144:1 › an unchanged place and action cannot interrupt the work already in progress (1.4s)
+  ✓   6 [chromium] › tests/e2e/action-orders.spec.ts:202:1 › during travel the UI offers arrival switching rather than reserving after a speech (1.1s)
+  ✓   7 [chromium] › tests/e2e/action-orders.spec.ts:236:1 › focused ads publish their intensity and fundraising previews the next payout (1.0s)
+  ✓   8 [chromium] › tests/e2e/campaign-board.spec.ts:12:1 › the command board fits the viewport and detail dialogs return keyboard focus (1.9s)
+  ✓   9 [chromium] › tests/e2e/campaign-board.spec.ts:97:1 › every public speech and advertisement stays visible with an accessible support breakdown (1.4s)
+  ✓  10 [chromium] › tests/e2e/campaign-board.spec.ts:135:1 › a completed policy survey is discoverable on its district and stays a private snapshot (1.1s)
+  ✓  11 [chromium] › tests/e2e/campaign-board.spec.ts:179:1 › crew moves on the map and investigation results have a separate persistent alert (1.3s)
+  ✓  12 [chromium] › tests/e2e/campaign-board.spec.ts:219:1 › city headlines stay separate from unread important news and survive reconnect without duplicate alerts (1.3s)
+  ✓  13 [chromium] › tests/e2e/campaign-board.spec.ts:246:1 › simultaneous district surveys clear independently when read inside the report (947ms)
+  ✓  14 [chromium] › tests/e2e/campaign-board.spec.ts:267:1 › temporary opinion news shows impact and fading without leaking future headlines (1.2s)
+  ✓  15 [chromium] › tests/e2e/content-expansion.spec.ts:5:1 › resident context and the demand shuttle are usable in preparation and private research (1.1s)
+  ✓  16 [chromium] › tests/e2e/governance.spec.ts:9:1 › 都市政治運営の入口とソロで2期を進める (1.3s)
+  ✓  17 [chromium] › tests/e2e/governance.spec.ts:49:1 › 都市政治運営は狭い画面でも操作できる (430ms)
+  ✓  18 [chromium] › tests/e2e/governance.spec.ts:63:1 › 4人で同期し、私的な交渉の公開範囲と復帰を保つ (2.3s)
+  ✓  19 [chromium] › tests/e2e/governance.spec.ts:127:1 › 待合室を閉じたら全員に通知され、ソロも終了して新しく始められる (951ms)
+  ✓  20 [chromium] › tests/e2e/invite-match.spec.ts:11:1 › two independent browsers select policies, act, and reach a fixed election result (1.7s)
+  ✓  21 [chromium] › tests/e2e/public-rooms.spec.ts:3:1 › public rooms show their scenario, hide private invitations, and allow only one racing join (856ms)
+  ✓  22 [chromium] › tests/e2e/public-rooms.spec.ts:62:1 › a waiting-room owner can close it and start another room (455ms)
+  ✓  23 [chromium] › tests/e2e/public-rooms.spec.ts:82:1 › a private waiting-room owner recovers the invite link after reload (631ms)
+  ✓  24 [chromium] › tests/e2e/queue.spec.ts:11:1 › cancel reservation preserves current work and its progress (998ms)
+  ✓  25 [chromium] › tests/e2e/reconnect.spec.ts:10:1 › reconnect resynchronizes and a second tab invalidates the previous connection (1.2s)
+  ✓  26 [chromium] › tests/e2e/reconnect.spec.ts:40:1 › 90 seconds disconnected loses; both disconnected invalidate; voting at the same deadline wins precedence (2.6s)
+  ✓  27 [chromium] › tests/e2e/secrets.spec.ts:12:1 › every received snapshot withholds opponent secrets and reveals the review only after vote (1.3s)
+
+  27 passed (35.5s)

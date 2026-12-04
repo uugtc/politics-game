@@ -1,0 +1,45 @@
+{
+  "recordedAt": "2026-11-04T14:55:41.573443+00:00",
+  "branch": "codex/multi-election-governance",
+  "baseRevision": "fd2afa9186231fb5e96015772ed0d1b1988541ae",
+  "mode": "governance-0.1.0",
+  "sourceHashes": {
+    "packages/content/src/governance.ts": "91dd0fcae03ef77f7bcd74473d28fad15f12e201f53847df3f1201f026b8db13",
+    "packages/protocol/src/governance.ts": "d9e22bfb7ffdc93206521b3fc1d7e347c71bdcc30d4e1dbe93fa09be60467882",
+    "packages/game-core/src/governance/helpers.ts": "9f6aeb610177e92f46f451d7fd8232af60931050a75ba1b79834797e49530ca0",
+    "packages/game-core/src/governance/commands.ts": "19ae7c1ee1aca8ca729b32a840c6611e05140d07bd3d35443bc384c66b7f35a9",
+    "packages/game-core/src/governance/legislature.ts": "0ed0a767adbbbbb4959a256a2ba3d14313b3adb6b627fe29b9dd39fdc27cec66",
+    "packages/game-core/src/governance/view.ts": "9349013495e4d322b1feab54f2d3bea22625011809af50effb00d4012e27fa2c",
+    "packages/game-core/src/governance/campaign.ts": "50165f44de2cadb6c9f84d33706f5fc957465ce946241cd829a5e964071d1175",
+    "packages/game-core/src/governance/types.ts": "aed14ce1dab7cc87a9f2675f0446b23c3fed31c3587db3fdba6df278068ad94e",
+    "packages/game-core/src/governance/index.ts": "3e5c6d925669f184fb9e98ffb60058c86bdd7bf2cc11af6499cdc6c8f1b60487",
+    "packages/game-core/src/governance/npc.ts": "54736102316db4c869bde2af3619ea8c26253e2e7da97f6e9c138b97fd30157a",
+    "packages/game-core/src/governance/finance.ts": "bfd5deebb02c7d8a7767d129d836e4b95c1cffd8b760e163f9f02272248be4a1",
+    "packages/game-core/src/governance/simulation.ts": "eb4f7794973c65a3824f69020e8de68929a83039a807ca70a5a9bd38b8d167ff",
+    "apps/server/src/governance/routes.ts": "b2bfd8ecc706a0ebb12cdcb477a2e8020e39c172761b9c6594dc5b72b73d4293",
+    "apps/server/src/governance/storage.ts": "d56bb71eb3f2b7a554caefa2e395de076913f7ed17e21db8d0683ae19b70f571",
+    "apps/server/src/governance/runtime.ts": "dd0f273e615327a889ff25fc50ffc202fadba65091bc2a7fb0aca0842e322550",
+    "apps/web/src/governance/governance.css": "e56256da05faa78f7fa7eca9ef4e49511499524e729f5287b9bcb4db95cec8ba",
+    "apps/web/src/governance/GovernanceApp.tsx": "5874ba3a116be397a5900de425b3064f2ee8122c46d881322b4b253b3b910d5e",
+    "apps/web/src/governance/network.ts": "d9f7645970a77d2e6617fd7dacb626f7db2f9836674c8910931e8b1a72f8b3d5"
+  },
+  "evidenceHashes": {
+    "e2e-full.log": "e8edf56c590c68d9f106006d362d2f78a36d39fe5c6a6072160b89460ff20326",
+    "desktop.png": "8515158906d8e32d50618336729fb7e7d56e5c26a4c4cfd363e39c522a79ec0f",
+    "postgres-integration.log": "c00cf1872289e0394a449db95847a9915cf72798387b1de5a2c1fb8f5f50e915",
+    "typecheck.log": "8fb07a10caa231c73aca0582426e959ab35946c4bdbd4508b1d55083ad132870",
+    "unit.log": "bac4454f418c161c172f8e54544d33a9e52117d683b4f9a31f26fab265a182dc",
+    "mobile.png": "079709c4bac567b747403c863c826022c05e7991f122902cb63aae3f78986d87",
+    "e2e-governance.log": "e237e0fb38eeccb7f08c497b799b716b181bc083a6c7ecb60a53016609f07293",
+    "build.log": "5f5ace7ebaf2f6e9719400a860d7430c76c934ff5ae084b5d47b12afdb18e198"
+  },
+  "scope": {
+    "unit": "Shared checkout:45 files,181 tests passed",
+    "typecheck": "Shared checkout:npm run typecheck passed",
+    "build": "Shared checkout:npm run build passed",
+    "fullE2E": "27 passed before concurrent mayor expansion",
+    "finalGovernanceE2E": "4 passed in isolated copy with dedicated loopback ports43271/45271; baseline plus governance changes",
+    "postgres": "5 passed against temporary PostgreSQL14.19; cluster stopped after verification"
+  },
+  "balanceManifest": "../governance-results-2026-11-04-final/manifest.json"
+}

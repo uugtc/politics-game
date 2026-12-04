@@ -66,6 +66,7 @@ export interface InternalEvent extends TimelineEntry {
   details?: EventDetails & Record<string, unknown>;
 }
 export interface MatchState {
+  mayor?: import("./mayor/types.js").MayorState;
   config: GameConfig;
   seed: number;
   phase: "preparation" | "campaign" | "finished";

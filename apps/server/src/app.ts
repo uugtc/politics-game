@@ -4,8 +4,10 @@ import cookie from "@fastify/cookie";
 import fastify, { type FastifyReply, type FastifyRequest } from "fastify";
 import fastifyStatic from "@fastify/static";
 import { Server as SocketServer } from "socket.io";
-import { scenarios, type GameConfig } from "@politics/content";
+import { mayorScenarios, type GameConfig } from "@politics/content";
 import { z } from "zod";
+import { GovernanceRuntime } from "./governance/runtime.js";
+import { registerGovernanceRoutes } from "./governance/routes.js";
 import { FixedClock } from "./clock.js";
 import { Sessions, readCookie, SESSION_COOKIE } from "./auth/sessions.js";
 import { registerRoomRoutes } from "./rooms/routes.js";
@@ -25,6 +27,7 @@ export interface CreatedApp {
   app: ReturnType<typeof fastify>;
   io: SocketServer;
   runtime: Runtime;
+  governance: GovernanceRuntime;
   clock: FixedClock;
   close(): Promise<void>;
 }
@@ -82,7 +85,7 @@ export async function createApp(
   options: CreateAppOptions = {},
 ): Promise<CreatedApp> {
   const repository = options.repository ?? new MemoryRepository();
-  const configs = options.configs ?? scenarios;
+  const configs = options.configs ?? mayorScenarios;
   const isProduction = process.env.NODE_ENV === "production";
   const secureCookies = isProduction || options.secureCookies === true;
   if (
@@ -116,6 +119,8 @@ export async function createApp(
   const runtime = new Runtime(repository, configs);
   const sessions = new Sessions(repository, secureCookies);
   await runtime.initialize();
+  const governance = new GovernanceRuntime(repository, () => runtime.accepting, () => runtime.databaseHealthy);
+  await governance.initialize();
 
   const rateWindows = new Map<string, { startedAt: number; count: number }>();
   const limit = (
@@ -168,8 +173,8 @@ export async function createApp(
   });
 
   app.get("/health", async () => ({
-    db: runtime.databaseHealthy ? "healthy" : "unavailable",
-    accepting: runtime.accepting,
+    db: runtime.databaseHealthy && governance.databaseHealthy ? "healthy" : "unavailable",
+    accepting: runtime.accepting && governance.accepting,
     active: runtime.activeCount,
     connections: [...runtime.rooms.values()].reduce(
       (n, room) => n + room.connected.size,
@@ -205,6 +210,7 @@ export async function createApp(
   });
 
   registerRoomRoutes(app, { runtime, sessions, configs, allowWrite, limit });
+  registerGovernanceRoutes(app, { runtime: governance, sessions, allowWrite, limit });
 
   app.post("/api/admin/maintenance", async (request, reply) => {
     if (!options.adminToken)
@@ -260,6 +266,54 @@ export async function createApp(
       done(null, socketOriginMatches(request.headers, options.origin));
     },
   });
+  const governanceNamespace = io.of("/governance");
+  const governanceSockets = new Map<string, import("socket.io").Socket>();
+  governanceNamespace.use(async (socket, next) => {
+    const matchId = matchIdSchema.safeParse(socket.handshake.auth?.matchId);
+    const token = readCookie(socket.handshake.headers.cookie, SESSION_COOKIE);
+    if (!matchId.success || !token) return next(new Error("認証が必要です。"));
+    try {
+      const session = await sessions.resolve(token);
+      if (!session) return next(new Error("認証が必要です。"));
+      const connection = await governance.connect(matchId.data, session.id);
+      socket.data.governance = { matchId: matchId.data, partyId: connection.partyId, epoch: connection.epoch };
+      next();
+    } catch { next(new Error("接続できません。")); }
+  });
+  governanceNamespace.on("connection", socket => {
+    const { matchId, partyId, epoch } = socket.data.governance as { matchId: string; partyId: string; epoch: number };
+    let packetWindow = Date.now(), packetCount = 0;
+    socket.use((_packet, next) => {
+      const now = Date.now();
+      if (now - packetWindow >= 1000) { packetWindow = now; packetCount = 0; }
+      if (++packetCount > 60) { socket.disconnect(true); return; }
+      next();
+    });
+    const key = `${matchId}:${partyId}`, previous = governanceSockets.get(key);
+    governanceSockets.set(key, socket);
+    if (previous && previous.id !== socket.id) previous.disconnect(true);
+    socket.emit("view", governance.view(matchId, partyId));
+    governance.onUpdate(governance.rooms.get(matchId)!);
+    socket.on("command", (input: unknown, ack?: (receipt: unknown) => void) => {
+      void governance.command(matchId, partyId, epoch, input).then(receipt => { if (typeof ack === "function") ack(receipt); }).catch(() => socket.disconnect(true));
+    });
+    socket.on("receipts", (payload: unknown, ack?: (receipts: unknown) => void) => {
+      const ids = payload && typeof payload === "object" ? (payload as { commandIds?: unknown }).commandIds : undefined;
+      if (typeof ack === "function") ack(governance.receipts(matchId, partyId, epoch, ids));
+    });
+    socket.on("disconnect", () => {
+      if (governanceSockets.get(key) === socket) governanceSockets.delete(key);
+      void governance.disconnect(matchId, partyId, epoch).catch(() => {});
+    });
+  });
+  governance.onUpdate = room => {
+    for (const seat of room.seats) {
+      const socket = governanceSockets.get(`${room.id}:${seat.partyId}`);
+      if (socket?.connected) socket.emit("view", governance.view(room.id, seat.partyId));
+    }
+  };
+  governance.onReceipt = (room, partyId, receipt) => governanceSockets.get(`${room.id}:${partyId}`)?.emit("receipt", receipt);
+
   const seatSockets = new Map<string, import("socket.io").Socket>();
   const seatKey = (matchId: string, candidateId: string) =>
     `${matchId}:${candidateId}`;
@@ -360,7 +414,7 @@ export async function createApp(
   };
 
   const clock = new FixedClock(
-    () => runtime.tick(),
+    () => { runtime.tick(); governance.tick(); },
     () => runtime.stall(),
   );
   let flushTimer: ReturnType<typeof setInterval> | undefined;
@@ -369,9 +423,11 @@ export async function createApp(
     clock.start();
     flushTimer = setInterval(() => {
       void runtime.flush();
+      void governance.flush();
     }, 2_000);
     cleanupTimer = setInterval(() => {
       sessions.cleanup(Date.now());
+      void governance.cleanup(Date.now()).catch(() => {});
       void runtime.cleanup(Date.now()).catch(() => {
         runtime.databaseHealthy = false;
       });
@@ -389,6 +445,7 @@ export async function createApp(
     if (cleanupTimer) clearInterval(cleanupTimer);
     try {
       await runtime.flush();
+      await governance.flush();
     } catch {
       /* shutdown reports aggregate health through /health before exit */
     }
@@ -402,5 +459,5 @@ export async function createApp(
     io.engine.close();
   });
 
-  return { app, io, runtime, clock, close: () => app.close() };
+  return { app, io, runtime, governance, clock, close: () => app.close() };
 }

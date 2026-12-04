@@ -1,0 +1,33 @@
+
+> politics-game@0.1.0 build
+> npm run build --workspaces --if-present
+
+
+> @politics/content@0.1.0 build
+> tsc --noEmit -p tsconfig.json
+
+
+> @politics/game-core@0.1.0 build
+> tsc --noEmit -p tsconfig.json
+
+
+> @politics/protocol@0.1.0 build
+> tsc --noEmit -p tsconfig.json
+
+
+> @politics/server@0.1.0 build
+> tsc --noEmit -p tsconfig.json
+
+
+> @politics/web@0.1.0 build
+> vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 96 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.64 kB │ gzip:   0.44 kB
+dist/assets/index-DaoQeaDX.css   94.70 kB │ gzip:  20.36 kB
+dist/assets/index-7-MRQdvA.js   457.45 kB │ gzip: 141.02 kB
+✓ built in 542ms

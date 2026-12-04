@@ -1,0 +1,60 @@
+[
+  {
+    "label": "employment-baseline",
+    "scenario": "employment",
+    "options": {},
+    "result": {
+      "reason": "vote",
+      "winners": [
+        "a",
+        "b"
+      ],
+      "votes": {
+        "a": 4040,
+        "b": 4040
+      },
+      "districts": {
+        "station-oldtown": {
+          "a": 1017,
+          "b": 1017
+        },
+        "factory-riverside": {
+          "a": 1017,
+          "b": 1017
+        },
+        "suburban": {
+          "a": 1227,
+          "b": 1227
+        },
+        "hillside": {
+          "a": 777,
+          "b": 777
+        }
+      },
+      "abstention": 1919,
+      "message": "投票を締め切り、得票を確定しました。"
+    },
+    "resources": [
+      {
+        "id": "a",
+        "funds": 48.460614872585964,
+        "debt": 0,
+        "credibility": 60,
+        "donations": 19.560614872587415,
+        "funding": 0,
+        "spent": 71.10000000000117
+      },
+      {
+        "id": "b",
+        "funds": 48.460614872585964,
+        "debt": 0,
+        "credibility": 60,
+        "donations": 19.560614872587415,
+        "funding": 0,
+        "spent": 71.10000000000117
+      }
+    ],
+    "cases": [],
+    "elapsedMs": 1964.604375
+  }
+]

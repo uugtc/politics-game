@@ -1,4 +1,5 @@
 import pg from "pg";
+import type { GovernanceSnapshot } from "./governance/storage.js";
 import { readFile } from "node:fs/promises";
 import type {
   Repository,
@@ -27,10 +28,22 @@ export class PostgresRepository implements Repository {
         "utf8",
       ),
     );
+    await this.pool.query(await readFile(new URL("../migrations/002_governance.sql", import.meta.url), "utf8"));
     await this.pool.query(
       "UPDATE matches SET status='invalid' WHERE run_id<>$1 AND status NOT IN ('finished','invalid')",
       [runId],
     );
+  }
+  async loadGovernance(): Promise<GovernanceSnapshot[]> {
+    const { rows } = await this.pool.query("SELECT snapshot FROM governance_snapshots ORDER BY created_at");
+    return rows.map(row => row.snapshot as GovernanceSnapshot);
+  }
+  async saveGovernance(record: GovernanceSnapshot) {
+    const result = await this.pool.query(
+      "INSERT INTO governance_snapshots(id,created_at,updated_at,revision,snapshot) VALUES($1,$2,$3,$4,$5) ON CONFLICT(id) DO UPDATE SET updated_at=EXCLUDED.updated_at,revision=EXCLUDED.revision,snapshot=EXCLUDED.snapshot WHERE governance_snapshots.revision<EXCLUDED.revision RETURNING id",
+      [record.id, record.createdAt, record.updatedAt, record.revision, record],
+    );
+    if (!result.rowCount) throw Error("STALE_SNAPSHOT");
   }
   async ping() {
     await this.pool.query("SELECT 1");
@@ -179,6 +192,7 @@ export class PostgresRepository implements Repository {
     };
   }
   async cleanup(now: number) {
+    await this.pool.query("DELETE FROM governance_snapshots WHERE updated_at<$1 AND snapshot->'state'->>'phase'='finished'", [now - 30 * 86400_000]);
     await this.pool.query("DELETE FROM sessions WHERE expires_at<=$1", [now]);
     await this.pool.query("DELETE FROM matches WHERE updated_at<$1", [
       now - 30 * 86400_000,

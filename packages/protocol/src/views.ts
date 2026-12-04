@@ -152,6 +152,7 @@ export interface ElectionResult {
   message: string;
 }
 export interface PlayerView {
+  mayor?: import("./mayor.js").MayorPlayerView;
   protocolVersion: 1;
   matchId: string;
   candidateId: string;

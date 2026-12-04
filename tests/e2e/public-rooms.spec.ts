@@ -9,7 +9,7 @@ test("public rooms show their scenario, hide private invitations, and allow only
   try {
     const first = await a.newPage(),
       second = await b.newPage();
-    await first.goto("/");
+    await first.goto("/?mode=mayor");
     for (const [width, height] of [
       [1920, 1080],
       [680, 940],
@@ -28,7 +28,7 @@ test("public rooms show their scenario, hide private invitations, and allow only
     await expect(
       first.getByRole("heading", { name: /もう一つの陣営を/ }),
     ).toBeVisible();
-    await second.goto("/");
+    await second.goto("/?mode=mayor");
     await second.getByRole("button", { name: "公開ルーム一覧を更新" }).click();
     await expect(second.locator(".room-list")).toContainText("交通と通勤");
     const lobby = await b.request.get("/api/lobby");
@@ -65,7 +65,7 @@ test("a waiting-room owner can close it and start another room", async ({
   const a = await guest(browser);
   try {
     const p = await a.newPage();
-    await p.goto("/");
+    await p.goto("/?mode=mayor");
     await p.getByRole("button", { name: "公開ルームを作成" }).click();
     await p.getByRole("button", { name: "待合室を閉じてロビーへ戻る" }).click();
     await expect(
@@ -86,7 +86,7 @@ test("a private waiting-room owner recovers the invite link after reload", async
     b = await guest(browser);
   try {
     const first = await a.newPage();
-    await first.goto("/");
+    await first.goto("/?mode=mayor");
     await first.getByRole("radio", { name: "招待対戦" }).check();
     await first.getByRole("button", { name: "招待ルームを作成" }).click();
     const link = await first

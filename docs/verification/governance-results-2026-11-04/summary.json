@@ -1,0 +1,32 @@
+{
+  "fullGames": 96,
+  "policyComparisons": 96,
+  "campaignComparisons": 6,
+  "edgeCases": 7,
+  "ideologies": {
+    "living": {
+      "games": 24,
+      "meanScore": -5.054583333333333,
+      "wins": 10,
+      "meanSeats": 10.583333333333334
+    },
+    "industry": {
+      "games": 24,
+      "meanScore": 3.965,
+      "wins": 9,
+      "meanSeats": 12.083333333333334
+    },
+    "regional": {
+      "games": 24,
+      "meanScore": -9.343333333333334,
+      "wins": 3,
+      "meanSeats": 8.416666666666666
+    },
+    "resilience": {
+      "games": 24,
+      "meanScore": -36.293749999999996,
+      "wins": 2,
+      "meanSeats": 8.916666666666666
+    }
+  }
+}

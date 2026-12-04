@@ -1,5 +1,6 @@
 import type { GameConfig } from "@politics/content";
 import type { MatchState, Candidate, Slot, SlotId } from "./types.js";
+import { initializeMayor } from "./mayor/state.js";
 import {
   targetSupport,
   aggregateDistricts,
@@ -92,5 +93,6 @@ export function createMatch(
       }
   for (const v of state.voters) Object.assign(v, targetSupport(state, v));
   state.outlook = snapshotOutlook(state);
+  if (config.mayor) initializeMayor(state);
   return state;
 }

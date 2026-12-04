@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { mayorCommandSchemas } from "./mayor.js";
 const id = z
   .string()
   .min(1)
@@ -28,6 +29,7 @@ export const actionSchema = z
   })
   .strict();
 export const commandSchema = z.discriminatedUnion("type", [
+  ...mayorCommandSchemas,
   z
     .object({
       type: z.literal("selectPolicies"),

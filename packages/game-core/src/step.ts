@@ -26,6 +26,7 @@ import { acceptFunding, processFunding } from "./funding.js";
 import { publishEvidence } from "./evidence.js";
 import { tally } from "./tally.js";
 import { record } from "./events.js";
+import { stepMayor } from "./mayor/engine.js";
 export function invalidateMatch(
   state: MatchState,
   message: string,
@@ -65,7 +66,7 @@ function defeat(
   s.phase = "finished";
   record(s, reason, s.result.message, c.id);
 }
-function disconnected(s: MatchState, now: number) {
+export function disconnected(s: MatchState, now: number) {
   const expired = s.candidates.find(
     (c) =>
       c.disconnectedAt !== null &&
@@ -85,7 +86,7 @@ function disconnected(s: MatchState, now: number) {
     record(s, "invalid", s.result.message);
   } else defeat(s, expired, "disconnect");
 }
-function apply(
+export function applyLegacyInput(
   s: MatchState,
   input: AppliedInput,
   snapshot: ReceiptSnapshot,
@@ -160,8 +161,10 @@ function apply(
     case "publish":
       return publishEvidence(s, c, command.evidenceId);
   }
+  return "unsupported_command";
 }
 export function step(state: MatchState, inputs: AppliedInput[]): StepResult {
+  if (state.mayor) return stepMayor(state, inputs);
   const s = cloneState(state),
     eventStart = s.events.length,
     results: Receipt[] = [];
@@ -250,7 +253,7 @@ export function step(state: MatchState, inputs: AppliedInput[]): StepResult {
         ? "match_finished"
         : input.applyAt !== now
           ? "wrong_boundary"
-          : apply(s, input, snapshot);
+      : applyLegacyInput(s, input, snapshot);
     results.push({
       commandId: input.commandId,
       status: error ? "rejected" : "applied",

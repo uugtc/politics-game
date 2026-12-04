@@ -1,3 +1,4 @@
+import type { GovernanceSnapshot } from "./governance/storage.js";
 import type { GameConfig } from "@politics/content";
 import type { AppliedInput } from "@politics/game-core";
 import type { PlayerView } from "@politics/protocol";
@@ -35,9 +36,12 @@ export interface Repository {
   history(matchId: string, sessionId: string): Promise<MatchRecord | null>;
   cleanup(now: number): Promise<void>;
   close(): Promise<void>;
+  loadGovernance?(): Promise<GovernanceSnapshot[]>;
+  saveGovernance?(record: GovernanceSnapshot): Promise<void>;
 }
 export class MemoryRepository implements Repository {
   readonly persistence = "volatile" as const;
+  governance = new Map<string, GovernanceSnapshot>();
   sessions = new Map<string, SessionRecord>();
   matches = new Map<string, MatchRecord>();
   async initialize(runId: string) {
@@ -46,6 +50,12 @@ export class MemoryRepository implements Repository {
         m.status = "invalid";
         m.views = null;
       }
+  }
+  async loadGovernance() { return structuredClone([...this.governance.values()]); }
+  async saveGovernance(record: GovernanceSnapshot) {
+    const previous = this.governance.get(record.id);
+    if (previous && previous.revision >= record.revision) throw Error("STALE_SNAPSHOT");
+    this.governance.set(record.id, structuredClone(record));
   }
   async ping() {}
   async close() {}
@@ -88,5 +98,7 @@ export class MemoryRepository implements Repository {
       if (s.expiresAt <= now) this.sessions.delete(k);
     for (const [k, m] of this.matches)
       if (m.updatedAt < now - 30 * 86400_000) this.matches.delete(k);
+    for (const [k, room] of this.governance)
+      if (room.state.phase === "finished" && room.updatedAt < now - 30 * 86400_000) this.governance.delete(k);
   }
 }
