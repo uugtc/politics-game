@@ -22,7 +22,7 @@ test("reconnect resynchronizes and a second tab invalidates the previous connect
       .poll(async () => (await latestView(p.first))?.connectionEpoch)
       .toBeGreaterThan(before.connectionEpoch);
     const newTab = await p.a.newPage();
-    await newTab.goto("/");
+    await newTab.goto("/?mode=mayor");
     await expect(
       newTab.getByRole("heading", { name: "陣営の行動" }),
     ).toBeVisible();

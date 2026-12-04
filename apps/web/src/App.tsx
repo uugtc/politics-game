@@ -6,8 +6,15 @@ import Preparation from "./screens/Preparation";
 import Campaign from "./screens/Campaign";
 import Results from "./screens/Results";
 import Waiting from "./screens/Waiting";
+import ModeSelection, { resolveGameMode } from "./screens/ModeSelection";
 
 export default function App() {
+  const mode = resolveGameMode(location.search, false);
+  if (mode === "mayor") return <MayorApp />;
+  return <ModeSelection />;
+}
+
+function MayorApp() {
   const [boot, setBoot] = useState<"loading" | "ready" | "error">("loading");
   const [error, setError] = useState("");
   const [lobby, setLobby] = useState<LobbyData | null>(null);
@@ -76,7 +83,7 @@ export default function App() {
     connection?.close();
     setConnection(null);
     setShareUrl("");
-    const clean = `${location.pathname}${location.hash}`;
+    const clean = `${location.pathname}?mode=mayor${location.hash}`;
     history.replaceState(null, "", clean);
     void refreshLobby().catch((err) => setError(readError(err)));
   }

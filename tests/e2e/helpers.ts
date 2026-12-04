@@ -67,7 +67,7 @@ export async function createPair(browser: Browser, privateRoom = true) {
     b = await guest(browser);
   const first = await a.newPage(),
     second = await b.newPage();
-  await first.goto("/");
+  await first.goto("/?mode=mayor");
   await first
     .getByRole("radio", { name: privateRoom ? "招待対戦" : "公開ルーム" })
     .check();
@@ -87,7 +87,7 @@ export async function createPair(browser: Browser, privateRoom = true) {
     matchId = new URL(invite).searchParams.get("match")!;
     await second.goto(invite);
   } else {
-    await second.goto("/");
+    await second.goto("/?mode=mayor");
     await second.getByRole("button", { name: "公開ルーム一覧を更新" }).click();
     const rooms = await status(a.request);
     matchId = rooms.rooms.at(-1)!.id;

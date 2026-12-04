@@ -105,6 +105,7 @@ export default function Lobby({
         <div className="masthead-meta">
           <span className="live-dot" />
           オンライン対戦 <span className="edition">第 01 号</span>
+          <a className="mode-back" href="/">モード選択へ</a>
         </div>
       </header>
 
