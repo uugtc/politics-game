@@ -3,6 +3,8 @@ import { createApp } from "./app.js";
 import { MemoryRepository } from "./repository.js";
 import { PostgresRepository } from "./postgres.js";
 
+const onVercel = Boolean(process.env.VERCEL);
+
 export async function startServer() {
   const production = process.env.NODE_ENV === "production";
   const databaseUrl = process.env.DATABASE_URL;
@@ -17,7 +19,7 @@ export async function startServer() {
     ...(process.env.ADMIN_TOKEN ? { adminToken: process.env.ADMIN_TOKEN } : {}),
   });
   const port = Number(process.env.PORT ?? 3001);
-  const host = process.env.HOST ?? "127.0.0.1";
+  const host = process.env.HOST ?? (onVercel ? "0.0.0.0" : "127.0.0.1");
   if (!Number.isInteger(port) || port < 1 || port > 65535)
     throw new Error("PORT must be between 1 and 65535.");
   await server.app.listen({ port, host });
@@ -52,10 +54,11 @@ export async function startServer() {
   return server;
 }
 
-if (
-  process.argv[1] &&
-  import.meta.url === pathToFileURL(process.argv[1]).href
-) {
+const entry = process.argv[1];
+const executedDirectly =
+  entry !== undefined && import.meta.url === pathToFileURL(entry).href;
+
+if (executedDirectly || onVercel) {
   void startServer().catch(() => {
     process.stderr.write(
       "Server failed to start. Check configuration and database availability.\n",
