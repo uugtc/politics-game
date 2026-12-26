@@ -1,5 +1,5 @@
 import { it, expect } from "vitest";
-import { createApp } from "../src/app.js";
+import { createApp } from "../src/create-app.js";
 it("allows twenty guests on one shared network while bounding abusive session issuance", async () => {
   const s = await createApp({ autoStart: false });
   try {

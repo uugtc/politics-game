@@ -3,7 +3,7 @@
  * Uses an isolated server and optional test database; never changes production time or exposes controls.
  */
 import { PostgresRepository } from "../../apps/server/src/postgres.js";
-import { createApp } from "../../apps/server/src/app.js";
+import { createApp } from "../../apps/server/src/create-app.js";
 import { MemoryRepository } from "../../apps/server/src/repository.js";
 import { createHash, randomBytes, randomUUID } from "node:crypto";
 import { io, type Socket } from "socket.io-client";
