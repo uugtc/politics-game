@@ -4,7 +4,7 @@ import cookie from "@fastify/cookie";
 import fastify, { type FastifyReply, type FastifyRequest } from "fastify";
 import fastifyStatic from "@fastify/static";
 import { Server as SocketServer } from "socket.io";
-import { scenarios, type GameConfig } from "@politics/content";
+import { mayorScenarios, type GameConfig } from "@politics/content";
 import { z } from "zod";
 import { FixedClock } from "./clock.js";
 import { Sessions, readCookie, SESSION_COOKIE } from "./auth/sessions.js";
@@ -82,7 +82,7 @@ export async function createApp(
   options: CreateAppOptions = {},
 ): Promise<CreatedApp> {
   const repository = options.repository ?? new MemoryRepository();
-  const configs = options.configs ?? scenarios;
+  const configs = options.configs ?? mayorScenarios;
   const isProduction = process.env.NODE_ENV === "production";
   const secureCookies = isProduction || options.secureCookies === true;
   if (

@@ -1,12 +1,14 @@
 // Test process only. This file is never imported by the application or Docker image.
 import { createApp } from "../../apps/server/src/app.js";
 import { MemoryRepository } from "../../apps/server/src/repository.js";
+import { scenarios, mayorScenarios } from "../../packages/content/src/index.js";
 import { createHash, randomBytes, randomUUID } from "node:crypto";
 async function main() {
   if (process.env.NODE_ENV === "production")
     throw Error("Test harness cannot run in production");
   const repo = new MemoryRepository(),
     server = await createApp({
+      configs: process.env.MAYOR_E2E === "1" ? mayorScenarios : scenarios,
       repository: repo,
       autoStart: false,
       origin: "http://127.0.0.1:5211",

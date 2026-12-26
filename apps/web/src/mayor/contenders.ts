@@ -1,0 +1,16 @@
+import type { MayorPlayerView } from "@politics/protocol";
+
+// Seats follow the match roster, never the current ranking or the viewer's identity.
+const colors = ["#17478f", "#aa3634", "#087361", "#74479b", "#91530a", "#396078"];
+export function contenders(view: MayorPlayerView) {
+  return view.candidates.map((candidate, index) => {
+    const self = view.self.id === candidate.id;
+    const seat = index + 1;
+    return {
+      ...candidate, seat, self,
+      color: colors[index % colors.length]!,
+      label: self ? "自分" : view.candidates.length === 2 ? "相手" : "候補" + seat,
+    };
+  });
+}
+export type Contender = ReturnType<typeof contenders>[number];

@@ -7,6 +7,7 @@ import Campaign from "./screens/Campaign";
 import Results from "./screens/Results";
 import Waiting from "./screens/Waiting";
 import ModeSelection, { resolveGameMode } from "./screens/ModeSelection";
+import MayorGame from "./mayor/MayorGame";
 
 export default function App() {
   const mode = resolveGameMode(location.search, false);
@@ -171,17 +172,18 @@ function MatchApp({
         {view?.phase === "waiting" && (
           <Waiting view={view} shareUrl={shareUrl} leaveMatch={leaveMatch} />
         )}
-        {view?.phase === "preparation" && (
+        {view?.mayor && view.phase !== "waiting" && <MayorGame view={view} locked={!state.connected} connection={connection} leaveMatch={leaveMatch} />}
+        {!view?.mayor && view?.phase === "preparation" && (
           <Preparation view={view} connection={connection} />
         )}
-        {view?.phase === "campaign" && (
+        {!view?.mayor && view?.phase === "campaign" && (
           <Campaign
             view={view}
             connection={connection}
             pending={state.pending}
           />
         )}
-        {view?.phase === "finished" && (
+        {!view?.mayor && view?.phase === "finished" && (
           <Results view={view} leaveMatch={leaveMatch} />
         )}
       </div>

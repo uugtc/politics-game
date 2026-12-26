@@ -114,6 +114,7 @@ export interface Balance {
 }
 
 export interface GameConfig {
+  mayor?: import("./mayor/types.js").MayorConfig;
   rulesVersion: string;
   scenarioId: string;
   cityName: string;

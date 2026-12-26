@@ -16,3 +16,4 @@ export function getConfig(scenarioId: string) {
   return found;
 }
 export { cityHeadlines, cityNewsInterval } from "./city-news.js";
+export * from "./mayor/index.js";

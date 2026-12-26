@@ -1,0 +1,185 @@
+/* The city, candidate ribbons and result board share the same seat colours. */
+.mayor-game {
+  --desk-ink: #102447;
+  --desk-rule: #c6d2df;
+  --desk-blue: #143c79;
+  --mayor-green: var(--desk-blue);
+  --mayor-dark: var(--desk-ink);
+}
+.mayor-game .campaign-hud {
+  background: #f9fafc;
+  border-bottom: 2px solid var(--desk-blue);
+  padding: 5px clamp(10px,1.4vw,24px);
+  color: var(--desk-ink);
+  gap: clamp(8px,1.1vw,22px);
+}
+.mayor-game .campaign-hud h1 {
+  margin: 0;
+  color: var(--desk-ink);
+  font-size: clamp(20px,1.95vw,36px);
+  font-weight: 900;
+  letter-spacing: -.035em;
+}
+.desk-score, .desk-runner {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.desk-score { flex: 1; justify-content: space-evenly; flex-wrap: wrap; }
+.desk-runner { line-height: 1.22; }
+.desk-photo {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  aspect-ratio: 1;
+  background-size: 200% 200%;
+  border-radius: 5px;
+  color: white;
+}
+.desk-runner strong { display: block; font-size: clamp(21px,2vw,32px); letter-spacing: -.03em; }
+.desk-runner small { align-self: flex-end; color: inherit; font-weight: bold; padding-bottom: 3px; }
+.desk-neutral { color: #57647a; font-weight: 500; }
+.desk-neutral b { display: block; font-size: 17px; }
+.campaign-hud .campaign-stock, .campaign-hud .mayor-countdown {
+  padding-left: 1.2vw; border-left: 1px solid var(--desk-rule); line-height: 1.35;
+}
+.campaign-hud .campaign-stock b { font-size: clamp(16px,1.5vw,24px); }
+.campaign-hud .mayor-countdown { display: block; text-align: right; font-size: 12px; }
+.campaign-hud .mayor-countdown b { display: block; color: var(--desk-ink); font-size: clamp(20px,2vw,32px); }
+.mayor-game .campaign-toolbar { background: #edf2f9; padding-block: 0; border-color: var(--desk-rule); }
+.mayor-game .campaign-feed > button { background: transparent; min-height: 32px; padding-block: 2px; color: #253f66; }
+.mayor-game .campaign-feed > button b { background: var(--desk-ink); color: white; padding: 1px 9px; border-radius: 3px; }
+.mayor-game .campaign-feed > button:disabled b { background: transparent; color: inherit; padding-left: 0; }
+.mayor-game .campaign-feed aside { background: white; color: var(--desk-ink); }
+.campaign-map .mayor-landscape { filter: saturate(.68) contrast(.93); }
+.campaign-map .map-tile .choose-area.selected {
+  box-shadow: inset 0 0 0 2px #704007, inset 0 0 0 8px #ffcf26, inset 0 0 0 10px #623900c9, inset 0 0 28px #ffcd3580;
+}
+.campaign-map .map-tile .choose-area:hover:not(:disabled) { background-color: #e1edff30; }
+.district-label {
+  display: grid;
+  gap: 3px;
+  width: min(244px,100%);
+  padding: 8px 12px;
+  background: #fcfdfff5;
+  border: 1px solid #11274b88;
+  border-radius: 8px;
+  box-shadow: 0 2px 7px #0a1a3440;
+  font-size: 12px; line-height: 1.35; color: var(--desk-ink);
+}
+.district-top, .district-race { display: flex; align-items: center; justify-content: space-between; gap: 3px; flex-wrap: wrap; }
+.district-top strong { font-size: 17px; }
+.district-activity { color: #475b77; font-size: 11px; display: flex; flex-wrap: wrap; gap: 4px; }
+.district-race b { font-size: 19px; letter-spacing: -.02em; }
+.district-race b span, .district-label small { font-size: 11px; }
+.district-meter { display: flex; height: 4px; overflow: hidden; border-radius: 2px; background: #cbd4e1; }
+.district-label .district-trait, .district-label small { color: #41516c; }
+.district-label .mayor-map-info { color: var(--desk-blue); }
+.mayor-game .campaign-orders { color: #172e51; background: #f7f9fc; border-left: 1px solid var(--desk-rule); }
+.mayor-game .campaign-orders button[aria-pressed=true] { color: #123c7d; border-color: #517bb8; background: #e1ecfc; }
+.mayor-game .campaign-orders .mayor-primary { background: var(--desk-blue); border-color: var(--desk-blue); color: white; }
+.mayor-game .campaign-orders .mayor-primary:hover:not(:disabled) { background: #0c2d60; }
+.mayor-game .campaign-preview, .mayor-game .mayor-free { background: #eaf0fa; color: #1a3b66; }
+.mayor-game .mayor-results { background: #f5f8fd; color: var(--desk-ink); border-color: var(--desk-rule); }
+.result-desk { border-top: 6px solid var(--desk-blue); padding: 18px 0; }
+.result-desk > p { font-size: 21px; font-weight: bold; }
+.result-race > div {
+  background: white; padding: 10px 14px; margin: 8px 0; display: flex;
+  gap: 12px; align-items: center; position: relative; font-size: 17px;
+}
+.result-race > div > span:last-of-type { margin-left: auto; font-size: clamp(17px,2.4vw,34px); font-weight: 800; }
+.result-race i { position: absolute; left: 0; bottom: 0; height: 5px; background: currentColor; transform-origin: left; }
+.result-race b { color: white; background: #a93033; border-radius: 3px; padding: 1px 10px; }
+@media (prefers-reduced-motion: no-preference) {
+  .result-race i { animation: count-share .85s ease-out; }
+  @keyframes count-share { from { transform: scaleX(0); } }
+}
+@media (max-width: 1050px) {
+  .desk-photo { width: 40px; }
+  .desk-score, .desk-runner, .desk-runner small { font-size: 11px; gap: 4px; }
+}
+@media (max-width: 820px) {
+  .mayor-game .campaign-hud { gap: 4px; padding: 4px 9px; }
+  .desk-score { grid-column: 1/-1; justify-content: space-around; }
+  .desk-runner strong { font-size: 17px; }
+  .desk-neutral b { font-size: 14px; }
+  .campaign-hud .campaign-stock { border: 0; padding: 0; }
+  .campaign-hud .mayor-countdown { display: flex; font-size: 10px; }
+  .campaign-hud .mayor-countdown b { font-size: 16px; }
+  .mayor-game .campaign-feed > button { min-height: 29px; }
+  .mayor-game .mayor-results { padding: 10px; }
+  .result-race > div { padding: 8px; gap: 5px; font-size: 13px; }
+  .result-race b { padding: 2px 4px; }
+}
+@container (width < 680px) or (height < 550px) {
+  .district-label { width: min(100%, 198px); padding: 4px 6px; gap: 2px; font-size: 10px; line-height: 1.2; }
+  .district-activity, .district-label small, .district-race b span { font-size: 10px; }
+  .district-top strong, .district-race b { font-size: 13px; }
+  .district-meter { height: 3px; }
+}
+@container (width < 370px) or (height < 300px) {
+  .district-label { padding: 3px; gap: 1px; }
+  .district-race { gap: 1px; }
+  .district-race b { font-size: 11px; }
+}
+.crew-routes { position: absolute; inset: 0; width: 100%; height: 100%; }
+.mayor-crew .mayor-piece { background: #163662; border-radius: 24px; }
+.mayor-crew .crew-figure { background: #fff; color: #143a71; }
+.mayor-crew .candidate-site .mayor-piece { background: #112545; }
+.mayor-crew .mayor-piece[data-moving=true] { background: #346092; }
+@media (prefers-reduced-motion: no-preference) {
+  .crew-routes line:last-child { animation: route-flow .85s linear infinite; }
+  .crew-lens { animation: scan-report 1.8s ease-in-out infinite alternate; }
+  .crew-figure .crew-check { stroke-dasharray: 22; animation: mark-box 2s ease-in-out infinite; }
+  @keyframes route-flow { to { stroke-dashoffset: -12; } }
+  @keyframes scan-report { from { transform: translate(-5px,-4px); } to { transform: translate(1px,2px); } }
+  @keyframes mark-box { 0% { stroke-dashoffset: 22; } 50%,100% { stroke-dashoffset: 0; } }
+}
+.role-picker .desk-photo { flex: none; width: clamp(32px, 6vh, 54px); }
+
+.mayor-game .campaign-orders button[aria-pressed=true] small { color: #244678; }
+@media (max-width: 480px) { .role-picker .desk-photo { width: 32px; } }
+.desk-name { display: inline-block; vertical-align: bottom; max-width: 8em; overflow: hidden; text-overflow: ellipsis; }
+.desk-self { display: inline-block; font-size: 10px; margin-left: 4px; padding: 0 3px; border: 1px solid; border-radius: 3px; }
+.district-report { display: grid; gap: 4px; margin-bottom: 18px; }
+.district-report > div { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 18px; padding: 6px 10px; background: #eef3fa; font-size: 14px; color: #21385c; }
+.district-report strong { min-width: 11em; }
+.result-race > div > span:last-of-type, .result-race b, .desk-photo { flex: none; white-space: nowrap; }
+.result-race strong { overflow-wrap: anywhere; }
+@media (max-width: 820px) {
+  .desk-name { max-width: 4.5em; }
+  .desk-score:has(.desk-runner:nth-child(3)) .desk-photo { width: 28px; }
+  .desk-score:has(.desk-runner:nth-child(3)) .desk-runner { display: grid; grid-template-columns: auto 1fr; gap: 1px 3px; }
+  .desk-score:has(.desk-runner:nth-child(3)) .desk-runner small { grid-column: 2; padding: 0; line-height: 1; }
+  .desk-self { font-size: 9px; padding: 0 1px; margin-left: 2px; }
+  .desk-score:has(.desk-runner:nth-child(3)) .desk-name { max-width: 3em; }
+  .campaign-hud .campaign-stock b { font-size: 14px; }
+}
+@media (max-width: 380px) {
+  .desk-score:has(.desk-runner:nth-child(3)) .desk-photo { display: none; }
+  .campaign-hud .campaign-stock b { font-size: 12px; }
+}
+/* Compact maps keep the race visible. Full public details stay in 地区情報. */
+@container (height < 380px) or (width < 520px) {
+  .district-label { padding: 4px; gap: 1px; }
+  .district-label[data-multi=true] .district-activity,
+  .district-label[data-multi=true] .district-trait,
+  .district-label:has(.district-publicity) .district-trait { display: none; }
+  .district-label[data-multi=true] .district-race { display: grid; grid-template-columns: 1fr 1fr; gap: 1px 3px; }
+  .district-label[data-multi=true] .district-race b { font-size: 12px; }
+  .district-label[data-multi=true] .district-publicity { display: none; }
+  .district-activity { gap: 1px; }
+}
+@container (height < 300px) {
+  .district-label .district-trait, .district-label .district-publicity { display: none; }
+  .district-label { padding: 2px 4px; }
+  .district-label .district-race b { font-size: 11px; }
+}
+@container (height < 245px) {
+  .district-label .district-activity, .district-label .district-meter { display: none; }
+  .staff-site .mayor-piece em { display: none; }
+  .staff-site .mayor-piece { font-size: 10px; padding: 2px 4px; }
+  .staff-site .crew-figure { width: 17px; height: 17px; }
+}

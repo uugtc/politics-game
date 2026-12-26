@@ -11,3 +11,4 @@ export {
 } from "./actions.js";
 
 export { newsEffects } from "./news.js";
+export { mayorNewsBoosts, mayorActiveNews } from "./mayor/news.js";

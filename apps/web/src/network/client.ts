@@ -234,6 +234,18 @@ export class MatchConnection {
   }
   private explainCode(code?: string): string {
     const labels: Record<string, string> = {
+      insufficient_people: "待機中の人数が足りません。ほかの任務を減らしてから配置してください。",
+      invalid_people: "配置人数を1〜140人の整数で指定してください。",
+      minimum_ad_people: "広告の運用には最低5人必要です。",
+      minimum_bribe_people: "買収の実行には最低10人必要です。",
+      organization_condition: "この組織の公約条件・対象地区・取引条件を満たしていません。",
+      illegal_closed: "新しい不正取引・動員の受付は17:30で終了しました。",
+      hire_limit: "準備中を含め、追加人員は最大40人です。",
+      already_attempted: "同じ組織・地区の買収はすでに実行または着手しています。",
+      invalid_contract: "解約できる契約が見つかりません。",
+      invalid_task: "対象の任務はすでに終了しています。",
+      unsupported_command: "このルールでは使えない操作です。最新の画面を確認してください。",
+      unchanged_policies: "現在と同じ公約です。",
       STALE_SLOT:
         "盤面が更新されました。最新の状態を確認して操作してください。",
       stale_slot:
@@ -260,7 +272,7 @@ export class MatchConnection {
       invalid_repeat: "この活動は繰り返し設定できません。",
       invalid_evidence: "公表できる調査結果が見つかりません。",
       already_exposed: "この違反はすでに公表されています。",
-      already_contracted: "団体援助は一試合につき一件です。",
+      already_contracted: "この援助はすでに契約済みです。",
       funding_closed: "団体援助の受付期間が終了しています。",
       funding_condition: "選んだ公約が団体の条件を満たしていません。",
       already_ready: "準備はすでに完了しています。",

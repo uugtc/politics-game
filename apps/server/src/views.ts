@@ -1,4 +1,5 @@
 import type { GameConfig } from "@politics/content";
+import { buildMayorView } from "./mayor-view.js";
 import type {
   MatchState,
   Candidate,
@@ -258,6 +259,7 @@ export function buildPlayerView(s: MatchState, ctx: ViewContext): PlayerView {
   const fundraise = self.slots.candidate.action;
   const fatigue = self.fundraiseFatigue ?? 0;
   return {
+    ...(s.mayor ? { mayor: buildMayorView(s, self.id) } : {}),
     protocolVersion: 1,
     matchId: ctx.matchId,
     candidateId: self.id,
