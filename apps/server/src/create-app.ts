@@ -2,7 +2,7 @@ import { existsSync } from "node:fs";
 import { resolve } from "node:path";
 import cookie from "@fastify/cookie";
 import fastify, { type FastifyReply, type FastifyRequest } from "fastify";
-import fastifyStatic from "@fastify/static";
+import type {} from "@fastify/static";
 import { Server as SocketServer } from "socket.io";
 import { mayorScenarios, type GameConfig } from "@politics/content";
 import { z } from "zod";
@@ -236,7 +236,12 @@ export async function createApp(
   });
 
   const webRoot = resolve(process.cwd(), "apps/web/dist");
-  if (isProduction && existsSync(resolve(webRoot, "index.html"))) {
+  if (
+    !process.env.VERCEL &&
+    isProduction &&
+    existsSync(resolve(webRoot, "index.html"))
+  ) {
+    const { default: fastifyStatic } = await import("@fastify/static");
     await app.register(fastifyStatic, {
       root: webRoot,
       prefix: "/",
