@@ -217,6 +217,8 @@ export interface ViewContext {
   connectionEpoch: number;
   waiting?: boolean;
   connected?: Set<string>;
+  bots?: Set<string>;
+  recruitRemaining?: number;
   persistence: PlayerView["persistence"];
 }
 export function buildPlayerView(s: MatchState, ctx: ViewContext): PlayerView {
@@ -270,6 +272,9 @@ export function buildPlayerView(s: MatchState, ctx: ViewContext): PlayerView {
       s.config.balance.preparationSeconds - s.preparationElapsed,
     ),
     remaining: Math.max(0, s.config.balance.campaignSeconds - s.elapsed),
+    ...(ctx.recruitRemaining !== undefined
+      ? { recruitRemaining: ctx.recruitRemaining }
+      : {}),
     connectionEpoch: ctx.connectionEpoch,
     catalog: publicCatalog(s.config),
     candidates: s.candidates.map((c) => ({
@@ -279,6 +284,7 @@ export function buildPlayerView(s: MatchState, ctx: ViewContext): PlayerView {
       connected: ctx.connected
         ? ctx.connected.has(c.id)
         : c.disconnectedAt === null,
+      bot: ctx.bots?.has(c.id) ?? false,
       policies:
         c.id === self.id || s.phase !== "preparation"
           ? policies(c.policies)

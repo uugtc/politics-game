@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { api } from "../network/client";
 import type { PlayerView } from "@politics/protocol";
+import { clock } from "../mayor/Operations";
 export default function Waiting({
   view,
   shareUrl,
@@ -12,6 +13,8 @@ export default function Waiting({
 }) {
   const [copied, setCopied] = useState(false);
   const [notice, setNotice] = useState("");
+  const [filling, setFilling] = useState(false);
+  const publicWaiting = view.recruitRemaining !== undefined;
   const leave = async () => {
     try {
       await api.leaveRoom(view.matchId);
@@ -31,6 +34,22 @@ export default function Waiting({
       setCopied(true);
     } catch {
       setNotice("招待リンク欄の文字を選択してコピーしてください。");
+    }
+  };
+  const fillBot = async () => {
+    if (filling) return;
+    setFilling(true);
+    setNotice("");
+    try {
+      await api.fillBot(view.matchId);
+    } catch (error) {
+      setNotice(
+        error instanceof Error
+          ? error.message
+          : "bot を入れることができませんでした。",
+      );
+    } finally {
+      setFilling(false);
     }
   };
   return (
@@ -55,6 +74,18 @@ export default function Waiting({
           <br />
           待っています。
         </h1>
+        {view.recruitRemaining !== undefined && (
+          <p>あと {clock(view.recruitRemaining)} で bot が入ります</p>
+        )}
+        {import.meta.env.DEV && publicWaiting && (
+          <button
+            className="button button-outline"
+            disabled={filling}
+            onClick={() => void fillBot()}
+          >
+            {filling ? "bot を入れています…" : "今すぐbotを入れる"}
+          </button>
+        )}
         <p>
           対戦相手が入室すると、準備時間が始まります。公約は準備完了まで相手に公開されません。
         </p>
@@ -65,7 +96,13 @@ export default function Waiting({
               <span className="seat-number">0{index + 1}</span>
               <span>
                 <b>{candidate.name}</b>
-                <small>{candidate.connected ? "入室済み" : "参加待ち"}</small>
+                <small>
+                  {candidate.bot
+                    ? "bot"
+                    : candidate.connected
+                      ? "入室済み"
+                      : "参加待ち"}
+                </small>
               </span>
               <i
                 className={candidate.connected ? "seat-dot here" : "seat-dot"}

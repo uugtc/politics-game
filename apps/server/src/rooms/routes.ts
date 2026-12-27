@@ -189,6 +189,48 @@ export function registerRoomRoutes(
     }
   });
 
+  app.post("/api/rooms/:matchId/fill-bot", async (request, reply) => {
+    if (!allowWrite(request, reply)) return;
+    if (process.env.NODE_ENV === "production")
+      return reply.code(404).send({
+        code: "ROOM_UNAVAILABLE",
+        message: "この部屋には参加できません。",
+      });
+    const session = await requireSession(request, reply, sessions);
+    if (!session) return;
+    const id = idSchema.safeParse(
+      (request.params as { matchId?: string }).matchId,
+    );
+    if (!id.success)
+      return reply.code(404).send({
+        code: "ROOM_UNAVAILABLE",
+        message: "この部屋には参加できません。",
+      });
+    try {
+      const room = runtime.rooms.get(id.data);
+      if (
+        !room?.seats.some(
+          (seat) => !seat.bot && seat.sessionId === session.id,
+        ) ||
+        room.seats.some((seat) => seat.bot)
+      )
+        throw Error("ROOM_UNAVAILABLE");
+      await runtime.fillBotSeat(id.data, { ignoreDeadline: true });
+      const filled = runtime.rooms.get(id.data);
+      if (
+        filled?.seats.length !== 2 ||
+        !filled.seats.some((seat) => seat.bot)
+      )
+        throw Error("ROOM_UNAVAILABLE");
+      return { ok: true };
+    } catch (error) {
+      const result = publicError(error);
+      return reply
+        .code(result.status)
+        .send({ code: result.code, message: result.message });
+    }
+  });
+
   app.post("/api/rooms/:matchId/leave", async (request, reply) => {
     if (!allowWrite(request, reply)) return;
     const session = await requireSession(request, reply, sessions);

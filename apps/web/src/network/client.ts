@@ -77,6 +77,11 @@ export const api = {
       method: "POST",
       body: JSON.stringify(inviteCode ? { inviteCode } : {}),
     }),
+  fillBot: (matchId: string) =>
+    request<{ ok: boolean }>(`/api/rooms/${encodeURIComponent(matchId)}/fill-bot`, {
+      method: "POST",
+      body: "{}",
+    }),
 };
 
 export class MatchConnection {

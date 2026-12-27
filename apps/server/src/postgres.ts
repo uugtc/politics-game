@@ -28,6 +28,12 @@ export class PostgresRepository implements Repository {
       ),
     );
     await this.pool.query(
+      await readFile(
+        new URL("../migrations/002_mayor_bot_seats.sql", import.meta.url),
+        "utf8",
+      ),
+    );
+    await this.pool.query(
       "UPDATE matches SET status='invalid' WHERE run_id<>$1 AND status NOT IN ('finished','invalid')",
       [runId],
     );
@@ -73,8 +79,8 @@ export class PostgresRepository implements Repository {
       );
       for (const s of m.seats)
         await c.query(
-          "INSERT INTO seats(match_id,candidate_id,session_id) VALUES($1,$2,$3)",
-          [m.id, s.candidateId, s.sessionId],
+          "INSERT INTO seats(match_id,candidate_id,session_id,bot) VALUES($1,$2,$3,$4)",
+          [m.id, s.candidateId, s.sessionId, s.bot],
         );
       await c.query("COMMIT");
     } catch (e) {
@@ -99,8 +105,8 @@ export class PostgresRepository implements Repository {
       if (m.rows[0]?.status !== "waiting" || count.rows[0].n >= 2)
         throw Error("ROOM_UNAVAILABLE");
       await c.query(
-        "INSERT INTO seats(match_id,candidate_id,session_id) VALUES($1,$2,$3)",
-        [id, s.candidateId, s.sessionId],
+        "INSERT INTO seats(match_id,candidate_id,session_id,bot) VALUES($1,$2,$3,$4)",
+        [id, s.candidateId, s.sessionId, s.bot],
       );
       await c.query("UPDATE matches SET status='preparation' WHERE id=$1", [
         id,
@@ -150,7 +156,7 @@ export class PostgresRepository implements Repository {
     if (!m) return null;
     const [seats, inputs, result] = await Promise.all([
       this.pool.query(
-        "SELECT candidate_id,session_id FROM seats WHERE match_id=$1 ORDER BY candidate_id",
+        "SELECT candidate_id,session_id,bot FROM seats WHERE match_id=$1 ORDER BY candidate_id",
         [id],
       ),
       this.pool.query(
@@ -171,7 +177,8 @@ export class PostgresRepository implements Repository {
       seed: Number(m.seed),
       seats: seats.rows.map((s) => ({
         candidateId: s.candidate_id,
-        sessionId: s.session_id,
+        sessionId: s.session_id === null ? null : s.session_id,
+        bot: s.bot,
       })),
       inputs: inputs.rows.map((i) => i.input),
       elapsedTicks: Number(m.elapsed_ticks),

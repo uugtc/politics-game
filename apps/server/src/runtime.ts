@@ -21,6 +21,8 @@ import type {
   MatchRecord,
 } from "./repository.js";
 import { buildPlayerView, scenarioLabels } from "./views.js";
+import { mayorBotCommands } from "./mayor-bot.js";
+export const RECRUIT_MS = 60_000;
 export const ROOM_NAMES = [
   "だれでも歓迎",
   "初めての選挙",
@@ -53,6 +55,7 @@ export class Runtime {
   readonly rooms = new Map<string, Room>();
   readonly runId = randomUUID();
   private readonly admissions = new Set<string>();
+  private filling = new Set<string>();
   maintenance = false;
   databaseHealthy = true;
   onExpire: (room: Room) => void = () => {};
@@ -172,7 +175,9 @@ export class Runtime {
         finishedAt: null,
         emptySince: Date.now(),
         state: createMatch(config, ["candidate1", "candidate2"], seed),
-        seats: [{ candidateId: "candidate1", sessionId: session.id }],
+        seats: [
+          { candidateId: "candidate1", sessionId: session.id, bot: false },
+        ],
         connected: new Set(),
         epochs: new Map(),
         queue: [],
@@ -215,7 +220,11 @@ export class Runtime {
       if (this.activeMatch(session.id)) throw Error("ALREADY_SEATED");
       room.joining = true;
       try {
-        const seat = { candidateId: "candidate2", sessionId: session.id };
+        const seat = {
+          candidateId: "candidate2",
+          sessionId: session.id,
+          bot: false,
+        };
         await this.repository.addSeat(id, seat);
         room.seats.push(seat);
         for (const s of room.seats)
@@ -235,7 +244,11 @@ export class Runtime {
     const room = this.rooms.get(id);
     if (!room?.seats.some((s) => s.sessionId === sessionId))
       throw Error("FORBIDDEN");
-    if (room.seats.length !== 1 || room.state.phase !== "preparation")
+    if (
+      room.joining ||
+      room.seats.length !== 1 ||
+      room.state.phase !== "preparation"
+    )
       throw Error("ROOM_UNAVAILABLE");
     room.state = invalidateMatch(room.state, "待合室を閉じました。");
     room.dirty = true;
@@ -243,7 +256,7 @@ export class Runtime {
   }
   connect(id: string, sessionId: string) {
     const room = this.rooms.get(id),
-      seat = room?.seats.find((s) => s.sessionId === sessionId);
+      seat = room?.seats.find((s) => !s.bot && s.sessionId === sessionId);
     if (!room || !seat) throw Error("FORBIDDEN");
     const epoch = (room.epochs.get(seat.candidateId) ?? 0) + 1;
     room.epochs.set(seat.candidateId, epoch);
@@ -255,6 +268,7 @@ export class Runtime {
   disconnect(id: string, candidateId: string, epoch: number) {
     const r = this.rooms.get(id);
     if (!r || r.epochs.get(candidateId) !== epoch) return;
+    if (r.seats.find((s) => s.candidateId === candidateId)?.bot) return;
     r.connected.delete(candidateId);
     if (r.connected.size === 0) r.emptySince = Date.now();
     this.queueConnection(r, candidateId, false);
@@ -363,13 +377,23 @@ export class Runtime {
     }));
   }
   view(r: Room, candidateId: string) {
+    const waiting = r.seats.length < 2 && r.state.phase !== "finished";
     return buildPlayerView(r.state, {
       matchId: r.id,
       candidateId,
       connectionEpoch: r.epochs.get(candidateId) ?? 0,
-      waiting: r.seats.length < 2 && r.state.phase !== "finished",
+      waiting,
       connected: r.connected,
+      bots: new Set(r.seats.filter((s) => s.bot).map((s) => s.candidateId)),
       persistence: r.persistence,
+      ...(waiting && r.visibility === "public"
+        ? {
+            recruitRemaining: Math.max(
+              0,
+              Math.ceil((r.createdAt + RECRUIT_MS - Date.now()) / 1000),
+            ),
+          }
+        : {}),
     });
   }
   tick() {
@@ -379,6 +403,7 @@ export class Runtime {
         continue;
       }
       if (r.seats.length < 2) {
+        if (this.shouldFillBot(r)) this.filling.add(r.id);
         if (
           r.connected.size === 0 &&
           r.emptySince !== null &&
@@ -386,6 +411,8 @@ export class Runtime {
         ) {
           r.state = invalidateMatch(r.state, "待合室の有効期限が切れました。");
           r.dirty = true;
+          this.onUpdate(r);
+        } else if (r.visibility === "public") {
           this.onUpdate(r);
         }
         continue;
@@ -395,6 +422,18 @@ export class Runtime {
         continue;
       }
       if (r.state.phase === "preparation" && !this.accepting) continue;
+      for (const seat of r.seats) {
+        if (!seat.bot) continue;
+        const view = this.view(r, seat.candidateId);
+        for (const command of mayorBotCommands(view)) {
+          r.queue.push({
+            candidateId: seat.candidateId,
+            commandId: `bot-${randomUUID()}`,
+            applyAt: this.nextAt(r),
+            command,
+          });
+        }
+      }
       const appliedTick = r.state.preparationElapsed + r.state.elapsed + 1;
       const inputs = r.queue.splice(0).map((i) => ({ ...i, appliedTick }));
       const result = step(r.state, inputs);
@@ -420,6 +459,44 @@ export class Runtime {
           "記録の保存が継続できないため無効試合になりました。",
         );
       this.onUpdate(r);
+    }
+  }
+  private canFillBot(room: Room, ignoreDeadline = false) {
+    return (
+      !!room.state.config.mayor &&
+      room.visibility === "public" &&
+      room.seats.length === 1 &&
+      room.state.phase !== "finished" &&
+      room.connected.has("candidate1") &&
+      (ignoreDeadline || Date.now() - room.createdAt >= RECRUIT_MS)
+    );
+  }
+  private shouldFillBot(room: Room) {
+    return this.canFillBot(room);
+  }
+  async drainFills() {
+    await Promise.all([...this.filling].map((id) => this.fillBotSeat(id)));
+  }
+  async fillBotSeat(id: string, options?: { ignoreDeadline?: boolean }) {
+    const ignoreDeadline = options?.ignoreDeadline === true;
+    const room = this.rooms.get(id);
+    if (!room || room.joining || !this.canFillBot(room, ignoreDeadline)) {
+      this.filling.delete(id);
+      return;
+    }
+    room.joining = true;
+    this.filling.add(id);
+    try {
+      if (!this.canFillBot(room, ignoreDeadline)) return;
+      const seat = { candidateId: "candidate2", sessionId: null, bot: true };
+      await this.repository.addSeat(id, seat);
+      room.seats.push(seat);
+      room.connected.add("candidate2");
+      room.dirty = true;
+      this.onUpdate(room);
+    } finally {
+      room.joining = false;
+      this.filling.delete(id);
     }
   }
   stall() {

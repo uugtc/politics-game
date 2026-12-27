@@ -160,6 +160,7 @@ export interface PlayerView {
   elapsed: number;
   preparationRemaining: number;
   remaining: number;
+  recruitRemaining?: number;
   connectionEpoch: number;
   catalog: PublicCatalog;
   candidates: {
@@ -167,6 +168,7 @@ export interface PlayerView {
     name: string;
     ready: boolean;
     connected: boolean;
+    bot: boolean;
     policies: Policies | null;
     credibility: "安定" | "揺らぎ" | "深刻";
     speech: { districtId: string; issue: Issue } | null;
