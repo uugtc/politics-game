@@ -1,7 +1,7 @@
 import { headerContenders } from "./contenders";
 import { Portrait } from "./ElectionDesk";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import type { MayorCommand, MayorPlayerView } from "@politics/protocol";
+import type { MayorCommand, MayorPlayerView, PlayerView } from "@politics/protocol";
 import { cityOutlook, resourceChanges, staffing } from "./campaign";
 import { clock } from "./Operations";
 import { mayorIssueLabels } from "@politics/content";
@@ -32,7 +32,7 @@ export function useResourceEffects(view: MayorPlayerView, elapsed: number) {
   );
 }
 
-export function CampaignHeader({ view, elapsed, remaining, timer, effects }: Props & { timer?: ReactNode; effects?: ReactNode }) {
+export function CampaignHeader({ view, elapsed, remaining, timer, effects, seats }: Props & { timer?: ReactNode; effects?: ReactNode; seats?: PlayerView["candidates"] }) {
   const latest = cityOutlook(view, elapsed);
   const [history, setHistory] = useState<{ last: typeof latest; prior: typeof latest | undefined }>({
     last: latest,
@@ -44,7 +44,7 @@ export function CampaignHeader({ view, elapsed, remaining, timer, effects }: Pro
     }
   }, [latest.at, history.last.at]);
   const { free, total } = staffing(view, elapsed);
-  const roster = headerContenders(view);
+  const roster = headerContenders(view, seats);
   return (
     <header className="campaign-hud">
       <h1>川瀬市長選</h1>
@@ -61,6 +61,7 @@ export function CampaignHeader({ view, elapsed, remaining, timer, effects }: Pro
                   {c.name}
                 </span>
                 {c.self && <span className="desk-self"><span>自分</span></span>}
+                {c.bot && <span className="desk-self">bot</span>}
                 <strong>{(current / 10).toFixed(1)}%</strong>
               </span>
               {!!delta && (

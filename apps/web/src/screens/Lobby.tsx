@@ -254,7 +254,7 @@ export default function Lobby({
               />
               <span>
                 <b>公開ルーム</b>
-                <small>一覧に表示して、参加者を募集</small>
+                <small>一覧に表示して、参加者を募集。1分以内に相手が来なければ bot が入ります</small>
               </span>
             </label>
             <label

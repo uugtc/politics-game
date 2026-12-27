@@ -8,7 +8,8 @@ export interface SessionRecord {
 }
 export interface SeatRecord {
   candidateId: string;
-  sessionId: string;
+  sessionId: string | null;
+  bot: boolean;
 }
 export interface MatchRecord {
   id: string;
@@ -67,7 +68,8 @@ export class MemoryRepository implements Repository {
       m.seats.length >= 2 ||
       m.seats.some(
         (s) =>
-          s.candidateId === seat.candidateId || s.sessionId === seat.sessionId,
+          s.candidateId === seat.candidateId ||
+          (seat.sessionId !== null && s.sessionId === seat.sessionId),
       )
     )
       throw Error("ROOM_UNAVAILABLE");

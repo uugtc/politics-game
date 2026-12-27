@@ -356,6 +356,7 @@ export async function createApp(
   };
   runtime.onUpdate = (room) => {
     for (const seat of room.seats) {
+      if (seat.bot) continue;
       const socket = seatSockets.get(seatKey(room.id, seat.candidateId));
       if (socket?.connected) sendView(socket, room, seat.candidateId);
     }
@@ -365,7 +366,12 @@ export async function createApp(
   };
 
   const clock = new FixedClock(
-    () => runtime.tick(),
+    () => {
+      runtime.tick();
+      void runtime.drainFills().catch(() => {
+        runtime.databaseHealthy = false;
+      });
+    },
     () => runtime.stall(),
   );
   let flushTimer: ReturnType<typeof setInterval> | undefined;

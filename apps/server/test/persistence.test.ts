@@ -1,7 +1,38 @@
+import { readFile } from "node:fs/promises";
 import { it, expect } from "vitest";
 import { Runtime } from "../src/runtime.js";
 import { MemoryRepository } from "../src/repository.js";
 import { config } from "@politics/content";
+
+it("bot seats migration and postgres SQL keep sessionless bots durable", async () => {
+  const migration = await readFile(
+    new URL("../migrations/002_mayor_bot_seats.sql", import.meta.url),
+    "utf8",
+  );
+  expect(migration).toBe(
+    "ALTER TABLE seats ALTER COLUMN session_id DROP NOT NULL;\nALTER TABLE seats ADD COLUMN IF NOT EXISTS bot boolean NOT NULL DEFAULT false;\n",
+  );
+  const postgres = await readFile(
+    new URL("../src/postgres.ts", import.meta.url),
+    "utf8",
+  );
+  expect(postgres.indexOf("001_initial.sql")).toBeGreaterThan(-1);
+  expect(postgres.indexOf("002_mayor_bot_seats.sql")).toBeGreaterThan(
+    postgres.indexOf("001_initial.sql"),
+  );
+  expect(postgres).toContain(
+    "INSERT INTO seats(match_id,candidate_id,session_id,bot) VALUES($1,$2,$3,$4)",
+  );
+  expect(postgres).toContain(
+    "SELECT candidate_id,session_id,bot FROM seats WHERE match_id=$1 ORDER BY candidate_id",
+  );
+  expect(postgres).toContain(
+    "sessionId: s.session_id === null ? null : s.session_id",
+  );
+  expect(postgres).toContain("bot: s.bot");
+  expect(postgres).not.toContain("bot: false");
+});
+
 class FailingRepository extends MemoryRepository {
   broken = false;
   override async ping() {

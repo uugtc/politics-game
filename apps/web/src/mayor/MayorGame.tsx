@@ -92,7 +92,7 @@ export default function MayorGame({
   return (
     <main className={campaign ? "mayor-game campaign" : "mayor-game"}>
       {campaign ? (
-        <CampaignHeader effects={effects} timer={debugControls} view={view} remaining={outer.remaining} elapsed={outer.elapsed} />
+        <CampaignHeader effects={effects} timer={debugControls} view={view} remaining={outer.remaining} elapsed={outer.elapsed} seats={outer.candidates} />
       ) : (
         <header className="mayor-header">
           <div>
@@ -100,6 +100,17 @@ export default function MayorGame({
             <h1>
               川瀬市長選 <small>生活と未来を選ぶ20分</small>
             </h1>
+            {outer.phase === "preparation" && (
+              <p className="mayor-prep-roster">
+                {contenders(view, outer.candidates).map((c) => (
+                  <span key={c.id}>
+                    {c.name}
+                    {c.self && <span className="desk-self">自分</span>}
+                    {c.bot && <span className="desk-self">bot</span>}
+                  </span>
+                ))}
+              </p>
+            )}
           </div>
           {outer.phase === "preparation" && debugControls ? (
             debugControls
