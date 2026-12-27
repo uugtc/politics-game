@@ -14,3 +14,7 @@ export function contenders(view: MayorPlayerView) {
   });
 }
 export type Contender = ReturnType<typeof contenders>[number];
+export function headerContenders(view: MayorPlayerView) {
+  const roster = contenders(view);
+  return [...roster.filter((c) => c.self), ...roster.filter((c) => !c.self)];
+}

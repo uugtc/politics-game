@@ -29,6 +29,12 @@
 }
 .desk-score { flex: 1; justify-content: space-evenly; flex-wrap: wrap; }
 .desk-runner { line-height: 1.22; }
+.desk-runner[data-self] {
+  padding: 2px 8px 2px 4px;
+  border-radius: 8px;
+  background: #eef3fb;
+  box-shadow: inset 0 0 0 1.5px currentColor;
+}
 .desk-photo {
   display: grid;
   place-items: center;
@@ -46,6 +52,19 @@
   padding-left: 1.2vw; border-left: 1px solid var(--desk-rule); line-height: 1.35;
 }
 .campaign-hud .campaign-stock b { font-size: clamp(16px,1.5vw,24px); }
+.campaign-hud .campaign-stock [data-stock="funds"] { color: #8a6414; }
+.campaign-hud .campaign-stock [data-stock="credibility"] { color: var(--desk-ink); }
+.campaign-hud .campaign-stock [data-stock="staff"] { color: #3d5270; }
+.campaign-hud .campaign-stock [data-tone="warn"],
+.campaign-hud .mayor-countdown[data-tone="warn"],
+.campaign-hud .mayor-countdown[data-tone="warn"] b,
+.mayor-game .campaign-hud button.sim-clock[data-tone="warn"],
+.mayor-game .campaign-hud button.sim-clock[data-tone="warn"] b { color: #8a4b12; }
+.campaign-hud .campaign-stock [data-tone="low"],
+.campaign-hud .mayor-countdown[data-tone="low"],
+.campaign-hud .mayor-countdown[data-tone="low"] b,
+.mayor-game .campaign-hud button.sim-clock[data-tone="low"],
+.mayor-game .campaign-hud button.sim-clock[data-tone="low"] b { color: #a4253b; }
 .campaign-hud .mayor-countdown { display: block; text-align: right; font-size: 12px; }
 .campaign-hud .mayor-countdown b { display: block; color: var(--desk-ink); font-size: clamp(20px,2vw,32px); }
 .mayor-game .campaign-toolbar { background: #edf2f9; padding-block: 0; border-color: var(--desk-rule); }
@@ -142,7 +161,11 @@
 .mayor-game .campaign-orders button[aria-pressed=true] small { color: #244678; }
 @media (max-width: 480px) { .role-picker .desk-photo { width: 32px; } }
 .desk-name { display: inline-block; vertical-align: bottom; max-width: 8em; overflow: hidden; text-overflow: ellipsis; }
-.desk-self { display: inline-block; font-size: 10px; margin-left: 4px; padding: 0 3px; border: 1px solid; border-radius: 3px; }
+.desk-self {
+  display: inline-block; font-size: 10px; margin-left: 4px; padding: 1px 5px;
+  border-radius: 3px; background: currentColor; font-weight: 800; letter-spacing: .04em;
+}
+.desk-self span { color: #fff; }
 .district-report { display: grid; gap: 4px; margin-bottom: 18px; }
 .district-report > div { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 18px; padding: 6px 10px; background: #eef3fa; font-size: 14px; color: #21385c; }
 .district-report strong { min-width: 11em; }
@@ -153,7 +176,8 @@
   .desk-score:has(.desk-runner:nth-child(3)) .desk-photo { width: 28px; }
   .desk-score:has(.desk-runner:nth-child(3)) .desk-runner { display: grid; grid-template-columns: auto 1fr; gap: 1px 3px; }
   .desk-score:has(.desk-runner:nth-child(3)) .desk-runner small { grid-column: 2; padding: 0; line-height: 1; }
-  .desk-self { font-size: 9px; padding: 0 1px; margin-left: 2px; }
+  .desk-self { font-size: 9px; padding: 0 3px; margin-left: 2px; }
+  .desk-runner[data-self] { padding: 1px 4px 1px 2px; }
   .desk-score:has(.desk-runner:nth-child(3)) .desk-name { max-width: 3em; }
   .campaign-hud .campaign-stock b { font-size: 14px; }
 }

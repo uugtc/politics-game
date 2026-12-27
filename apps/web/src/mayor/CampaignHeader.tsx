@@ -1,10 +1,11 @@
-import { contenders } from "./contenders";
+import { headerContenders } from "./contenders";
 import { Portrait } from "./ElectionDesk";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import type { MayorCommand, MayorPlayerView } from "@politics/protocol";
 import { cityOutlook, resourceChanges, staffing } from "./campaign";
 import { clock } from "./Operations";
 import { mayorIssueLabels } from "@politics/content";
+import { credibilityTone, fundsTone, timerTone } from "./stockTone";
 
 type Props = { view: MayorPlayerView; elapsed: number; remaining: number };
 export function useResourceEffects(view: MayorPlayerView, elapsed: number) {
@@ -43,7 +44,7 @@ export function CampaignHeader({ view, elapsed, remaining, timer, effects }: Pro
     }
   }, [latest.at, history.last.at]);
   const { free, total } = staffing(view, elapsed);
-  const roster = contenders(view);
+  const roster = headerContenders(view);
   return (
     <header className="campaign-hud">
       <h1>川瀬市長選</h1>
@@ -53,13 +54,13 @@ export function CampaignHeader({ view, elapsed, remaining, timer, effects }: Pro
           const prior = history.last.at === latest.at ? history.prior?.shares[c.id] : undefined;
           const delta = current - (prior ?? current);
           return (
-            <div key={c.id} className="desk-runner" style={{ color: c.color }}>
+            <div key={c.id} className="desk-runner" data-self={c.self || undefined} style={{ color: c.color }}>
               <Portrait person={c} />
               <span>
                 <span className="desk-name" title={c.name}>
                   {c.name}
                 </span>
-                {c.self && <span className="desk-self">自分</span>}
+                {c.self && <span className="desk-self"><span>自分</span></span>}
                 <strong>{(current / 10).toFixed(1)}%</strong>
               </span>
               {!!delta && (
@@ -78,18 +79,18 @@ export function CampaignHeader({ view, elapsed, remaining, timer, effects }: Pro
       </section>
       <div className="campaign-stock" aria-label="陣営の資源">
         {effects}
-        <span>
+        <span data-stock="funds" data-tone={fundsTone(view.self.funds)}>
           資金 <b>{view.self.funds.toFixed(1)}</b> pt
         </span>
-        <span>
+        <span data-stock="credibility" data-tone={credibilityTone(view.self.credibility)}>
           信用 <b>{view.self.credibility}</b>
         </span>
-        <span>
+        <span data-stock="staff">
           待機 <b>{free}</b> / {total}人
         </span>
       </div>
       {timer ?? (
-        <div className="mayor-countdown">
+        <div className="mayor-countdown" data-tone={timerTone(remaining)}>
           投票まで <b>{clock(remaining)}</b>
         </div>
       )}
