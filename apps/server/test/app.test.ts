@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it } from "vitest";
 import { existsSync } from "node:fs";
 import { resolve } from "node:path";
-import { createApp } from "../src/app.js";
+import { createApp } from "../src/create-app.js";
 import { MemoryRepository, type Repository } from "../src/repository.js";
 
 const servers: Awaited<ReturnType<typeof createApp>>[] = [];
@@ -193,7 +193,9 @@ describe("Fastify app boundary", () => {
     "serves the built app and SPA paths with the patched static plugin in production mode",
     async () => {
       const previousNodeEnv = process.env.NODE_ENV;
+      const previousVercel = process.env.VERCEL;
       process.env.NODE_ENV = "production";
+      delete process.env.VERCEL;
       let server: Awaited<ReturnType<typeof createApp>> | undefined;
       try {
         const memory = new MemoryRepository();
@@ -229,6 +231,8 @@ describe("Fastify app boundary", () => {
       } finally {
         if (previousNodeEnv === undefined) delete process.env.NODE_ENV;
         else process.env.NODE_ENV = previousNodeEnv;
+        if (previousVercel === undefined) delete process.env.VERCEL;
+        else process.env.VERCEL = previousVercel;
       }
     },
   );

@@ -105,6 +105,7 @@ export default function Lobby({
         <div className="masthead-meta">
           <span className="live-dot" />
           オンライン対戦 <span className="edition">第 01 号</span>
+          {import.meta.env.DEV && <a className="mode-back" href="?mode=mayor&debug=1">市長選デバッグ</a>}
           <a className="mode-back" href="/">モード選択へ</a>
         </div>
       </header>

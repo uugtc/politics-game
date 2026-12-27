@@ -229,9 +229,17 @@ summary:focus-visible {
 .masthead-meta {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
   gap: 9px;
   color: var(--ink-soft);
   font-size: 16px;
+}
+.mode-back {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--teal-dark);
+  text-underline-offset: 4px;
 }
 .edition {
   font: 16px var(--mono);

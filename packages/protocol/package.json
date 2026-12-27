@@ -5,6 +5,7 @@
   "type": "module",
   "exports": {
     ".": "./src/index.ts",
+    "./mayor-name": "./src/mayor-name.ts",
     "./commands": "./src/commands.ts"
   },
   "dependencies": {

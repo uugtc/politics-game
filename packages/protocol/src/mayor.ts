@@ -1,9 +1,11 @@
+import { isMayorName } from "./mayor-name.js";
 import { z } from "zod";
 import type { MayorConfig, MayorIssue } from "@politics/content";
 const key = z.string().min(1).max(100).regex(/^[a-zA-Z0-9._-]+$/).refine(v => !["__proto__", "constructor", "prototype"].includes(v));
 const issue = z.enum(["development", "employment", "transit", "housing", "education", "health", "environment", "safety", "tax"]);
+const mayorName = z.string().trim().refine(isMayorName);
 export const mayorCommandSchemas = [
-  z.object({ type: z.literal("mayorPledges"), pledges: z.array(key).max(27) }).strict(),
+  z.object({ type: z.literal("mayorPledges"), pledges: z.array(key).max(27), name: mayorName.optional() }).strict(),
   z.object({ type: z.literal("mayorOrder"), id: key, kind: z.enum(["outreach", "fundraise", "poll", "financeInvestigate", "fieldInvestigate", "advertise", "bribe"]), people: z.number().int().min(1).max(140), districtId: key.optional(), issue: issue.optional(), organizationId: key.optional() }).strict(),
   z.object({ type: z.literal("mayorStop"), id: key }).strict(),
   z.object({ type: z.literal("mayorCandidate"), kind: z.enum(["speech", "fundraise", "recover", "stop"]), districtId: key.optional(), issue: issue.optional(), repeat: z.boolean().optional() }).strict(),
@@ -38,6 +40,8 @@ export interface MayorPlayerView {
   self: MayorCandidateState;
   candidates: { id: string; name: string; pledges: string[]; credibility: "安定" | "揺らぎ" | "深刻"; speech: { districtId: string; issue: MayorIssue } | null; advertisements: { districtId: string; issue: MayorIssue }[] }[];
   districts: { id: string; label: string; support: Record<string, number>; abstention: number; population: number;
-    composition: { age: Record<string, number>; income: Record<string, number>; employment: Record<string, number> }; activity: Record<string, "少ない" | "通常" | "多い"> }[];
+    selfReach: { awareness: number; understanding: Record<MayorIssue, number> };
+    composition: { age: Record<string, number>; income: Record<string, number>; employment: Record<string, number>;
+      housing: Record<string, number>; children: Record<string, number> }; activity: Record<string, "少ない" | "通常" | "多い"> }[];
   review: { id: string; funds: number; debt: number; credibility: number; donations: number; funding: number; spent: number; contracts: MayorContract[]; cases: { id: string; kind: string; districtId: string | null; organizationId: string | null; at: number; exposed: boolean }[] }[] | null;
 }

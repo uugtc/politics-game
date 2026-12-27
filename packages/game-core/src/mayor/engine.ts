@@ -21,7 +21,12 @@ function apply(s: MatchState, input: AppliedInput): string | null {
     if (c.pendingPledges) return "policy_change_pending";
     if (!validateMayorPledges(cfg(s), command.pledges).valid) return "invalid_policies";
     const pledges = [...command.pledges].sort();
-    if (s.phase === "preparation") { c.pledges = pledges; refreshRatings(s, c); }
+    if (s.phase === "preparation") {
+      if (command.name) legacy.name = command.name;
+      c.pledges = pledges;
+      refreshRatings(s, c);
+    }
+    else if (command.name !== undefined) return "already_started";
     else if (JSON.stringify(pledges) === JSON.stringify(c.pledges)) return "unchanged_policies";
     else c.pendingPledges = { pledges, endsAt: s.elapsed + cfg(s).changeSeconds };
     return null;

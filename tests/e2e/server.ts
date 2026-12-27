@@ -1,5 +1,5 @@
 // Test process only. This file is never imported by the application or Docker image.
-import { createApp } from "../../apps/server/src/app.js";
+import { createApp } from "../../apps/server/src/create-app.js";
 import { MemoryRepository } from "../../apps/server/src/repository.js";
 import { scenarios, mayorScenarios } from "../../packages/content/src/index.js";
 import { createHash, randomBytes, randomUUID } from "node:crypto";

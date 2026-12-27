@@ -6,12 +6,14 @@ export default function GameDialog({
   onClose,
   children,
   locked = false,
+  status = "選挙本部 · 時計は進行中",
 }: {
   open: boolean;
   title: string;
   onClose: () => void;
   children: ReactNode;
   locked?: boolean;
+  status?: ReactNode;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
   const titleId = useId();
@@ -46,7 +48,7 @@ export default function GameDialog({
     >
       <header className="game-dialog-heading">
         <div>
-          <small>選挙本部 · 時計は進行中</small>
+          <small>{status}</small>
           <h2 id={titleId}>{title}</h2>
         </div>
         <button

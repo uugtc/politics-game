@@ -1,5 +1,5 @@
 import { pathToFileURL } from "node:url";
-import { createApp } from "./app.js";
+import { createApp } from "./create-app.js";
 import { MemoryRepository } from "./repository.js";
 import { PostgresRepository } from "./postgres.js";
 
@@ -58,7 +58,7 @@ const entry = process.argv[1];
 const executedDirectly =
   entry !== undefined && import.meta.url === pathToFileURL(entry).href;
 
-if (executedDirectly || onVercel) {
+if (executedDirectly) {
   void startServer().catch(() => {
     process.stderr.write(
       "Server failed to start. Check configuration and database availability.\n",

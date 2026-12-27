@@ -174,7 +174,7 @@ function MatchApp({
         {view?.phase === "waiting" && (
           <Waiting view={view} shareUrl={shareUrl} leaveMatch={leaveMatch} />
         )}
-        {view?.mayor && view.phase !== "waiting" && <MayorGame view={view} connection={connection} leaveMatch={leaveMatch} />}
+        {view?.mayor && view.phase !== "waiting" && <MayorGame view={view} locked={!state.connected} connection={connection} leaveMatch={leaveMatch} />}
         {!view?.mayor && view?.phase === "preparation" && (
           <Preparation view={view} connection={connection} />
         )}
