@@ -1,9 +1,10 @@
-import { contenders } from "../src/mayor/contenders";
+import { contenders, headerContenders } from "../src/mayor/contenders";
 import { expect, it } from "vitest";
 import { step } from "@politics/game-core";
 import { mayorInput, mayorStart, mayorRun } from "../../../packages/game-core/test/mayor-helpers";
 import { buildMayorView } from "../../server/src/mayor-view";
 import { resourceChanges, cityOutlook, previewOrder, staffing, contactPreview, demographicProfile, orderDuration } from "../src/mayor/campaign";
+import { fundsTone, credibilityTone, timerTone } from "../src/mayor/stockTone";
 
 const districtId = "station-oldtown";
 it("weights the public outlook by population before rounding independently of viewer", () => {
@@ -110,6 +111,37 @@ it("includes every candidate and keeps each seat stable across changes of leader
   for (const d of v.districts) [d.support.a,d.support.c] = [d.support.c!,d.support.a!];
   expect(contenders(v).map(c => [c.id,c.color])).toEqual(initial.map(c => [c.id,c.color]));
   expect(contenders(v).map(c => c.label)).toEqual(["候補1", "候補2", "自分"]);
+});
+
+it("puts the viewer first in the header without changing seat colours", () => {
+  const v = buildMayorView(mayorStart(), "a");
+  v.candidates.push({ ...v.candidates[0]!, id: "c", name: "候補3" });
+  const seats = contenders(v);
+  expect(headerContenders(v).map(c => [c.id, c.color, c.seat])).toEqual(
+    seats.map(c => [c.id, c.color, c.seat]),
+  );
+  v.self.id = "c";
+  expect(headerContenders(v).map(c => c.id)).toEqual(["c", "a", "b"]);
+  expect(headerContenders(v).map(c => [c.color, c.seat])).toEqual([
+    [seats[2]!.color, 3],
+    [seats[0]!.color, 1],
+    [seats[1]!.color, 2],
+  ]);
+});
+
+it("marks funds, credibility and remaining time with the agreed warning bands", () => {
+  expect(fundsTone(20)).toBe("ok");
+  expect(fundsTone(19.9)).toBe("warn");
+  expect(fundsTone(10)).toBe("warn");
+  expect(fundsTone(9.9)).toBe("low");
+  expect(credibilityTone(50)).toBe("ok");
+  expect(credibilityTone(49)).toBe("warn");
+  expect(credibilityTone(25)).toBe("warn");
+  expect(credibilityTone(24)).toBe("low");
+  expect(timerTone(181)).toBe("ok");
+  expect(timerTone(180)).toBe("warn");
+  expect(timerTone(61)).toBe("warn");
+  expect(timerTone(60)).toBe("low");
 });
 
 it("reserves an equal undecided share before the first district report for any roster size", () => {

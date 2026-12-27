@@ -148,17 +148,11 @@ export default function Operations({
                 {[15, 49, 32].map((x, i) => (
                   <g
                     key={x}
-                    transform={"translate(" + x + " " + (i === 2 ? 5 : 11) + ")"}
+                    transform={"translate(" + x + " " + (i === 2 ? 8 : 14) + ")"}
                     opacity={i === 2 ? 1 : 0.62}
                   >
                     <circle cy="10" r="7" />
-                    <path
-                      d="M-10 32v-5q0-7 10-7t10 7v5M-5 26v19M5 26v19"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="5"
-                      strokeLinecap="round"
-                    />
+                    <path d="M-12 36a12 11 0 0 1 24 0Z" />
                   </g>
                 ))}
               </svg>
